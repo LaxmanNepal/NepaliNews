@@ -1,10 +1,222 @@
 {
-  "generatedAt": "2026-12-16T17:36:42.576255+00:00",
+  "generatedAt": "2026-12-16T23:34:28.945579+00:00",
   "feedCount": 41,
-  "healthyFeeds": 24,
-  "failedFeeds": 17,
-  "itemCount": 347,
+  "healthyFeeds": 23,
+  "failedFeeds": 18,
+  "itemCount": 337,
   "items": [
+    {
+      "id": "05629197ecec4447",
+      "title": "आज यस्तो छ विदेशी मुद्राको विनिमयदर",
+      "link": "https://www.onlinekhabar.com/2026/12/2078764/todays-foreign-exchange-rate-20",
+      "source": "Online Khabar",
+      "sourceUrl": "https://www.onlinekhabar.com/feed",
+      "pubDate": "2026-12-16T23:18:42+00:00",
+      "categories": [
+        "politics",
+        "business",
+        "sports",
+        "technology",
+        "entertainment"
+      ],
+      "image": "",
+      "images": [],
+      "description": "२ पुस, काठमाडौं । नेपाल राष्ट्र बैंकले आजका लागि विदेशी मुद्राको विनिमयदर निर्धारण गरेको छ । राष्ट्र बैंकका अनुसार अमेरिकी डलर एकको खरिददर १४७ रुपैयाँ ०५ पैसा र बिक्रीदर १४७ रुपैयाँ ६५ पैसा निर्धारण गरिएको छ । युरोपियन युरो एकको खरिददर १५७ रुपैयाँ ७१ पैसा र बिक्रीदर १५८ रुपैयाँ ३५ पैसा तथा युके पाउन्ड स्ट्रलिङ […]"
+    },
+    {
+      "id": "ff32de14ec8cac41",
+      "title": "आजको राशिफलः सिंहको मानसम्मान, धनुको पारिवारिक मनमुटाव",
+      "link": "https://nepallive.com/story/354396",
+      "source": "Nepal Live",
+      "sourceUrl": "https://nepallive.com/feed",
+      "pubDate": "2026-12-16T23:14:00+00:00",
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "image": "",
+      "images": [],
+      "description": ""
+    },
+    {
+      "id": "6930b2548cf0917a",
+      "title": "१० मेगावाटमाथिका जलविद्युत् आयोजनाको पिपिए खुला हुँदै",
+      "link": "https://nepallive.com/story/354395",
+      "source": "Nepal Live",
+      "sourceUrl": "https://nepallive.com/feed",
+      "pubDate": "2026-12-16T18:36:00+00:00",
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "image": "",
+      "images": [],
+      "description": "सरकारले १० मेगावाटभन्दा बढी जडित क्षमता भएका जलविद्युत् आयोजनाको विद्युत् खरिद सम्झौता (पिपिए) प्रक्रिया अघि बढाएको छ ।"
+    },
+    {
+      "id": "2c121307ce64cd7f",
+      "title": "पटक-पटक इजरायली निसानामा पर्छन् शान्ति सेनाका पोस्ट",
+      "link": "https://baahrakhari.com/detail/510342",
+      "source": "Baahrakhari",
+      "sourceUrl": "https://baahrakhari.com/feed",
+      "pubDate": "2026-12-16T18:24:00+00:00",
+      "categories": [
+        "politics",
+        "business",
+        "society"
+      ],
+      "image": "",
+      "images": [],
+      "description": ""
+    },
+    {
+      "id": "737ede04146a64e4",
+      "title": "आठ वर्षदेखि अलपत्र बेनी–दरवाङ सडक तीन महिनाभित्र सक्ने प्रतिबद्धता",
+      "link": "https://nepallive.com/story/354394",
+      "source": "Nepal Live",
+      "sourceUrl": "https://nepallive.com/feed",
+      "pubDate": "2026-12-16T18:15:00+00:00",
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "image": "",
+      "images": [],
+      "description": "आठ वर्षदेखि अलपत्र म्याग्दीको रणनीतिक महत्वको बेनी–दरवाङ सडकअन्तर्गत रणवाङ–दरवाङ खण्डको स्तरोन्नति तीन महिनाभित्र सम्पन्न गर्ने निर्माण व्यवसायीले प्रतिबद्धता जनाएका छन् ।"
+    },
+    {
+      "id": "85e54487ccdb8788",
+      "title": "१२ बजे १२ समाचार : पोखराबाट रविको सन्देशदेखि कांग्रेस सहमहामन्त्री पक्राउसम्म",
+      "link": "https://www.ratopati.com/story/612242/12-news-at-12-from-ravis-message-from-pokhara-to-the-arrest-of-congress-joint-general-secretary",
+      "source": "Ratopati",
+      "sourceUrl": "https://ratopati.com/feed",
+      "pubDate": "2026-12-16T18:14:00+00:00",
+      "categories": [
+        "politics",
+        "sports"
+      ],
+      "image": "https://npcdn.ratopati.com/media/news/cover-recovered_lbvjii1pSM.webp",
+      "images": [
+        "https://npcdn.ratopati.com/media/news/cover-recovered_lbvjii1pSM.webp"
+      ],
+      "description": "आज २०८३ पुस १ गते बुधबार। आज दिनभरका मुख्य १२ घटनाक्रम रातोपाटी डटकमको नियमित प्रस्तुति ‘१२ बजे १२ समाचार’मा प्रस्तुत गरेका छौँ– १. हिक्मतको पक्षमा बहुमत,ओलीलाई धक्का नेपाल कम्युनिष्ट पार्टी (एमाले) कोशी प्रदेश संसदीय दलको नेता चयनका"
+    },
+    {
+      "id": "98c051382ad3aa65",
+      "title": "भोटेकोशी बाढीपीडित परिवारलाई थप एक लाख राहत दिने सरकारको निर्णय",
+      "link": "https://gorkhapatraonline.com/news/232929",
+      "source": "Gorkhapatra",
+      "sourceUrl": "https://gorkhapatraonline.com/rss",
+      "pubDate": "2026-12-16T18:05:16+00:00",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "image": "https://gorkhapatraonline.com/storage/media/396758/conversions/RSS3-original.jpg",
+      "images": [
+        "https://gorkhapatraonline.com/storage/media/396758/conversions/RSS3-original.jpg"
+      ],
+      "description": "काठमाडौँ, पुस १ गते । सरकारले भोटेकोशी बाढीबाट प्रभावित परिवारलाई प्रतिपरिवार थप एक लाख रुपियाँका दरले नगद राहत उपलब्ध गराउने निर्णय गरेको छ ।आज बसेको मन्त्रीपरिषद् बैठकले बाढीपीडि..."
+    },
+    {
+      "id": "60552a73ee4ce458",
+      "title": "ट्राफिक प्रहरीलाई ठक्कर दिने चालक पक्राउ",
+      "link": "https://nepallive.com/story/354393",
+      "source": "Nepal Live",
+      "sourceUrl": "https://nepallive.com/feed",
+      "pubDate": "2026-12-16T17:53:00+00:00",
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "image": "",
+      "images": [],
+      "description": "ड्युटीमा रहेका दुई ट्राफिक प्रहरीलाई कारले ठक्कर दिई घाइते बनाएर फरार भएका चालकलाई प्रहरीले पक्राउ गरेको छ । पक्राउ पर्नेमा काभ्रे घर भई हाल भक्तपुरको मध्यपुर ठिमी नगरपालिका-३ बस्ने रोशन खड्का छन् ।"
+    },
+    {
+      "id": "35f98f79d3f618fc",
+      "title": "आतिफ अस्लमको कन्सर्टको टिकटमा एनसेलका ग्राहकलाई एक हजार रुपैयाँ छुट",
+      "link": "https://baahrakhari.com/detail/510341",
+      "source": "Baahrakhari",
+      "sourceUrl": "https://baahrakhari.com/feed",
+      "pubDate": "2026-12-16T17:48:58+00:00",
+      "categories": [
+        "politics",
+        "business",
+        "society"
+      ],
+      "image": "",
+      "images": [],
+      "description": ""
+    },
+    {
+      "id": "b8b4ec4d1e363959",
+      "title": "कुश्मा–फलेवास जोडने मोटरेबल पुल दुई बर्षदेखि अलपत्र",
+      "link": "https://gorkhapatraonline.com/news/232926",
+      "source": "Gorkhapatra",
+      "sourceUrl": "https://gorkhapatraonline.com/rss",
+      "pubDate": "2026-12-16T17:47:38+00:00",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "image": "https://gorkhapatraonline.com/storage/media/396752/conversions/alpatra-pul-original.jpg",
+      "images": [
+        "https://gorkhapatraonline.com/storage/media/396752/conversions/alpatra-pul-original.jpg"
+      ],
+      "description": "साजन परियारपर्वत, पुस १ गते । कुश्मा र फलेवास नगरपालिका जोड्ने मोटरेबल पुल निर्माण दुई वर्षदेखि अलपत्र परेको छ । निर्माण व्यवसायीले निर्धारित समयमा काम सम्पन्न नगरेपछि कुश्मा नगरपा..."
+    },
+    {
+      "id": "5e715a8c6b9ae2cb",
+      "title": "सिरियामा नेपाली शान्ति सैनिकमाथि आक्रमणलाई लिएर नेपालद्वारा कडा निन्दा",
+      "link": "https://gorkhapatraonline.com/news/232932",
+      "source": "Gorkhapatra",
+      "sourceUrl": "https://gorkhapatraonline.com/rss",
+      "pubDate": "2026-12-16T17:41:02+00:00",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "image": "https://gorkhapatraonline.com/storage/media/396762/conversions/forigen-original.jpg",
+      "images": [
+        "https://gorkhapatraonline.com/storage/media/396762/conversions/forigen-original.jpg"
+      ],
+      "description": "काठमाडौँ, पुस १ गते । सिरियामा संयुक्त राष्ट्रसङ्घीय डिसइन्गेजमेन्ट अब्जर्भर फोर्स (यूएनडीओएफ) अन्तर्गत कार्यरत नेपाली शान्ति सैनिकमाथि आज भएको आक्रमणप्रति नेपाल सरकारले गहिरो स्त..."
+    },
+    {
+      "id": "413ddcc9d5cb5a67",
+      "title": "इजरायली आक्रमणबाट नेपाली शान्ति सैनिक मारिएको घटनामा कसले के- भने ?",
+      "link": "https://baahrakhari.com/detail/510340",
+      "source": "Baahrakhari",
+      "sourceUrl": "https://baahrakhari.com/feed",
+      "pubDate": "2026-12-16T17:37:52+00:00",
+      "categories": [
+        "politics",
+        "business",
+        "society"
+      ],
+      "image": "",
+      "images": [],
+      "description": ""
+    },
+    {
+      "id": "040132648d0d4374",
+      "title": "नेक्सजेन म्यानेजमेन्टको खुद नाफा ३५ लाख, चुक्ता पुँजी ५० करोड",
+      "link": "https://newsofnepal.com/2026/12/16/800306/",
+      "source": "News of Nepal",
+      "sourceUrl": "https://newsofnepal.com/feed/",
+      "pubDate": "2026-12-16T17:37:15+00:00",
+      "categories": [
+        "politics",
+        "business",
+        "sports"
+      ],
+      "image": "https://newsofnepal.com/wp-content/uploads/2026/12/639330362643554862-150x150.png",
+      "images": [
+        "https://newsofnepal.com/wp-content/uploads/2026/12/639330362643554862-150x150.png"
+      ],
+      "description": "काठमाडौं। नेक्सजेन म्यानेजमेन्ट एन्ड इक्विटी सोलुसन्स लिमिटेडले चालु आर्थिक वर्ष २०८२/०८३ को ६ महिनामा ३५ लाख ५४ हजार रुपैयाँ खुद नाफा कमाएको छ। कम्पनीले सार्वजनिक गरेको प्रगति विवरणअनुसार ५० करोड रुपैयाँ चुक्ता पुँजी रहेको कम्पनीले समीक्षा अवधिमा उक्त नाफा आर्जन गरेको हो। समीक्षा अवधिमा कम्पनीको कुल लगानी ८० करोड ४५ लाख रुपैयाँ पुगेको छ। त्यस्तै, […]"
+    },
     {
       "id": "f610fb235a40212e",
       "title": "‘अपाङ्गता भएका व्यक्तिहरुलाई अवसरको खाँचो’",
@@ -292,7 +504,7 @@
     },
     {
       "id": "b6158da063436bd8",
-      "title": "सिरियामा 'भुलवश भएको' भनिएको इजरेली हमलामा दुई नेपाली शान्ति सैनिकको मृत्यु, कम्तीमा १२ जना घाइते, इजरेलद्वारा नेपालसमक्ष क्षमायाचना",
+      "title": "सिरियामा 'भुलवश भएको' भनिएको इजरेली हमलामा कम्तीमा दुई नेपाली शान्ति सैनिकको मृत्यु, १२ जना घाइते, इजरेलद्वारा नेपालसमक्ष क्षमायाचना",
       "link": "https://www.bbc.com/nepali/articles/c65y1nn4dgedo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News नेपाली",
       "sourceUrl": "http://feeds.bbci.co.uk/nepali/rss.xml",
@@ -309,23 +521,6 @@
       "description": "सिरियामा इजरेलले 'भुलवश' भएको भनेको आक्रमणमा त्यहाँ कार्यरत नेपाली शान्ति सैनिकको मृत्यु भएको अधिकारीहरूले बताएका छन्।"
     },
     {
-      "id": "b0c45c581e879478",
-      "title": "चिसो बढेसँगै काठमाडौँमा विद्युतको माग ६९३ मेगावाट पुग्यो",
-      "link": "https://gorkhapatraonline.com/news/232922",
-      "source": "Gorkhapatra",
-      "sourceUrl": "https://gorkhapatraonline.com/rss",
-      "pubDate": "2026-12-16T16:43:07+00:00",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "image": "https://gorkhapatraonline.com/storage/media/396748/conversions/5f-original.jpg",
-      "images": [
-        "https://gorkhapatraonline.com/storage/media/396748/conversions/5f-original.jpg"
-      ],
-      "description": "काठमाडौँ, पुस १ गते । चिसो बढेसँगै काठमाडौँमा विद्युतको माग उल्लेख्य रूपमा बढेको छ ।नेपाल विद्युत् प्राधिकरणका अनुसार आज साँझ ६ः१५ बजे काठमाडौँको विद्युतको माग अहिलेसम्मकै उच्च ६९३..."
-    },
-    {
       "id": "ce601b6a5611b810",
       "title": "१० हजार लगानीबाट करोडौँको व्यवसाय, ५२ जनालाई रोजगारी दिँदै डिल्लीराज",
       "link": "https://nepalnews.com/2026/12/16/dilliraj-creates-multi-million-rupee-business-with-10000-investment-employs-52-people/",
@@ -340,23 +535,6 @@
       "image": "",
       "images": [],
       "description": "धनगढी । कैलालीको गोदावरी नगरपालिका–३, मालाखेतीका डिल्लीराज जोशी व्यावसायिक च्याउखेतीबाट सफल उद्यमी बनेका छन् । १७ वर्षअघि १० हजार रुपैयाँ लगानीबाट सुरु गरेको च्याउखेती विस्तार गर्दै उनले अहिले करोडौँ रुपैयाँको व्यवसाय सञ्चालन गरिरहेका छन् । जोशीले हाल मालाखेतीमा त्रिपुरा मसरुम एग्रो एण्ड हाउस फार्म सञ्चालन गरी च्याउ उत्पादन तथा बिक्री गर्दै आएका छन् । सामान्य […]"
-    },
-    {
-      "id": "7b14ec6ae7e474fc",
-      "title": "खरेलको तीनै दाजुभाइ विद्यावारिधिधारी",
-      "link": "https://gorkhapatraonline.com/news/232921",
-      "source": "Gorkhapatra",
-      "sourceUrl": "https://gorkhapatraonline.com/rss",
-      "pubDate": "2026-12-16T16:34:44+00:00",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "image": "https://gorkhapatraonline.com/storage/media/396747/conversions/j-1-original.jpg",
-      "images": [
-        "https://gorkhapatraonline.com/storage/media/396747/conversions/j-1-original.jpg"
-      ],
-      "description": "गोरखापत्र अनलाइनकाठमाडौं, पुस १ गते । पूर्व सञ्चारमन्त्री तथा रास्वपाका प्रवक्ता जगदीश खरेलको तीनै दाजुभाइ विद्याबारिधि प्राप्त गर्नुभएको छ । खरेलले पनि विद्याबारिधि गरेसँगै उहाँका..."
     },
     {
       "id": "ce47ede23f256970",
@@ -390,23 +568,6 @@
         "https://npcdn.ratopati.com/media/news/shishir-khanal-(1)_5FzEzgUO13.webp"
       ],
       "description": "काठमाडौँ । परराष्ट्र मन्त्री शिशिर खनालले सिरियामा संयुक्त राष्ट्रसङ्घीय शान्ति मिसनमा कार्यरत नेपाली शान्ति सैनिकको मृत्यु भएको घटनाप्रति गहिरो दुःख व्यक्त गर्दै उक्त घटनाको कडा निन्दा गरेका छन् । परराष्ट्र मन्त्री खनालले संयुक्त राष्ट्रसङ्घीय कर्मचारी तथा"
-    },
-    {
-      "id": "2b1c2e7ed6366656",
-      "title": "पोखरामा आगलागी हुँदा एक जनाको मृत्यु",
-      "link": "https://gorkhapatraonline.com/news/232920",
-      "source": "Gorkhapatra",
-      "sourceUrl": "https://gorkhapatraonline.com/rss",
-      "pubDate": "2026-12-16T16:31:31+00:00",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "image": "https://gorkhapatraonline.com/storage/media/396745/conversions/images-original.jpg",
-      "images": [
-        "https://gorkhapatraonline.com/storage/media/396745/conversions/images-original.jpg"
-      ],
-      "description": "कास्की, पुस १ गते । पोखरा महानगरपालिका–२६ घैँटेखोरमा आगलागी हुँदा एक जनाको मृत्यु भएको छ । स्थानीय खौमाया गुरुङको तीनतले घरको पहिलो तलामा रहेको कोठामा आज साँझ करिब ७ बजे आगलागी भएक..."
     },
     {
       "id": "f8f347fc699d7c94",
@@ -546,22 +707,6 @@
       "image": "",
       "images": [],
       "description": "बुधबार मन्त्रिपरिषद् बैठकपछि सञ्चारकर्मीसँग कुरा गर्दै मन्त्री पोखरेलले चिकित्सा शिक्षा सुधारका लागि डा. गोविन्द केसीले गरेको योगदानको सरकारले सम्मान गर्ने बताए । उनले डा. केसीले उठाउँदै आएका चिकित्सा शिक्षा क्षेत्रको सुधार र काठमाडौं बाहिर मेडिकल कलेज विस्तार गर्ने विषयमा सरकार सकारात्मक रहेको बताए ।"
-    },
-    {
-      "id": "24c4ce92f656c795",
-      "title": "इजरायलको आक्रमणमा दुई नेपाली शान्ति सैनिकको ज्यान गएको अन्तर्राष्ट्रिय मिडियाको दाबी",
-      "link": "https://baahrakhari.com/detail/510337",
-      "source": "Baahrakhari",
-      "sourceUrl": "https://baahrakhari.com/feed",
-      "pubDate": "2026-12-16T16:20:46+00:00",
-      "categories": [
-        "politics",
-        "business",
-        "society"
-      ],
-      "image": "",
-      "images": [],
-      "description": ""
     },
     {
       "id": "66be9d2f34b46671",
@@ -814,21 +959,6 @@
       "description": "एमबीबीएसका सिट बढाउन गेटामा उपलब्ध जनशक्तिको विवरणमै कैफियत देखिएको छ । मन्त्रीले सार्वजनिक गरेका ७८ जनामध्ये कतिपयले नियुक्तिपत्र पाएका छैनन्, कतिपयले राजीनामा दिइसकेका छन्, केही अन्यत्रै कार्यरत छन् ।"
     },
     {
-      "id": "11261dd4309b42a0",
-      "title": "गोर्खा सैनिकका माग न्यायोचित रूपमा सम्बोधन गर्नुपर्छ : परराष्ट्रमन्त्री खनाल",
-      "link": "https://nepallive.com/story/354391",
-      "source": "Nepal Live",
-      "sourceUrl": "https://nepallive.com/feed",
-      "pubDate": "2026-12-16T16:01:49+00:00",
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "image": "",
-      "images": [],
-      "description": "परराष्ट्रमन्त्री शिशिर खनाल र बेलायतका भेट्रान्स तथा जनसम्बन्धसम्बन्धी मन्त्री क्याल्भिन बेलीबीच भर्चुअल छलफल भएको छ ।"
-    },
-    {
       "id": "c46943ae7e2475e0",
       "title": "भिक्टोरियाज सिक्रेट्सकी शिल्पी अर्पणा रायमाझी",
       "link": "https://newsofnepal.com/2026/12/16/800287/",
@@ -885,22 +1015,6 @@
       "description": "धनकुटामा अटिजम भएका ७ वर्षिय बालक रहस्यमय तरिकाले हराइरहेका छन् । ६ दिनअघि स्कुलबाट फुत्त बाहिर निस्किएको देखिएका रियान्सको अवस्था पत्ता लगाउन करिब ९० जनाको सुरक्षाकर्मीको टोली, ड्रोन कुकुर र स्थानीयहरू समेत संलग्न भएर खोज्दा पनि उनको अवस्था पत्ता लागेको छैन ।"
     },
     {
-      "id": "52b59bbe59fec41f",
-      "title": "कविद्वय न्यौपाने र सत्याललाई सम्मानको घोषणा",
-      "link": "https://baahrakhari.com/detail/510336",
-      "source": "Baahrakhari",
-      "sourceUrl": "https://baahrakhari.com/feed",
-      "pubDate": "2026-12-16T15:58:00+00:00",
-      "categories": [
-        "politics",
-        "business",
-        "society"
-      ],
-      "image": "",
-      "images": [],
-      "description": ""
-    },
-    {
       "id": "434626e5d0bdbb82",
       "title": "पोखरामा घरमा आगलागी हुँदा ५३ वर्षीया महिलाको मृत्यु",
       "link": "https://www.ratopati.com/story/612236/53-year-old-woman-dies-in-house-fire-in-pokhara",
@@ -954,23 +1068,6 @@
       "description": "हिमालयन बुलियनसँगको कारोबारमा ठगिएको भन्दै उपभोक्ता अदालतमा मुद्दा तथा वाणिज्य विभागमा समेत करिब आधा दर्जन उजुरी परेका छन् ।"
     },
     {
-      "id": "aa40ffcc5c322227",
-      "title": "भोटेकोशी बाढीपीडित परिवारलाई थप एक लाख राहत दिने सरकारको निर्णय",
-      "link": "https://www.ratopati.com/story/612235/government-decides-to-provide-additional-relief-of-rs-100000-to-bhotekoshi-flood-affected-families",
-      "source": "Ratopati",
-      "sourceUrl": "https://ratopati.com/feed",
-      "pubDate": "2026-12-16T15:54:39+00:00",
-      "categories": [
-        "politics",
-        "sports"
-      ],
-      "image": "https://npcdn.ratopati.com/media/news/rasuwa-bhotekoshi-trishuli-flood_npl-(1)_elSzvO7BEh.webp",
-      "images": [
-        "https://npcdn.ratopati.com/media/news/rasuwa-bhotekoshi-trishuli-flood_npl-(1)_elSzvO7BEh.webp"
-      ],
-      "description": "काठमाडौँ । सरकारले भोटेकोशी बाढीबाट प्रभावित परिवारलाई प्रतिपरिवार थप एक लाख रुपैयाँका दरले नगद राहत उपलब्ध गराउने निर्णय गरेको छ । मंगलबार बसेको मन्त्रिपरिषद् बैठकले बाढीपीडित परिवारलाई थप एक लाख रुपैयाँ राहत उपलब्ध गराउने निर्णय गरेको"
-    },
-    {
       "id": "aa195581c9007425",
       "title": "बाल यौन शोषणका सामग्री रोक्न मेटा, एप्पल र गुगल असफल : एक प्रतिवेदन",
       "link": "https://www.ratopati.com/story/612234/meta-apple-and-google-fail-to-stop-child-sexual-abuse-content-report",
@@ -1004,21 +1101,6 @@
       "image": "",
       "images": [],
       "description": "साउनमै कोशी मुख्यमन्त्री कार्कीलाई फाल्न चाहेका थिए एमाले अध्यक्ष ओलीले । कुनै बेला ओलीलाई दरिलो साथ दिएका कार्की अहिले भने विद्या भण्डारी र शंकर पोखरेलको साथ पाएर संसदीय दलको नेतामा यथावत् रहेका छन् ।"
-    },
-    {
-      "id": "6655d9fad3721ac5",
-      "title": "प्रतिनिधिसभा अधिवेशन सञ्चालनबारे सभामुख अर्यालले लिए कानुनविद्को सुझाव",
-      "link": "https://nepallive.com/story/354390",
-      "source": "Nepal Live",
-      "sourceUrl": "https://nepallive.com/feed",
-      "pubDate": "2026-12-16T15:51:00+00:00",
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "image": "",
-      "images": [],
-      "description": "सभामुख डोलप्रसाद अर्यालले प्रतिनिधिसभाको अधिवेशन सञ्चालनका विषयमा संविधानविद् तथा वरिष्ठ कानुनविद्हरूसँग परामर्श गरेका छन् ।"
     },
     {
       "id": "c7404287efea0785",
@@ -1055,22 +1137,6 @@
       "description": "KATHMANDU: Khabarhub brings you a glimpse of major developments of the day in Nepal, including politics, business/economy, sports, entertainment, and more. Nepali Congress Joint General Secretary Ramhari Khatiwada arrested on fraud charges Nepali Congress (NC) Joint General Secretary Ramhari Khatiwada has been arrested on charges of fraud and criminal breach of trust. The District Police […]"
     },
     {
-      "id": "d8d9a6db1602a0df",
-      "title": "एसीसी यू–१९ महिला एसिया कपमा नेपाल जितविहीन",
-      "link": "https://baahrakhari.com/detail/510335",
-      "source": "Baahrakhari",
-      "sourceUrl": "https://baahrakhari.com/feed",
-      "pubDate": "2026-12-16T15:43:30+00:00",
-      "categories": [
-        "politics",
-        "business",
-        "society"
-      ],
-      "image": "",
-      "images": [],
-      "description": ""
-    },
-    {
       "id": "ac06740d561f97f7",
       "title": "कर्मचारीको मोबाइल नियन्त्रण : सर्वोच्चले दियो कारण देखाउ आदेश",
       "link": "https://himalpress.com/2026/12/control-of-employees-mobile-phones/",
@@ -1085,21 +1151,6 @@
       "image": "",
       "images": [],
       "description": "काठमाडौँ- सर्वोच्च अदालतले नागरिकको मोबाइल फोन नियन्त्रणमा लिइएको विषयमा दायर रिट निवेदनमाथि सरकारका नाममा कारण देखाउ आदेश जारी गरेको छ। न्यायाधीश टेकप्रसाद ढुंगानाको एकल इजलासले बुधबार सरकारका नाममा कारण देखाउ आदेश जारी गर्दै १५ दिनभित्र लिखित जवाफ पेस गर्न आदेश दिएको हो। अदालतले उक्त विवादमा अन्तरिम आदेश जारी गर्ने वा नगर्ने भन्ने विषयमा छलफल गर्न दुवै […]"
-    },
-    {
-      "id": "29f80037eca11be1",
-      "title": "विपद् जोखिम न्यूनीकरणका लागि सबै निकायबीच समन्वय आवश्यक : मुख्यमन्त्री भट्ट",
-      "link": "https://nepallive.com/story/354389",
-      "source": "Nepal Live",
-      "sourceUrl": "https://nepallive.com/feed",
-      "pubDate": "2026-12-16T15:42:00+00:00",
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "image": "",
-      "images": [],
-      "description": "सुदूरपश्चिम प्रदेशका मुख्यमन्त्री खगराज भट्टले विपद् जोखिम न्यूनीकरणका लागि सबै निकायबीच समन्वय गर्दै पूर्वतयारी र प्रतिकार्य क्षमता सुदृढ बनाउनुपर्ने बताएका छन् ।"
     },
     {
       "id": "532ed0f5b257c52f",
@@ -1239,38 +1290,6 @@
       "image": "",
       "images": [],
       "description": "काठमाडौं। नेपाली कांग्रेसका महामन्त्री प्रदीप पौडेलले पार्टीभित्रको विवाद कानुनी प्रक्रियामा रहेकाले अहिले नै पार्टी औपचारिक रूपमा विभाजित भइसकेको भन्न नमिल्ने बताएका छन्। एक अन्तर्वार्तामा उनले असन्तुष्ट पक्षले अदालतमा मुद्दा दायर गरिसकेकाले फैसला नआएसम्म समानान्तर गतिविधि गर्नु कानुनी मर्यादाविपरीत हुने बताए। पौडेलले पार्टी विधि र विधानअनुसार चल्ने भन्दै अदालत र निर्वाचन आयोगले कार्यसमितिलाई वैधानिकता दिइसकेको अवस्थामा […]"
-    },
-    {
-      "id": "cffc3e246cdc61ea",
-      "title": "कर्मचारीको फोन कब्जा प्रकरण : सर्वोच्चले दियो कारण देखाउ आदेश",
-      "link": "https://nepallive.com/story/354388",
-      "source": "Nepal Live",
-      "sourceUrl": "https://nepallive.com/feed",
-      "pubDate": "2026-12-16T15:23:00+00:00",
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "image": "",
-      "images": [],
-      "description": "न्यायाधीश टेकप्रसाद ढुंगानाको एकल इजलासले आज सरकारका नाममा कारण देखाउ आदेश जारी गर्दै १५ दिनभित्र लिखित जबाफ पेस गर्न आदेश दिएको हो ।"
-    },
-    {
-      "id": "e1e689f074fe72a4",
-      "title": "चिसो बढेसँगै काठमाडौंमा विद्युत् माग हालसम्मकै उच्च, ६९३ मेगावाट पुग्यो",
-      "link": "https://rajdhanidaily.com/id/153171/",
-      "source": "Rajdhani Daily",
-      "sourceUrl": "https://rajdhanidaily.com/feed/",
-      "pubDate": "2026-12-16T15:22:34+00:00",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "image": "https://rajdhanidaily.com/wp-content/uploads/2026/07/pradhikaran-nea-electricty.jpg",
-      "images": [
-        "https://rajdhanidaily.com/wp-content/uploads/2026/07/pradhikaran-nea-electricty.jpg"
-      ],
-      "description": "काठमाडौं । चिसो बढेसँगै काठमाडौंमा विद्युतको माग उल्लेख्य रूपमा बढेको छ । नेपाल विद्युत् प्राधिकरणका अनुसार आज साँझ ६ः१५ बजे काठमाडौंको विद्युत् माग अहिलेसम्मकै उच्च ६९३ मेगावाट पुगेको छ । प्राधिकरणको भार प्रेषण केन्द्रका अनुसार बढ्दो विद्युत् माग व्यवस्थापन गर्न विद्युतकर्मीहरू पूर्ण सजगता र सतर्कताका साथ निरन्तर खटिरहेका छन् । The post चिसो बढेसँगै काठमाडौंमा विद्युत् माग हालसम्मकै उच्च, ६९३ मेगावाट पुग्यो appeared first on राजधानी राष्ट्रिय दैनिक (लोकप्रिय राष्ट्रिय दैनिक)-RajdhaniDaily.com -"
     },
     {
       "id": "d70dc803cb31c082",
@@ -2135,23 +2154,6 @@
       "description": "काठमाडौँ। राष्ट्रिय विपद् जोखिम न्यूनीकरण तथा व्यवस्थापन प्राधिकरणले रसुवा–भोटेकोशी, कालीगण्डकी र बूढीगण्डकी बाढी प्रभावित क्षेत्रका नागरिकलाई राहत, बसोबास तथा निजी आवास पुनर्निर्माणका लागि अनुदान वितरण र बजेट निकासाको काम तीव्र बनाइएको जनाएको छ। प्राधिकरणले सार्वजनिक गरेको पछिल्लो विवरणअनुसार केन्द्रीय विपद् व्यवस्थापन कोषबाट जिल्ला तथा स्थानीय विपद् व्यवस्थापन कोषमा १ अर्ब ५८ करोड ६६ लाख रुपैयाँ […]"
     },
     {
-      "id": "24baa70da2f712a5",
-      "title": "प्रतिनिधिसभाको अधिवेशन सञ्चालन सम्बन्धमा सभामुख अर्यालले गरे संविधानविद्सँग परामर्श",
-      "link": "https://rajdhanidaily.com/id/153168/",
-      "source": "Rajdhani Daily",
-      "sourceUrl": "https://rajdhanidaily.com/feed/",
-      "pubDate": "2026-12-16T13:50:01+00:00",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "image": "https://rajdhanidaily.com/wp-content/uploads/2026/12/sabhamukh-paramarsha.jpg",
-      "images": [
-        "https://rajdhanidaily.com/wp-content/uploads/2026/12/sabhamukh-paramarsha.jpg"
-      ],
-      "description": "काठमाडौं । सभामुख डोलप्रसाद (डीपी) अर्यालले राष्ट्रपति रामचन्द्र पौडेलबाट नेपालको संविधानको धारा ९३ को उपधारा (३) बमोजिम आह्वान भएको प्रतिनिधि सभाको अधिवेशन सञ्चालनका सम्बन्धमा संविधानविद् एवम् वरिष्ठ कानुनविद्हरूसँग परामर्श गरेका छन् । परामर्शका क्रममा आह्वान भएको अधिवेशन सञ्चालनका सम्बन्धमा विगतका संसदीय अभ्यास, संविधान तथा प्रचलित कानुनमा भएका व्यवस्था र अन्तर्राष्ट्रिय अभ्यासलगायतका विषयमा विस्तृत छलफल भएको […] The post प्रतिनिधिसभाको अधिवेशन सञ्चालन सम्बन्धमा सभामुख अर्यालले गरे संविधानविद्"
-    },
-    {
       "id": "43e73eb9a285c899",
       "title": "कांग्रेस सहमहामन्त्री रामहरि खतिवडा पक्राउ",
       "link": "https://newsofnepal.com/2026/12/16/800269/",
@@ -2203,23 +2205,6 @@
       "image": "",
       "images": [],
       "description": "काठमाडौँ। सभामुख डोलप्रसाद अर्यालले प्रतिनिधिसभाको अधिवेशन सञ्चालनका विषयमा संविधानविद् तथा वरिष्ठ कानुनविद्हरूसँग परामर्श गरेका छन्। राष्ट्रपति रामचन्द्र पौडेलले नेपालको संविधानको धारा ९३ को उपधारा (३) बमोजिम आह्वान गरेको प्रतिनिधिसभा अधिवेशन सञ्चालनका सम्बन्धमा सभामुख अर्यालले आज परामर्श गरेका हुन्। परामर्शका क्रममा अधिवेशन सञ्चालनका लागि विगतका संसदीय अभ्यास, संविधान तथा प्रचलित कानुनका व्यवस्था र अन्तर्राष्ट्रिय अभ्यासलगायत विषयमा […]"
-    },
-    {
-      "id": "a1f890f2850f1964",
-      "title": "सामाजिक सुरक्षा प्रणाली एकीकृत र प्रविधिमैत्री बनाइने",
-      "link": "https://www.ratopati.com/story/612213/the-social-security-system-will-be-made-integrated-and-technology-friendly",
-      "source": "Ratopati",
-      "sourceUrl": "https://ratopati.com/feed",
-      "pubDate": "2026-12-16T13:46:48+00:00",
-      "categories": [
-        "politics",
-        "sports"
-      ],
-      "image": "https://npcdn.ratopati.com/media/news/sita-badi_mZUBmQOVsr.webp",
-      "images": [
-        "https://npcdn.ratopati.com/media/news/sita-badi_mZUBmQOVsr.webp"
-      ],
-      "description": "काठमाडौँ। सामाजिक सुरक्षा कार्यक्रमलाई थप प्रभावकारी, पारदर्शी र लक्षित वर्गमैत्री बनाउन सरकारले एकीकृत सामाजिक सुरक्षा लगत प्रणाली (इन्टिग्रेटेड सोसल प्रोटेक्सन रजिस्ट्री–आइएसपिआर) कार्यान्वयनलाई प्राथमिकतामा राखेको छ। महिला, बालबालिका, लैङ्गिक तथा यौनिक अल्पसङ्ख्यक र सामाजिक सुरक्षामन्त्री सीता बादीले"
     },
     {
       "id": "762c83d2fb918e8d",
@@ -2307,23 +2292,6 @@
       "image": "",
       "images": [],
       "description": "तोकिएका मालसामान ढुवानीमा बीमा गर्दा लाग्ने बीमा शुल्क न्यूनतम १ सय रुपैयाँ कायम गर्नुपर्ने मस्यौदामा उल्लेख छ ।"
-    },
-    {
-      "id": "7177f1e85c1f26d6",
-      "title": "करिब ३ करोड ठगी आरोपमा कांग्रेस सहमहामन्त्री रामहरि खतिवडा पक्राउ",
-      "link": "https://rajdhanidaily.com/id/153166/",
-      "source": "Rajdhani Daily",
-      "sourceUrl": "https://rajdhanidaily.com/feed/",
-      "pubDate": "2026-12-16T13:40:46+00:00",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "image": "https://rajdhanidaily.com/wp-content/uploads/2025/04/Ram-Hari-Khatiwada.jpeg",
-      "images": [
-        "https://rajdhanidaily.com/wp-content/uploads/2025/04/Ram-Hari-Khatiwada.jpeg"
-      ],
-      "description": "काठमाडौं । नेपाली कांग्रेसका सहमहामन्त्री रामहरि खतिवडा ठगी तथा आपराधिक विश्वासघातको आरोपमा पक्राउ परेका छन् । जिल्ला प्रहरी परिसर भक्तपुरबाट खटिएको प्रहरी टोलीले उनलाई बुधबार साँझ काठमाडौंको घट्टेकुलोबाट पक्राउ गरेको हो । उपत्यका प्रहरी कार्यालय रानीपोखरीका प्रमुख एआईजी सुशीलसिंह राठौरका अनुसार खतिवडालाई ठगी तथा आपराधिक विश्वासघातसम्बन्धी कसुरमा पक्राउ गरिएको हो । उनलाई पक्राउ गर्न जिल्ला […] The post करिब ३ करोड ठगी आरोपमा कांग्रेस सहमहामन्त्री रामहरि खतिवडा पक्राउ appeared first on राजधानी रा"
     },
     {
       "id": "aedf63b8ac847846",
@@ -2606,24 +2574,6 @@
       "description": "काठमाडौं। घरेलु मैदानमा पहिलो खेलमै हार, त्यो पनि ओडीआई डेब्यु गर्दै गरेको टोली इटलीसँग। मैदानमा ‘थाइल्याण्ड, थाइल्याण्ड’को हुटिङ। यो नतिजा पनि अनपेक्षित थिएन भनेर केही तर्क गर्न सकिन्छ। विपक्षी टोली नेपालमा आएर तयारी गरिरहँदा नेपाली टोलीका आधाउधी खेलाडी थाइल्याण्डमा थिए। रोहित पौडेलको विवाहमा पुगेका खेलाडी प्लेअफ सुरु हुनु ठीक अघि ‘होलिडे मुड’मा थिए। त्यसैबेला राष्ट्रिय […] The post एक जितले नेपाललाई ग्लोबल क्वालिफायरको टिकट, दुवै खेल हारे रनरेटको भर appeared first on BIZMANDU ."
     },
     {
-      "id": "bc2881e1ddb61431",
-      "title": "राष्ट्रपतिबाट आह्वान गरिएको अधिवेशनलाई बेवास्ता गर्न मिल्दैन : संविधानविद् आचार्य",
-      "link": "https://www.onlinekhabar.com/2026/12/2078617/the-convention-called-by-the-president-cannot-be-ignored-constitutional-scholar-acharya",
-      "source": "Online Khabar",
-      "sourceUrl": "https://www.onlinekhabar.com/feed",
-      "pubDate": "2026-12-16T12:49:08+00:00",
-      "categories": [
-        "politics",
-        "business",
-        "sports",
-        "technology",
-        "entertainment"
-      ],
-      "image": "",
-      "images": [],
-      "description": "१ पुस, काठमाडौं । संविधानविद् एवं वरिष्ठ अधिवक्ता भीमार्जुन आचार्यले संविधानको धारा ९३ को उपधारा ३ बमोजिम प्रतिनिधि सभाको अधिवेशन आह्वान गर्ने व्यवस्थाले सरकारलाई संसदप्रति जवाफदेही बनाउन महत्त्वपूर्ण भूमिका खेल्ने बताएका छन् । सभामुख डोलप्रसाद अर्यालसँग विशेष अधिवेशन आह्वानको संवैधानिक व्यवस्थालगायत विषयमा भएको छलफलपछि सञ्चारकर्मीसँग कुरा गर्दै उनले उक्त व्यवस्था सरकारलाई संसदप्रति उत्तरदायी बनाउने महत्वपूर्ण […]"
-    },
-    {
       "id": "b2ab28d8f32053ef",
       "title": "संसद्को विशेष अधिवेशनबारे सभामुखले गरे संविधानविद्हरूसँग परामर्श",
       "link": "https://www.nepalviews.com/story/429374/speaker-consults-constitutional-experts-on-special-session-of-parliament",
@@ -2762,24 +2712,6 @@
       "image": "",
       "images": [],
       "description": "काठमाडौँ – नेपाली कम्युनिस्ट पार्टी (नेकपा) ले संसदको विशेष अधिवेशनमा सरकारका गलत क्रियाकलापको भण्डाफोर गर्ने निर्णय गरेको छ। पार्टी मुख्यालय पेरिसडाँडामा बुधबार बसेको नेकपा केन्द्रीय कार्यसंयोजन समिति बैठकले सरकार निरंकुश ढंगले चलेको, संसद् छल्ने र अध्यादेशबाट देश चलाउने प्रवृत्ति देखिएको भन्दै विशेष अधिवेशनमा गलत प्रावधानको भण्डाफोर गर्ने निर्णय गरेको नेकपा प्रवक्ता प्रकाश ज्वालाले जानकारी दिए। […]"
-    },
-    {
-      "id": "0b7c59226b8afdd5",
-      "title": "कर्मचारीका मोबाइल नियन्त्रण प्रकरणमा सर्वोच्चद्वारा सरकारसँग जवाफ माग",
-      "link": "https://newsofnepal.com/2026/12/16/800254/",
-      "source": "News of Nepal",
-      "sourceUrl": "https://newsofnepal.com/feed/",
-      "pubDate": "2026-12-16T12:27:42+00:00",
-      "categories": [
-        "politics",
-        "business",
-        "sports"
-      ],
-      "image": "https://newsofnepal.com/wp-content/uploads/2024/04/sarbacho-150x150.jpg",
-      "images": [
-        "https://newsofnepal.com/wp-content/uploads/2024/04/sarbacho-150x150.jpg"
-      ],
-      "description": "काठमाडौँ । सरकारी कर्मचारीका मोबाइल फोन नियन्त्रणमा लिने प्रहरीको कदमविरुद्ध परेको रिटमा सर्वोच्च अदालतले सरकारका नाममा कारण देखाउ आदेश जारी गरेको छ । बुधबार रिटमाथि सुनुवाइ गर्दै सर्वोच्च अदालतले सरकारसँग मोबाइल नियन्त्रणमा लिनुको कानुनी आधार र औचित्यबारे जवाफ मागेको हो । साथै, अन्तरिम आदेश जारी गर्ने वा नगर्ने विषयमा छलफल गर्न दुवै पक्षलाई आगामी पुस […]"
     },
     {
       "id": "18f6f3503194be9e",
@@ -3093,23 +3025,6 @@
         "https://media.arthasarokar.com/uploads/2026/04/Cabinate-Meeting.jpg"
       ],
       "description": "काठमाडौँ । सरकारले एसियाली विकास बैंक (एडिबी)बाट ऋण स्वीकार गर्ने निर्णय गरेको छ । बुधबार बसेको मन्त्रिपरिषद्को बैठकले एडिबीबाट प्राप्त हुने ५० मिलियन अमेरिकी डलर बराबरको सहुलियतपूर्ण ऋण स्वीकार गर्ने निर्णय गरेको हो । एडिबीबाट प्राप्त हुने उक्त ऋण काठमाडौँ उपत्यका खानेपानी आपूर्ति क्षेत्र सुधार कार्यक्रमको उपकार्यक्रम-१ का लागि उपयोग गरिने सरकारका प्रवक्ता तथा शिक्षामन्त्री Continue reading \"ऋणमाथि ऋण थपिँदैः एडिबीको ५० मिलियन डलर ऋण स्वीकार गर्ने सरकारको निर्णय, कहाँ प्रयोग हुन्छ ?\""
-    },
-    {
-      "id": "663ecc5aa6d5901d",
-      "title": "एमाले कोशी संसदीय दलको नेतामा हिक्मतकुमार कार्की विजयी, मेन्याङ्बोलाई ६ मतले हराए",
-      "link": "https://rajdhanidaily.com/id/153165/",
-      "source": "Rajdhani Daily",
-      "sourceUrl": "https://rajdhanidaily.com/feed/",
-      "pubDate": "2026-12-16T11:38:06+00:00",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "image": "https://rajdhanidaily.com/wp-content/uploads/2026/06/Hikmat-kumar-karki.jpg",
-      "images": [
-        "https://rajdhanidaily.com/wp-content/uploads/2026/06/Hikmat-kumar-karki.jpg"
-      ],
-      "description": "विराटनगर । नेकपा एमाले कोशी प्रदेश संसदीय दलको नेतामा मुख्यमन्त्री हिक्मतकुमार कार्की निर्वाचित भएका छन् । बुधबार भएको निर्वाचनमा प्रतिस्पर्धी तिलकुमार मेन्याङ्बोलाई ६ मतले पराजित गर्दै कार्की पुनः दलको नेतामा निर्वाचित भएका हुन् । निर्वाचनमा कुल ३९ मत खसेको थियो । त्यसमध्ये कार्कीले २२ मत प्राप्त गर्दा मेन्याङ्बोले १६ मत पाए । एक मत भने […] The post एमाले कोशी संसदीय दलको नेतामा हिक्मतकुमार कार्की विजयी, मेन्याङ्बोलाई ६ मतले हराए appeared first on राजधानी राष्ट्रिय दैनिक (लोकप्रिय राष्ट्रिय दैन"
     },
     {
       "id": "05b6ed7848b461d8",
@@ -3576,23 +3491,6 @@
       "description": "काठमाडौं। साताको तेस्रो कारोबार दिन बुधबार सेयर बजारमा झिनो सुधार देखिएको छ । पछिल्ला तीन कारोबार दिनदेखि घटिरहेको नेप्से आज भने थोरै बढेर बन्द भएको हो। नेपाल स्टक एक्सचेन्ज (नेप्से) परिसूचक ३.९१ अंक बढेर २५७८.६३ विन्दुमा पुगेको छ। सेन्सेटिभ इण्डेक्स १.२३ अंक, फ्लोट इण्डेक्स ०.३५ अंक र सेन्सेटिभ फ्लोट इण्डेक्स ०.४१ अंक बढेको छ। १३ ..."
     },
     {
-      "id": "a08a6e20befa58f0",
-      "title": "कर्मचारीको मोबाइल कब्जामा लिने कार्यविरुद्ध सर्वोच्चमा रिट, गृह र प्रहरीलाई छलफलमा बोलाइयो",
-      "link": "https://rajdhanidaily.com/id/153164/",
-      "source": "Rajdhani Daily",
-      "sourceUrl": "https://rajdhanidaily.com/feed/",
-      "pubDate": "2026-12-16T10:15:46+00:00",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "image": "https://rajdhanidaily.com/wp-content/uploads/2023/04/2121434_Supreme-Court_Sarbachcho-Adalat.jpg",
-      "images": [
-        "https://rajdhanidaily.com/wp-content/uploads/2023/04/2121434_Supreme-Court_Sarbachcho-Adalat.jpg"
-      ],
-      "description": "काठमाडौं । सरकारी तथा सार्वजनिक निकायका कर्मचारीको मोबाइल फोन नियन्त्रणमा लिने कार्यले व्यक्तिको वैयक्तिक गोपनीयताको हक उल्लंघन गरेको दाबीसहित सर्वोच्च अदालतमा दायर रिटमा अदालतले गृह मन्त्रालय, प्रहरी प्रधान कार्यालय र राष्ट्रिय सतर्कता केन्द्रलाई छलफलका लागि बोलाएको छ । कर्मचारीको मोबाइल फोन कब्जामा लिने, त्यसमा रहेका व्यक्तिगत विवरण तथा संवाद हेर्ने र सूचना प्राप्त गर्ने कार्य […] The post कर्मचारीको मोबाइल कब्जामा लिने कार्यविरुद्ध सर्वोच्चमा रिट, गृह र प्रहरीलाई छलफलमा बोलाइयो appeared first"
-    },
-    {
       "id": "dea2b14e520bed8d",
       "title": "बैंकिङ कसुरको मुद्दामा दुर्गा प्रसाईंले पाए सफाइ, भने- ‘केपी ओलीले फसाउन खोजेका थिए’",
       "link": "https://arthasarokar.com/2026/12/durga-prasai-acquitted-in-banking-scandal-case-says-kp-oli-tried-to-frame-him.html",
@@ -3640,23 +3538,6 @@
         "https://media.arthasarokar.com/uploads/2025/07/nepse.jpg"
       ],
       "description": "काठमाडौँ । साताको कारोबारको तेश्रो दिन बुधबार सेयर बजार मापक नेप्से परिसूचक बढेको छ । बुधबार नेप्से परिसूचक ३.९१ अंकले बढेर २५७८.६३ बिन्दुमा पुगेको हो । नेप्सेमा कुल ३५७ कम्पनीको ९० लाख ९४ हजार ५४८ कित्ता सेयर खरिद बिक्री हुँदा रू. ३ अर्ब ४२ करोडमाथिको सेयर कारोबार भएको छ । आज सबैभन्दा धेरै कारोबार नेपाल Continue reading \"बुधबार ३.९१ अंकले बढ्यो नेप्से परिसूचक, बजार २५७८.६३ बिन्दुमा\""
-    },
-    {
-      "id": "365516ea07e81dbc",
-      "title": "प्रधानमन्त्रीसहित मन्त्रिपरिषद्का सदस्यलाई एचपीपीसीएलका उत्पादनको ‘कम्बो प्याक’ वितरण",
-      "link": "https://rajdhanidaily.com/id/153162/",
-      "source": "Rajdhani Daily",
-      "sourceUrl": "https://rajdhanidaily.com/feed/",
-      "pubDate": "2026-12-16T10:09:09+00:00",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "image": "https://rajdhanidaily.com/wp-content/uploads/2026/12/jadi-buti-1-scaled.jpg",
-      "images": [
-        "https://rajdhanidaily.com/wp-content/uploads/2026/12/jadi-buti-1-scaled.jpg"
-      ],
-      "description": "काठमाडौं । प्रधानमन्त्री बालेन्द्र शाहसहित मन्त्रिपरिषद्का सदस्यहरूलाई जडीबुटी उत्पादन तथा प्रशोधन कम्पनी लिमिटेड (एचपीपीसीएल) का उत्पादन समावेश गरिएको विशेष ‘कम्बो प्याक’ वितरण गरिएको छ । नेपाली जडीबुटी तथा सुगन्धित वनस्पतिको स्वदेशमै प्रशोधन र उपयोगलाई प्रोत्साहन गर्ने, स्वदेशी उत्पादनको प्रवद्र्धन गर्ने तथा नागरिकलाई नेपाली जडीबुटीजन्य सामग्री’bout जानकारी गराउने उद्देश्यले कृषि, वन तथा पर्यावरण मन्त्रालयले उक्त प्याक […] The post प्रधानमन्त्रीसहित मन्त्रिपरिषद्का सदस्यलाई एचपीपीसीएलका उत्पाद"
     },
     {
       "id": "b3446e756bbd30d3",
@@ -3725,23 +3606,6 @@
         "http://english.onlinekhabar.com/wp-content/uploads/2021/05/Bijuli-Electric-Light-electricity.jpg"
       ],
       "description": "Kathmandu, December 16 The government has decided to waive value-added tax (VAT) on household electricity consumption of up to 150 units per month, aiming to provide relief to domestic consumers. A Cabinet meeting on Wednesday decided to implement the VAT exemption from Poush 1 under Section 18(1) of the Economic Act, 2083. Under the decision, […] The post Govt waives VAT on monthly household electricity consumption up to 150 units appeared first on OnlineKhabar English News ."
-    },
-    {
-      "id": "7a0d897ae8936bc3",
-      "title": "नौ देशका लागि राजदूत सिफारिस, सबै करियर डिप्लोम्याट",
-      "link": "https://rajdhanidaily.com/id/153161/",
-      "source": "Rajdhani Daily",
-      "sourceUrl": "https://rajdhanidaily.com/feed/",
-      "pubDate": "2026-12-16T09:40:57+00:00",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "image": "https://rajdhanidaily.com/wp-content/uploads/2026/12/cabinet-last.jpg",
-      "images": [
-        "https://rajdhanidaily.com/wp-content/uploads/2026/12/cabinet-last.jpg"
-      ],
-      "description": "१२ मध्ये तीन देशमा अझै रिक्त, संसदीय सुनुवाइपछि नियुक्ति प्रक्रिया अघि बढ्ने काठमाडौं । सरकारले रिक्त रहेका १२ देशका राजदूतमध्ये नौ देशका लागि राजदूत सिफारिस गरेको छ । बुधबार बसेको मन्त्रिपरिषद् बैठकले परराष्ट्र मन्त्रालयका नौ सहसचिवलाई राजदूतमा सिफारिस गर्ने निर्णय गरेको हो । सिफारिसमा पर्ने सबै परराष्ट्र मन्त्रालयका करियर डिप्लोम्याट अर्थात् कूटनीतिक सेवाका कर्मचारी हुन् […] The post नौ देशका लागि राजदूत सिफारिस, सबै करियर डिप्लोम्याट appeared first on राजधानी राष्ट्रिय दैनिक (लोकप्रिय राष्ट्र"
     },
     {
       "id": "bfae4e4629df0959",
@@ -3847,23 +3711,6 @@
       "description": "काठमाडौं । सरकारले बर्दिबास, बुटवल र सुर्खेतमा मेडिकल कलेज बनाउने निर्णय गरेको छ । बुधबार बसेको मन्त्रिपरिषद्को बैठकले बर्दिबास, बुटवल र सुर्खेतमा मेडिकल कलेज बनाउने कार्यलाई निरन्तरता दिने निर्णय भएको सरकारका प्रवक्ता एवं शिक्षा तथा खेलकुदमन्त्री सस्मित पोखरेलले जानकारी दिए । ‘बर्दिबास मेडिकल कलेज पूर्वाधार आयोजना, बुटवल मेडिकल कलेज पूर्वाधार आयोजना र सुर्खेत मेडिकल कलेज ..."
     },
     {
-      "id": "b6e09715c109ea29",
-      "title": "नियमित अधिवेशनको तयारी भइरहेका बेला विशेष अधिवेशन आह्वान : सरकार",
-      "link": "https://rajdhanidaily.com/id/153160/",
-      "source": "Rajdhani Daily",
-      "sourceUrl": "https://rajdhanidaily.com/feed/",
-      "pubDate": "2026-12-16T09:08:53+00:00",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "image": "https://rajdhanidaily.com/wp-content/uploads/2026/08/Sasmit-Pokharel-After-Cabinet_NPL-3.jpeg",
-      "images": [
-        "https://rajdhanidaily.com/wp-content/uploads/2026/08/Sasmit-Pokharel-After-Cabinet_NPL-3.jpeg"
-      ],
-      "description": "राष्ट्रपतिको संवैधानिक अधिकारको सम्मान गर्छौं : सरकारका प्रवक्ता पोखरेल काठमाडौं । सरकारले हिउँदे अधिवेशन आह्वान गर्ने तयारी गरिरहेका बेला राष्ट्रपति रामचन्द्र पौडेलबाट विशेष अधिवेशन आह्वान भएको जनाएको छ । सरकारका प्रवक्ता एवं शिक्षा तथा खेलकुदमन्त्री सस्मित पोखरेलले नियमित अधिवेशनका लागि आवश्यक तयारी पूरा भइसकेको अवस्थामा विशेष अधिवेशन आह्वान भएको बताएका हुन् । बुधबार मन्त्रिपरिषद्का निर्णय […] The post नियमित अधिवेशनको तयारी भइरहेका बेला विशेष अधिवेशन आह्वान : सरकार appeared first on राजधानी र"
-    },
-    {
       "id": "fb2d73a3d6b6d6f2",
       "title": "Government increases sugarcane and milk prices",
       "link": "https://english.khabarhub.com/2026/16/579615/",
@@ -3915,23 +3762,6 @@
         "http://english.onlinekhabar.com/wp-content/uploads/2026/12/image_7211426a-1024x683.jpg"
       ],
       "description": "Kathmandu, December 16 The government has increased the minimum prices of sugarcane and raw milk for the current fiscal year 2083/84. Government Spokesperson Sasmit Pokhrel said the Cabinet meeting held on Wednesday decided to set the minimum price of sugarcane produced by farmers at Rs 650 per quintal for the current fiscal year. The minimum […] The post Govt raises minimum prices of sugarcane and raw milk appeared first on OnlineKhabar English News ."
-    },
-    {
-      "id": "95c7c04432af942e",
-      "title": "१५० युनिटसम्म विद्युत् खपतमा भ्याट छुट",
-      "link": "https://rajdhanidaily.com/id/153158/",
-      "source": "Rajdhani Daily",
-      "sourceUrl": "https://rajdhanidaily.com/feed/",
-      "pubDate": "2026-12-16T09:00:27+00:00",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "image": "https://rajdhanidaily.com/wp-content/uploads/2026/12/cabinet-last.jpg",
-      "images": [
-        "https://rajdhanidaily.com/wp-content/uploads/2026/12/cabinet-last.jpg"
-      ],
-      "description": "१५० युनिटभन्दा बढी खपत गर्नेलाई पनि पाँच प्रतिशतबाट घटाएर एक प्रतिशत मात्रै काठमाडौं । सरकारले घरायसी विद्युत् उपभोक्तालाई राहत दिँदै विद्युत् खपतमा लाग्दै आएको मूल्य अभिवृद्धि कर (भ्याट) घटाएको छ । नयाँ व्यवस्थाअनुसार मासिक १५० युनिटसम्म विद्युत् खपत गर्ने घरायसी ग्राहकले अब भ्याट तिर्नुपर्ने छैन । मन्त्रिपरिषद्को निर्णय तथा आर्थिक ऐन, २०८३ को व्यवस्थाअनुसार पुस […] The post १५० युनिटसम्म विद्युत् खपतमा भ्याट छुट appeared first on राजधानी राष्ट्रिय दैनिक (लोकप्रिय राष्ट्रिय दैनिक)-RajdhaniDaily"
     },
     {
       "id": "4120d6d191ece187",
