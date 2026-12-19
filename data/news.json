@@ -1,10 +1,27 @@
 {
-  "generatedAt": "2026-12-18T20:48:25.451458+00:00",
+  "generatedAt": "2026-12-19T00:00:01.596018+00:00",
   "feedCount": 41,
   "healthyFeeds": 24,
   "failedFeeds": 17,
   "itemCount": 346,
   "items": [
+    {
+      "id": "e519de697bbc1f2d",
+      "title": "बाढीपीडितलाई न्यानो राहत",
+      "link": "https://gorkhapatraonline.com/news/233186",
+      "source": "Gorkhapatra",
+      "sourceUrl": "https://gorkhapatraonline.com/rss",
+      "pubDate": "2026-12-18T23:47:53+00:00",
+      "categories": [
+        "politics",
+        "business"
+      ],
+      "image": "https://gorkhapatraonline.com/storage/media/397104/conversions/Untitled-1-original.jpg",
+      "images": [
+        "https://gorkhapatraonline.com/storage/media/397104/conversions/Untitled-1-original.jpg"
+      ],
+      "description": "काठमाडौँ, पुस ४ गते । सरकारले बाढी प्रभावित परिवारलाई चिसो मौसमबाट जोगाउन थप न्यानो राहत उपलब्ध गराएको छ । बाढीले निजी आवास पूर्ण रूपमा क्षति भई बसोबास गर्न अयोग्य परिवारलाई तत्काल..."
+    },
     {
       "id": "18fcfda55ba6f0ad",
       "title": "१२ बजे १२ समाचार : सैनिक मृत्यु घटनाबारे राष्ट्रसङ्घका महासचिवसँग टेलिफोन संवाद, माग सम्बाेधनमा शिक्षामन्त्रीको बेवास्ता",
@@ -2294,23 +2311,6 @@
       "image": "",
       "images": [],
       "description": "उनले न्यायपरिषद्का निर्णय प्रक्रिया पारदर्शी र समावेशी छन् कि छैनन् भन्ने विषयमा पनि आत्मसमीक्षा आवश्यक रहेको बताइन्।"
-    },
-    {
-      "id": "5bc3781f55e53379",
-      "title": "विपद्पूर्व तयारीमा जुटौं : मन्त्री थारु",
-      "link": "https://gorkhapatraonline.com/news/233176",
-      "source": "Gorkhapatra",
-      "sourceUrl": "https://gorkhapatraonline.com/rss",
-      "pubDate": "2026-12-18T13:25:55+00:00",
-      "categories": [
-        "politics",
-        "business"
-      ],
-      "image": "https://gorkhapatraonline.com/storage/media/397093/conversions/Bipad-sambandhi-news-2222-original.jpg",
-      "images": [
-        "https://gorkhapatraonline.com/storage/media/397093/conversions/Bipad-sambandhi-news-2222-original.jpg"
-      ],
-      "description": "अविनाश चौधरीकैलाली, पुस ३ गते । सुदूरपश्चिम प्रदेशका आन्तरिक मामिला तथा कानुनमन्त्री खुसीराम डङ्गौरा थारुले विपद्बाट हुने क्षति न्यूनीकरणका लागि पूर्व तयारीमा जुट्न सरोकारवाला सबैल..."
     },
     {
       "id": "39d3b8945186a79a",
