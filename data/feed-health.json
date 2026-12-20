@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-20T11:22:59.095728+00:00",
+  "generatedAt": "2026-12-20T16:16:10.658411+00:00",
   "feedCount": 41,
-  "healthyFeeds": 24,
-  "failedFeeds": 17,
+  "healthyFeeds": 23,
+  "failedFeeds": 18,
   "feeds": [
     {
       "name": "Online Khabar",
       "url": "https://www.onlinekhabar.com/feed",
       "status": "healthy",
       "items": 40,
-      "responseMs": 78,
-      "lastSuccess": "2026-12-20T11:22:14.159149+00:00",
+      "responseMs": 97,
+      "lastSuccess": "2026-12-20T16:15:27.298238+00:00",
       "error": ""
     },
     {
@@ -27,8 +27,8 @@
       "url": "https://ratopati.com/feed",
       "status": "healthy",
       "items": 30,
-      "responseMs": 358,
-      "lastSuccess": "2026-12-20T11:22:15.574103+00:00",
+      "responseMs": 312,
+      "lastSuccess": "2026-12-20T16:15:28.193870+00:00",
       "error": ""
     },
     {
@@ -45,8 +45,8 @@
       "url": "https://gorkhapatraonline.com/rss",
       "status": "healthy",
       "items": 10,
-      "responseMs": 1325,
-      "lastSuccess": "2026-12-20T11:22:16.361201+00:00",
+      "responseMs": 1157,
+      "lastSuccess": "2026-12-20T16:15:28.723354+00:00",
       "error": ""
     },
     {
@@ -72,8 +72,8 @@
       "url": "http://feeds.bbci.co.uk/nepali/rss.xml",
       "status": "healthy",
       "items": 20,
-      "responseMs": 834,
-      "lastSuccess": "2026-12-20T11:22:18.454001+00:00",
+      "responseMs": 360,
+      "lastSuccess": "2026-12-20T16:15:30.699690+00:00",
       "error": ""
     },
     {
@@ -90,18 +90,18 @@
       "url": "https://www.annapurnapost.com/rss",
       "status": "healthy",
       "items": 0,
-      "responseMs": 157,
-      "lastSuccess": "2026-12-20T11:22:20.624213+00:00",
+      "responseMs": 392,
+      "lastSuccess": "2026-12-20T16:15:32.389950+00:00",
       "error": ""
     },
     {
       "name": "Rajdhani Daily",
       "url": "https://rajdhanidaily.com/feed/",
-      "status": "healthy",
-      "items": 10,
-      "responseMs": 186,
-      "lastSuccess": "2026-12-20T11:22:20.780845+00:00",
-      "error": ""
+      "status": "failed",
+      "items": 0,
+      "responseMs": null,
+      "lastSuccess": null,
+      "error": "HTTP Error 415: Unsupported Media Type"
     },
     {
       "name": "Ujyaalo Online",
@@ -126,8 +126,8 @@
       "url": "https://nepallive.com/feed",
       "status": "healthy",
       "items": 5,
-      "responseMs": 428,
-      "lastSuccess": "2026-12-20T11:22:22.483047+00:00",
+      "responseMs": 931,
+      "lastSuccess": "2026-12-20T16:15:34.800708+00:00",
       "error": ""
     },
     {
@@ -144,8 +144,8 @@
       "url": "https://nayapatrikadaily.com/feed",
       "status": "healthy",
       "items": 0,
-      "responseMs": 710,
-      "lastSuccess": "2026-12-20T11:22:22.978355+00:00",
+      "responseMs": 471,
+      "lastSuccess": "2026-12-20T16:15:35.772193+00:00",
       "error": ""
     },
     {
@@ -162,8 +162,8 @@
       "url": "https://dainiknepal.com/feed",
       "status": "healthy",
       "items": 20,
-      "responseMs": 1246,
-      "lastSuccess": "2026-12-20T11:22:24.767037+00:00",
+      "responseMs": 1171,
+      "lastSuccess": "2026-12-20T16:15:37.348187+00:00",
       "error": ""
     },
     {
@@ -180,8 +180,8 @@
       "url": "https://nepalsamaya.com/feed",
       "status": "healthy",
       "items": 5,
-      "responseMs": 850,
-      "lastSuccess": "2026-12-20T11:22:26.730666+00:00",
+      "responseMs": 913,
+      "lastSuccess": "2026-12-20T16:15:40.156791+00:00",
       "error": ""
     },
     {
@@ -216,8 +216,8 @@
       "url": "https://himalKhabar.com/feed",
       "status": "healthy",
       "items": 5,
-      "responseMs": 1060,
-      "lastSuccess": "2026-12-20T11:22:46.625460+00:00",
+      "responseMs": 960,
+      "lastSuccess": "2026-12-20T16:16:00.091816+00:00",
       "error": ""
     },
     {
@@ -225,8 +225,8 @@
       "url": "https://nepaltimes.com/feed",
       "status": "healthy",
       "items": 0,
-      "responseMs": 168,
-      "lastSuccess": "2026-12-20T11:22:47.685211+00:00",
+      "responseMs": 99,
+      "lastSuccess": "2026-12-20T16:16:01.051845+00:00",
       "error": ""
     },
     {
@@ -234,8 +234,8 @@
       "url": "https://bizmandu.com/feed",
       "status": "healthy",
       "items": 15,
-      "responseMs": 1810,
-      "lastSuccess": "2026-12-20T11:22:47.853581+00:00",
+      "responseMs": 1677,
+      "lastSuccess": "2026-12-20T16:16:01.150843+00:00",
       "error": ""
     },
     {
@@ -243,8 +243,8 @@
       "url": "https://arthasarokar.com/feed",
       "status": "healthy",
       "items": 20,
-      "responseMs": 354,
-      "lastSuccess": "2026-12-20T11:22:49.663309+00:00",
+      "responseMs": 320,
+      "lastSuccess": "2026-12-20T16:16:02.828282+00:00",
       "error": ""
     },
     {
@@ -252,8 +252,8 @@
       "url": "https://himalpress.com/feed/",
       "status": "healthy",
       "items": 40,
-      "responseMs": 50,
-      "lastSuccess": "2026-12-20T11:22:50.017274+00:00",
+      "responseMs": 120,
+      "lastSuccess": "2026-12-20T16:16:03.148353+00:00",
       "error": ""
     },
     {
@@ -261,8 +261,8 @@
       "url": "https://www.thahakhabar.com/feed",
       "status": "healthy",
       "items": 5,
-      "responseMs": 382,
-      "lastSuccess": "2026-12-20T11:22:50.067317+00:00",
+      "responseMs": 403,
+      "lastSuccess": "2026-12-20T16:16:03.268591+00:00",
       "error": ""
     },
     {
@@ -270,8 +270,8 @@
       "url": "https://baahrakhari.com/feed",
       "status": "healthy",
       "items": 5,
-      "responseMs": 750,
-      "lastSuccess": "2026-12-20T11:22:50.449099+00:00",
+      "responseMs": 250,
+      "lastSuccess": "2026-12-20T16:16:03.672083+00:00",
       "error": ""
     },
     {
@@ -279,8 +279,8 @@
       "url": "https://newsofnepal.com/feed/",
       "status": "healthy",
       "items": 12,
-      "responseMs": 1202,
-      "lastSuccess": "2026-12-20T11:22:51.199312+00:00",
+      "responseMs": 456,
+      "lastSuccess": "2026-12-20T16:16:03.921760+00:00",
       "error": ""
     },
     {
@@ -288,8 +288,8 @@
       "url": "https://nepalnews.com/feed",
       "status": "healthy",
       "items": 12,
-      "responseMs": 1395,
-      "lastSuccess": "2026-12-20T11:22:52.400939+00:00",
+      "responseMs": 836,
+      "lastSuccess": "2026-12-20T16:16:04.378128+00:00",
       "error": ""
     },
     {
@@ -297,8 +297,8 @@
       "url": "https://www.nepalviews.com/feed/",
       "status": "healthy",
       "items": 30,
-      "responseMs": 461,
-      "lastSuccess": "2026-12-20T11:22:53.796418+00:00",
+      "responseMs": 262,
+      "lastSuccess": "2026-12-20T16:16:05.213887+00:00",
       "error": ""
     },
     {
@@ -306,8 +306,8 @@
       "url": "https://english.khabarhub.com/feed/",
       "status": "healthy",
       "items": 12,
-      "responseMs": 322,
-      "lastSuccess": "2026-12-20T11:22:54.257387+00:00",
+      "responseMs": 302,
+      "lastSuccess": "2026-12-20T16:16:05.476355+00:00",
       "error": ""
     },
     {
@@ -324,8 +324,8 @@
       "url": "https://risingnepaldaily.com/rss",
       "status": "healthy",
       "items": 10,
-      "responseMs": 1154,
-      "lastSuccess": "2026-12-20T11:22:54.898925+00:00",
+      "responseMs": 1132,
+      "lastSuccess": "2026-12-20T16:16:06.083893+00:00",
       "error": ""
     },
     {
@@ -333,8 +333,8 @@
       "url": "https://english.onlinekhabar.com/feed",
       "status": "healthy",
       "items": 20,
-      "responseMs": 364,
-      "lastSuccess": "2026-12-20T11:22:56.052830+00:00",
+      "responseMs": 348,
+      "lastSuccess": "2026-12-20T16:16:07.215668+00:00",
       "error": ""
     },
     {
@@ -369,8 +369,8 @@
       "url": "https://www.nepalitimes.com/feed/",
       "status": "healthy",
       "items": 30,
-      "responseMs": 116,
-      "lastSuccess": "2026-12-20T11:22:58.976876+00:00",
+      "responseMs": 134,
+      "lastSuccess": "2026-12-20T16:16:10.523176+00:00",
       "error": ""
     }
   ]
