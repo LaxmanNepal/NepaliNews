@@ -1,14 +1,1022 @@
 {
-  "generatedAt": "2026-12-20T16:16:11.136060+00:00",
-  "sourceItemCount": 337,
-  "storyCount": 322,
+  "generatedAt": "2026-12-20T20:07:06.400593+00:00",
+  "sourceItemCount": 346,
+  "storyCount": 329,
   "stories": [
     {
-      "id": "6430258d3ff438cb",
-      "title": "संसद् बैठकमा मुख्य चार प्रस्ताव लैजाने विपक्षीको तयारी, डाक्टरको मुखमा कालो टेप!, सभामुख छान्न सकस",
+      "id": "42501cca3797fefb",
+      "title": "१२ बजे १२ समाचार : शशांक समूहको आपत्तिदेखि काठमाडौँ प्रहरीको त्रुटिपूर्ण कार्यशैलीसम्म",
+      "summary": "आज २०८३ पुस ५ गते आइतबार । आज दिनभरका मुख्य १२ घटनाक्रम रातोपाटी डटकमको नियमित प्रस्तुति ‘१२ बजे १२ समाचार’मा प्रस्तुत गरेका छौँ– आजका मुख्य समाचारमा मधेसका मुख्यमन्त्रीले पाएनन् विश्वासको मत, प्रतिनिधि सभामा विपक्षीहरूले चार प्रस्ताव",
+      "publishedAt": "2026-12-20T18:14:00+00:00",
+      "updatedAt": "2026-12-20T18:14:00+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Ratopati"
+      ],
+      "categories": [
+        "politics",
+        "sports"
+      ],
+      "items": [
+        {
+          "id": "9ff78a6a7ad250d8",
+          "title": "१२ बजे १२ समाचार : शशांक समूहको आपत्तिदेखि काठमाडौँ प्रहरीको त्रुटिपूर्ण कार्यशैलीसम्म",
+          "link": "https://www.ratopati.com/story/613087/12-oclock-12-news-the-working-style-of-the-old-parties-has-not-improved-the-minister-of-education-does-not-seem-serious",
+          "source": "Ratopati",
+          "sourceUrl": "https://ratopati.com/feed",
+          "pubDate": "2026-12-20T18:14:00+00:00",
+          "categories": [
+            "politics",
+            "sports"
+          ],
+          "image": "https://npcdn.ratopati.com/media/news/cover-recovered-recovered-recovered_fhps8qwdwk.webp",
+          "images": [
+            "https://npcdn.ratopati.com/media/news/cover-recovered-recovered-recovered_fhps8qwdwk.webp"
+          ],
+          "description": "आज २०८३ पुस ५ गते आइतबार । आज दिनभरका मुख्य १२ घटनाक्रम रातोपाटी डटकमको नियमित प्रस्तुति ‘१२ बजे १२ समाचार’मा प्रस्तुत गरेका छौँ– आजका मुख्य समाचारमा मधेसका मुख्यमन्त्रीले पाएनन् विश्वासको मत, प्रतिनिधि सभामा विपक्षीहरूले चार प्रस्ताव"
+        }
+      ]
+    },
+    {
+      "id": "7daa9a03ce098058",
+      "title": "नर्सलाई न्यूनतम पारिश्रमिक नदिएको आरोप पुष्टि गर्न मेडिकल कलेजको चुनौती",
+      "summary": "काठमाडौं, पुस ५ गते । निजी मेडिकल तथा डेन्टल कलेजहरूले नर्सहरूलाई न्यून पारिश्रमिकमा काम लगाएको भन्ने प्रतिनिधिसभा सदस्य डा. तोसिमा कार्कीको अभिव्यक्तिप्रति आपत्ति जनाएका छन् ।स्वा...",
+      "publishedAt": "2026-12-20T17:24:08+00:00",
+      "updatedAt": "2026-12-20T17:24:08+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Gorkhapatra"
+      ],
+      "categories": [
+        "business",
+        "politics"
+      ],
+      "items": [
+        {
+          "id": "28cdd09b9bc44c8e",
+          "title": "नर्सलाई न्यूनतम पारिश्रमिक नदिएको आरोप पुष्टि गर्न मेडिकल कलेजको चुनौती",
+          "link": "https://www.gorkhapatraonline.com/news/233408",
+          "source": "Gorkhapatra",
+          "sourceUrl": "https://gorkhapatraonline.com/rss",
+          "pubDate": "2026-12-20T17:24:08+00:00",
+          "categories": [
+            "politics",
+            "business"
+          ],
+          "image": "https://gorkhapatraonline.com/storage/media/397419/conversions/Piccc-original.jpg",
+          "images": [
+            "https://gorkhapatraonline.com/storage/media/397419/conversions/Piccc-original.jpg"
+          ],
+          "description": "काठमाडौं, पुस ५ गते । निजी मेडिकल तथा डेन्टल कलेजहरूले नर्सहरूलाई न्यून पारिश्रमिकमा काम लगाएको भन्ने प्रतिनिधिसभा सदस्य डा. तोसिमा कार्कीको अभिव्यक्तिप्रति आपत्ति जनाएका छन् ।स्वा..."
+        }
+      ]
+    },
+    {
+      "id": "57aa186cf01dda42",
+      "title": "विकास जनताको जीवन बदल्ने हुनुपर्छ : उपसभापति भण्डारी",
+      "summary": "इमान सिं रानारामपुर (पाल्पा), पुस ५ गते । नेपाली कांग्रेसका उपसभापति डा. चन्द्र भण्डारीले पूर्वाधार निर्माणलाई मात्रै विकास मान्ने प्रवृत्तिले जनताको जीवनस्तरमा अपेक्षित परिवर्तन...",
+      "publishedAt": "2026-12-20T17:22:21+00:00",
+      "updatedAt": "2026-12-20T17:22:21+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Gorkhapatra"
+      ],
+      "categories": [
+        "business",
+        "politics"
+      ],
+      "items": [
+        {
+          "id": "6f821405234f87ea",
+          "title": "विकास जनताको जीवन बदल्ने हुनुपर्छ : उपसभापति भण्डारी",
+          "link": "https://www.gorkhapatraonline.com/news/233419",
+          "source": "Gorkhapatra",
+          "sourceUrl": "https://gorkhapatraonline.com/rss",
+          "pubDate": "2026-12-20T17:22:21+00:00",
+          "categories": [
+            "politics",
+            "business"
+          ],
+          "image": "https://gorkhapatraonline.com/storage/media/397418/conversions/20261220_164320-original.jpg",
+          "images": [
+            "https://gorkhapatraonline.com/storage/media/397418/conversions/20261220_164320-original.jpg"
+          ],
+          "description": "इमान सिं रानारामपुर (पाल्पा), पुस ५ गते । नेपाली कांग्रेसका उपसभापति डा. चन्द्र भण्डारीले पूर्वाधार निर्माणलाई मात्रै विकास मान्ने प्रवृत्तिले जनताको जीवनस्तरमा अपेक्षित परिवर्तन..."
+        }
+      ]
+    },
+    {
+      "id": "76179d2e76d87177",
+      "title": "चिनी मिलमा किसानको धर्ना",
+      "summary": "जनार्जन खत्रीबगदह (सर्लाही), पुस ५ गते । उखुको बक्यौता रकम भुक्तानीसहितको माग राखेर किसानले आइतबार सर्लाहीको गोडैतास्थित महालक्ष्मी चिनी उद्योग बगदहमा धर्ना दिएका छन् । मिलले अघिल्...",
+      "publishedAt": "2026-12-20T17:11:51+00:00",
+      "updatedAt": "2026-12-20T17:11:51+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Gorkhapatra"
+      ],
+      "categories": [
+        "business",
+        "politics"
+      ],
+      "items": [
+        {
+          "id": "381844939cb7e819",
+          "title": "चिनी मिलमा किसानको धर्ना",
+          "link": "https://www.gorkhapatraonline.com/news/233418",
+          "source": "Gorkhapatra",
+          "sourceUrl": "https://gorkhapatraonline.com/rss",
+          "pubDate": "2026-12-20T17:11:51+00:00",
+          "categories": [
+            "politics",
+            "business"
+          ],
+          "image": "https://gorkhapatraonline.com/storage/media/397417/conversions/Ukhu-Kisan-Photo-original.jpg",
+          "images": [
+            "https://gorkhapatraonline.com/storage/media/397417/conversions/Ukhu-Kisan-Photo-original.jpg"
+          ],
+          "description": "जनार्जन खत्रीबगदह (सर्लाही), पुस ५ गते । उखुको बक्यौता रकम भुक्तानीसहितको माग राखेर किसानले आइतबार सर्लाहीको गोडैतास्थित महालक्ष्मी चिनी उद्योग बगदहमा धर्ना दिएका छन् । मिलले अघिल्..."
+        }
+      ]
+    },
+    {
+      "id": "e2f9d8f8f511598c",
+      "title": "कास्की कांग्रेसमा कसैले ल्याएन बहुमत, अर्को चुनाव सोमबार हुने",
+      "summary": "पोखरा । नेपाली कांग्रेस कास्कीको अधिवेशन अन्तर्गत सभापति पदमा कसैले पनि बहुमत ल्याउन सकेका छैनन् । ७ जनाबिच भएको प्रतिस्पर्धामा कसैले ५० प्रतिशत मत कटाउन नसकेपछि धेरै मत ल्याएका पहिलो २ जनाबिच पुनः प्रतिस्पर्धा हुने",
+      "publishedAt": "2026-12-20T17:06:25+00:00",
+      "updatedAt": "2026-12-20T17:06:25+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Ratopati"
+      ],
+      "categories": [
+        "politics",
+        "sports"
+      ],
+      "items": [
+        {
+          "id": "0e82b1a579e3051b",
+          "title": "कास्की कांग्रेसमा कसैले ल्याएन बहुमत, अर्को चुनाव सोमबार हुने",
+          "link": "https://www.ratopati.com/story/613086/no-one-won-a-majority-in-kaski-congress-next-election-to-be-held-on-monday",
+          "source": "Ratopati",
+          "sourceUrl": "https://ratopati.com/feed",
+          "pubDate": "2026-12-20T17:06:25+00:00",
+          "categories": [
+            "politics",
+            "sports"
+          ],
+          "image": "https://npcdn.ratopati.com/media/news/untitled-1_kSeHFiXcv2.webp",
+          "images": [
+            "https://npcdn.ratopati.com/media/news/untitled-1_kSeHFiXcv2.webp"
+          ],
+          "description": "पोखरा । नेपाली कांग्रेस कास्कीको अधिवेशन अन्तर्गत सभापति पदमा कसैले पनि बहुमत ल्याउन सकेका छैनन् । ७ जनाबिच भएको प्रतिस्पर्धामा कसैले ५० प्रतिशत मत कटाउन नसकेपछि धेरै मत ल्याएका पहिलो २ जनाबिच पुनः प्रतिस्पर्धा हुने"
+        }
+      ]
+    },
+    {
+      "id": "4c8c7dff98a9bff8",
+      "title": "प्रधानमन्त्री शाहकी आमाद्वारा मानवसेवा आश्रममा भोजन सेवा",
+      "summary": "जनकपुरधाम, पुस ५ गते । प्रधानमन्त्री वालेन्द्र शाहकी ७० वर्षीया आमा तृतेश्वरीदेवी साहले स्वर्गीय श्रीमान् रामनारायण साहको आत्मशान्ति एवं वैकुण्ठवासको कामना गर्दै मानवसेवा आश्रम जनक...",
+      "publishedAt": "2026-12-20T17:04:09+00:00",
+      "updatedAt": "2026-12-20T17:04:09+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Gorkhapatra"
+      ],
+      "categories": [
+        "business",
+        "politics"
+      ],
+      "items": [
+        {
+          "id": "32be33fbee487329",
+          "title": "प्रधानमन्त्री शाहकी आमाद्वारा मानवसेवा आश्रममा भोजन सेवा",
+          "link": "https://www.gorkhapatraonline.com/news/233417",
+          "source": "Gorkhapatra",
+          "sourceUrl": "https://gorkhapatraonline.com/rss",
+          "pubDate": "2026-12-20T17:04:09+00:00",
+          "categories": [
+            "politics",
+            "business"
+          ],
+          "image": "https://gorkhapatraonline.com/storage/media/397416/conversions/72081-original.jpg",
+          "images": [
+            "https://gorkhapatraonline.com/storage/media/397416/conversions/72081-original.jpg"
+          ],
+          "description": "जनकपुरधाम, पुस ५ गते । प्रधानमन्त्री वालेन्द्र शाहकी ७० वर्षीया आमा तृतेश्वरीदेवी साहले स्वर्गीय श्रीमान् रामनारायण साहको आत्मशान्ति एवं वैकुण्ठवासको कामना गर्दै मानवसेवा आश्रम जनक..."
+        }
+      ]
+    },
+    {
+      "id": "8eeeecacaef1c899",
+      "title": "मधेसमा नयाँ सरकार गठनको आह्वान",
       "summary": "",
-      "publishedAt": "2026-12-20T16:15:16+00:00",
-      "updatedAt": "2026-12-20T16:15:16+00:00",
+      "publishedAt": "2026-12-20T17:01:11+00:00",
+      "updatedAt": "2026-12-20T17:01:11+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Baahrakhari"
+      ],
+      "categories": [
+        "business",
+        "politics",
+        "society"
+      ],
+      "items": [
+        {
+          "id": "c3a48d05bd86c85e",
+          "title": "मधेसमा नयाँ सरकार गठनको आह्वान",
+          "link": "https://baahrakhari.com/detail/510716",
+          "source": "Baahrakhari",
+          "sourceUrl": "https://baahrakhari.com/feed",
+          "pubDate": "2026-12-20T17:01:11+00:00",
+          "categories": [
+            "politics",
+            "business",
+            "society"
+          ],
+          "image": "",
+          "images": [],
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "a1704ea640f9a1c7",
+      "title": "टेबल टेनिसमा प्राज्ना र सात्विकलाई स्वर्ण",
+      "summary": "",
+      "publishedAt": "2026-12-20T16:55:43+00:00",
+      "updatedAt": "2026-12-20T16:55:43+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Baahrakhari"
+      ],
+      "categories": [
+        "business",
+        "politics",
+        "society"
+      ],
+      "items": [
+        {
+          "id": "d2e927444ac57394",
+          "title": "टेबल टेनिसमा प्राज्ना र सात्विकलाई स्वर्ण",
+          "link": "https://baahrakhari.com/detail/510715",
+          "source": "Baahrakhari",
+          "sourceUrl": "https://baahrakhari.com/feed",
+          "pubDate": "2026-12-20T16:55:43+00:00",
+          "categories": [
+            "politics",
+            "business",
+            "society"
+          ],
+          "image": "",
+          "images": [],
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "540ba1f99e65cccf",
+      "title": "अस्थायी आवास छाडेर सुरक्षित बसोबास गर्न गृहमन्त्री गुरुङको आग्रह",
+      "summary": "त्रिशूली (नुवाकोट), पुस ५ गते । गृहमन्त्री सुधन गुरुङले भोटेकोशी बाढीबाट विस्थापित भई अस्थायी आवास (होल्डिङ सेन्टर) मा बस्दै आएका प्रभावितलाई टेन्ट छाडेर सुरक्षित स्थानमा बसोबास गर...",
+      "publishedAt": "2026-12-20T16:54:45+00:00",
+      "updatedAt": "2026-12-20T16:54:45+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Gorkhapatra"
+      ],
+      "categories": [
+        "business",
+        "politics"
+      ],
+      "items": [
+        {
+          "id": "888fabd6a4bc9981",
+          "title": "अस्थायी आवास छाडेर सुरक्षित बसोबास गर्न गृहमन्त्री गुरुङको आग्रह",
+          "link": "https://www.gorkhapatraonline.com/news/233416",
+          "source": "Gorkhapatra",
+          "sourceUrl": "https://gorkhapatraonline.com/rss",
+          "pubDate": "2026-12-20T16:54:45+00:00",
+          "categories": [
+            "politics",
+            "business"
+          ],
+          "image": "https://gorkhapatraonline.com/storage/media/397414/conversions/Home-Minister-Photo-News-Nuwakot-original.jpg",
+          "images": [
+            "https://gorkhapatraonline.com/storage/media/397414/conversions/Home-Minister-Photo-News-Nuwakot-original.jpg"
+          ],
+          "description": "त्रिशूली (नुवाकोट), पुस ५ गते । गृहमन्त्री सुधन गुरुङले भोटेकोशी बाढीबाट विस्थापित भई अस्थायी आवास (होल्डिङ सेन्टर) मा बस्दै आएका प्रभावितलाई टेन्ट छाडेर सुरक्षित स्थानमा बसोबास गर..."
+        }
+      ]
+    },
+    {
+      "id": "bbc81531e796b7e6",
+      "title": "‘विकासका कार्य रोक्न सङ्घीय सरकारले अनावश्यक हस्तक्षेप गर्‍यो’",
+      "summary": "रौतहट। आम जनता पार्टी (आजपा) का अध्यक्ष एवं पूर्वमन्त्री प्रभु साहले रौतहटको मौलापुर नगरपालिकाले अपनाएको विकास मोडलबाट राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा) आतङ्कित भएको गम्भीर आरोप लगाएका छन् । मौलापुरमा भइरहेको सुशासन, पारदर्शिता र विकासका कार्य",
+      "publishedAt": "2026-12-20T16:53:42+00:00",
+      "updatedAt": "2026-12-20T16:53:42+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Ratopati"
+      ],
+      "categories": [
+        "politics",
+        "sports"
+      ],
+      "items": [
+        {
+          "id": "fca32b24b78e930e",
+          "title": "‘विकासका कार्य रोक्न सङ्घीय सरकारले अनावश्यक हस्तक्षेप गर्‍यो’",
+          "link": "https://www.ratopati.com/story/613085/the-federal-government-intervened-unnecessarily-to-stop-development-work",
+          "source": "Ratopati",
+          "sourceUrl": "https://ratopati.com/feed",
+          "pubDate": "2026-12-20T16:53:42+00:00",
+          "categories": [
+            "politics",
+            "sports"
+          ],
+          "image": "https://npcdn.ratopati.com/media/news/prabhu-shah_yhushko88l_r1ycBxgCxa.jpg",
+          "images": [
+            "https://npcdn.ratopati.com/media/news/prabhu-shah_yhushko88l_r1ycBxgCxa.jpg"
+          ],
+          "description": "रौतहट। आम जनता पार्टी (आजपा) का अध्यक्ष एवं पूर्वमन्त्री प्रभु साहले रौतहटको मौलापुर नगरपालिकाले अपनाएको विकास मोडलबाट राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा) आतङ्कित भएको गम्भीर आरोप लगाएका छन् । मौलापुरमा भइरहेको सुशासन, पारदर्शिता र विकासका कार्य"
+        }
+      ]
+    },
+    {
+      "id": "ae3c49cc2814cd77",
+      "title": "चेतक सी३५०३ मा ३० हजार नगद छुट, शून्य ब्याजमा ईएमआई",
+      "summary": "बजाज नेपालले आफ्नो विद्युतीय स्कुटर चेतक सी३५०३ को खरिदमा ३० हजार रुपैयाँ नगद छुट र शून्य ब्याजदरमा किस्ता सुविधा सार्वजनिक गरेको छ।",
+      "publishedAt": "2026-12-20T16:51:00+00:00",
+      "updatedAt": "2026-12-20T16:51:00+00:00",
+      "sourceCount": 2,
+      "languageCount": 1,
+      "sources": [
+        "Bizmandu",
+        "Nepal Live"
+      ],
+      "categories": [
+        "business",
+        "politics",
+        "technology"
+      ],
+      "items": [
+        {
+          "id": "ac871c883a61a97f",
+          "title": "चेतक सी३५०३ मा ३० हजार नगद छुट, शून्य ब्याजमा ईएमआई",
+          "link": "https://nepallive.com/story/354682",
+          "source": "Nepal Live",
+          "sourceUrl": "https://nepallive.com/feed",
+          "pubDate": "2026-12-20T16:51:00+00:00",
+          "categories": [
+            "politics",
+            "technology"
+          ],
+          "image": "https://nepallive.net/uploads/posts/chetak-3501_edited-(3)-1797785601.png",
+          "images": [
+            "https://nepallive.net/uploads/posts/chetak-3501_edited-(3)-1797785601.png"
+          ],
+          "description": "बजाज नेपालले आफ्नो विद्युतीय स्कुटर चेतक सी३५०३ को खरिदमा ३० हजार रुपैयाँ नगद छुट र शून्य ब्याजदरमा किस्ता सुविधा सार्वजनिक गरेको छ।"
+        },
+        {
+          "id": "13e5e78969c593d4",
+          "title": "बजाजको चेतक सी३५०३ मा ३० हजार रुपैयाँ नगद छुट, शून्य ब्याजदरमा ईएमआई सुविधा",
+          "link": "https://bizmandu.com/content/20261220191428.html",
+          "source": "Bizmandu",
+          "sourceUrl": "https://bizmandu.com/feed",
+          "pubDate": "2026-12-20T13:29:28+00:00",
+          "categories": [
+            "business",
+            "technology"
+          ],
+          "image": "",
+          "images": [],
+          "description": "काठमाडौं। बजाज नेपालले आफ्नो विद्युतीय स्कुटर चेतक सी३५०३ मा ३० हजार रुपैयाँ नगद छुट दिने अफर ल्याएको छ। कम्पनीको नयाँ योजनाअन्तर्गत ग्राहकले शून्य ब्याजदरमा ईएमआई सुविधासहित स्कुटर खरिद गर्न सक्नेछन्। यो योजनाअनुसार ३ लाख ४९ हजार ९०० रुपैयाँको चेतक सी३५०३ अब ३ लाख १९ हजार ९०० रुपैयाँमा पाइने भएको छ। कम्पनीले आफ्नो लामो रेन्ज दिने […] The post बजाजको चेतक सी३५०३ मा ३० हजार रुपैयाँ नगद छुट, शून्य ब्याजदरमा ईएमआई सुविधा appeared first on BIZMANDU ."
+        }
+      ]
+    },
+    {
+      "id": "cf561e3f764eb0d8",
+      "title": "मधेशमा नयाँ सरकार गठन गर्न प्रदेश प्रमुखको आह्वान",
+      "summary": "प्रदेश प्रमुख कर्णले संविधानको धारा १६८ को उपधारा (५) बमोजिम नयाँ सरकार गठनका लागि आह्वान गरेका हुन् ।",
+      "publishedAt": "2026-12-20T16:47:52+00:00",
+      "updatedAt": "2026-12-20T16:47:52+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Online Khabar"
+      ],
+      "categories": [
+        "business",
+        "entertainment",
+        "politics",
+        "sports",
+        "technology"
+      ],
+      "items": [
+        {
+          "id": "cd7a5063e8a76795",
+          "title": "मधेशमा नयाँ सरकार गठन गर्न प्रदेश प्रमुखको आह्वान",
+          "link": "https://www.onlinekhabar.com/2026/12/2081172/provincial-chief-calls-for-formation-of-new-government-in-madhesh",
+          "source": "Online Khabar",
+          "sourceUrl": "https://www.onlinekhabar.com/feed",
+          "pubDate": "2026-12-20T16:47:52+00:00",
+          "categories": [
+            "politics",
+            "business",
+            "sports",
+            "technology",
+            "entertainment"
+          ],
+          "image": "",
+          "images": [],
+          "description": "प्रदेश प्रमुख कर्णले संविधानको धारा १६८ को उपधारा (५) बमोजिम नयाँ सरकार गठनका लागि आह्वान गरेका हुन् ।"
+        }
+      ]
+    },
+    {
+      "id": "7ac6ab28c27369ad",
+      "title": "गेटा सञ्चालनको विषयमा धनगढीमा विज्ञ डाक्टरसँग शिक्षामन्त्रीको छलफल",
+      "summary": "धनगढी । सहिद दशरथ चन्द स्वास्थ्य विज्ञान विश्वविद्यालय (गेटा) सञ्चालनको विषयलाई लिएर धनगढीमा विज्ञसँग छलफल चलिरहेको छ। गेटाको सिनेट बैठक चल्ने अघिल्लो दिन (आइतबार) रातीसम्मै छलफल जारी रहेको हो। शिक्षा तथा खेलकुद मन्त्री सस्मित पोखरेलको नेतृत्वमा",
+      "publishedAt": "2026-12-20T16:45:43+00:00",
+      "updatedAt": "2026-12-20T16:45:43+00:00",
+      "sourceCount": 2,
+      "languageCount": 2,
+      "sources": [
+        "Nepal News",
+        "Ratopati"
+      ],
+      "categories": [
+        "business",
+        "politics",
+        "sports",
+        "world"
+      ],
+      "items": [
+        {
+          "id": "257a14f007d688d5",
+          "title": "गेटा सञ्चालनको विषयमा धनगढीमा विज्ञ डाक्टरसँग शिक्षामन्त्रीको छलफल",
+          "link": "https://www.ratopati.com/story/613084/education-minister-discusses-geta-operation-with-expert-doctors-in-dhangadhi",
+          "source": "Ratopati",
+          "sourceUrl": "https://ratopati.com/feed",
+          "pubDate": "2026-12-20T16:45:43+00:00",
+          "categories": [
+            "politics",
+            "sports"
+          ],
+          "image": "https://npcdn.ratopati.com/media/news/geta-chhalphal_BaehQ35iti.webp",
+          "images": [
+            "https://npcdn.ratopati.com/media/news/geta-chhalphal_BaehQ35iti.webp"
+          ],
+          "description": "धनगढी । सहिद दशरथ चन्द स्वास्थ्य विज्ञान विश्वविद्यालय (गेटा) सञ्चालनको विषयलाई लिएर धनगढीमा विज्ञसँग छलफल चलिरहेको छ। गेटाको सिनेट बैठक चल्ने अघिल्लो दिन (आइतबार) रातीसम्मै छलफल जारी रहेको हो। शिक्षा तथा खेलकुद मन्त्री सस्मित पोखरेलको नेतृत्वमा"
+        },
+        {
+          "id": "8560536cc39b7ff0",
+          "title": "गेटा संचालनको विषयमा धनगढीमा विज्ञ डाक्टरसँग शिक्षामन्त्रीको छलफल, भोलि सिनेट बैठक बस्ने",
+          "link": "https://nepalnews.com/2026/12/20/education-minister-discusses-geta-operation-with-expert-doctors-in-dhangadhi-senate-meeting-to-be-held-tomorrow/",
+          "source": "Nepal News",
+          "sourceUrl": "https://nepalnews.com/feed",
+          "pubDate": "2026-12-20T16:41:06+00:00",
+          "categories": [
+            "politics",
+            "business",
+            "world"
+          ],
+          "image": "",
+          "images": [],
+          "description": "धनगढी। सहिद दशरथ चन्द स्वास्थ्य विज्ञान विश्वविद्यालय (गेटा) संचालनको विषयलाई लिएर धनगढीमा विज्ञसँग छलफल चलिरहेको छ। गेटाको सिनेट बैठक चल्ने अघिल्लो दिन (आइतबार) रातीसम्मै छलफल जारी रहेको हो। शिक्षा तथा खेलकुद मन्त्री सस्मित पोखरेलको नेतृत्वमा जारी छलफलमा विभिन्न विभागका १२ जना विज्ञ वरिष्ठ चिकित्सकहरूसहित त्रिभुवन विश्वविद्यालय र काठमाडौँ विश्वविद्यालयका उपकुलपतिहरूको सहभागिता रहेको छ। छलफलमा गेटा […]"
+        }
+      ]
+    },
+    {
+      "id": "87fc071cd6f2f211",
+      "title": "मधेसमा नयाँ सरकार गठनका लागि आह्वान, पुस ९ गतेसम्म दाबी पेस गर्न समय",
+      "summary": "जनकपुरधाम । मधेस प्रदेशमा नयाँ सरकार गठनको प्रक्रिया सुरु भएको छ। मुख्यमन्त्री सरोजकुमार यादवले प्रदेशसभाबाट विश्वासको मत प्राप्त गर्न नसकेपछि प्रदेश प्रमुख सुरेन्द्रलाल कर्णले नयाँ सरकार गठनका लागि आह्वान गरेका छन्। प्रदेश प्रमुख कर्णले नेपालको संविधानको धारा १६८ को उपधारा (५) बमोजिम प्रदेशसभामा विश्वासको मत प्राप्त गर्न सक्ने आधार प्रस्तुत गर्ने प्रदेशसभा सदस्यलाई मुख्यमन्त्रीमा नियुक्त […]",
+      "publishedAt": "2026-12-20T16:45:20+00:00",
+      "updatedAt": "2026-12-20T16:45:20+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Nepal News"
+      ],
+      "categories": [
+        "business",
+        "politics",
+        "world"
+      ],
+      "items": [
+        {
+          "id": "a710fc02c36acb51",
+          "title": "मधेसमा नयाँ सरकार गठनका लागि आह्वान, पुस ९ गतेसम्म दाबी पेस गर्न समय",
+          "link": "https://nepalnews.com/2026/12/20/call-for-formation-of-new-government-in-madhesh-time-to-submit-claims-till-poush-9/",
+          "source": "Nepal News",
+          "sourceUrl": "https://nepalnews.com/feed",
+          "pubDate": "2026-12-20T16:45:20+00:00",
+          "categories": [
+            "politics",
+            "business",
+            "world"
+          ],
+          "image": "",
+          "images": [],
+          "description": "जनकपुरधाम । मधेस प्रदेशमा नयाँ सरकार गठनको प्रक्रिया सुरु भएको छ। मुख्यमन्त्री सरोजकुमार यादवले प्रदेशसभाबाट विश्वासको मत प्राप्त गर्न नसकेपछि प्रदेश प्रमुख सुरेन्द्रलाल कर्णले नयाँ सरकार गठनका लागि आह्वान गरेका छन्। प्रदेश प्रमुख कर्णले नेपालको संविधानको धारा १६८ को उपधारा (५) बमोजिम प्रदेशसभामा विश्वासको मत प्राप्त गर्न सक्ने आधार प्रस्तुत गर्ने प्रदेशसभा सदस्यलाई मुख्यमन्त्रीमा नियुक्त […]"
+        }
+      ]
+    },
+    {
+      "id": "76b4f6c00d50a1f5",
+      "title": "सञ्चारमन्त्री डा. तिमिल्सिना नागरिकसँग प्रत्यक्ष संवादमा",
+      "summary": "काठमाडौँ, पुस ५ गते । सूचना तथा सञ्चारमन्त्री डा. विक्रम तिमिल्सिनाले राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा) को केन्द्रीय कार्यालय घण्टीघरमा देशभरबाट आएका नागरिकसँग प्रत्यक्ष भेटघा...",
+      "publishedAt": "2026-12-20T16:43:31+00:00",
+      "updatedAt": "2026-12-20T16:43:31+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Gorkhapatra"
+      ],
+      "categories": [
+        "business",
+        "politics"
+      ],
+      "items": [
+        {
+          "id": "d2d4f1b415b3cdff",
+          "title": "सञ्चारमन्त्री डा. तिमिल्सिना नागरिकसँग प्रत्यक्ष संवादमा",
+          "link": "https://www.gorkhapatraonline.com/news/233415",
+          "source": "Gorkhapatra",
+          "sourceUrl": "https://gorkhapatraonline.com/rss",
+          "pubDate": "2026-12-20T16:43:31+00:00",
+          "categories": [
+            "politics",
+            "business"
+          ],
+          "image": "https://gorkhapatraonline.com/storage/media/397413/conversions/IMG_0515-original.jpg",
+          "images": [
+            "https://gorkhapatraonline.com/storage/media/397413/conversions/IMG_0515-original.jpg"
+          ],
+          "description": "काठमाडौँ, पुस ५ गते । सूचना तथा सञ्चारमन्त्री डा. विक्रम तिमिल्सिनाले राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा) को केन्द्रीय कार्यालय घण्टीघरमा देशभरबाट आएका नागरिकसँग प्रत्यक्ष भेटघा..."
+        }
+      ]
+    },
+    {
+      "id": "4437e2c508ffad88",
+      "title": "पुस २५ गते खुलामञ्चमा आमसभा गर्दै राजावादी",
+      "summary": "काठमाडौँ । राजसंस्था र हिन्दु अधिराज्य पुनःस्थापनाको माग गर्दै शाही युवा शक्ति नेपालले आगामी पुस २५ गते काठमाडौँको खुलामञ्चमा आमसभा गर्ने भएको छ । ‘हामी नेपालीलाई राष्ट्रपति होइन, राजा चाहिन्छ’ भन्ने नारासहित आमसभा गर्न लागिएको शाही",
+      "publishedAt": "2026-12-20T16:39:34+00:00",
+      "updatedAt": "2026-12-20T16:39:34+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Ratopati"
+      ],
+      "categories": [
+        "politics",
+        "sports"
+      ],
+      "items": [
+        {
+          "id": "045d9991db4b5184",
+          "title": "पुस २५ गते खुलामञ्चमा आमसभा गर्दै राजावादी",
+          "link": "https://www.ratopati.com/story/613083/royalists-holding-a-public-meeting-on-the-open-stage-on-december-10",
+          "source": "Ratopati",
+          "sourceUrl": "https://ratopati.com/feed",
+          "pubDate": "2026-12-20T16:39:34+00:00",
+          "categories": [
+            "politics",
+            "sports"
+          ],
+          "image": "https://rpcdn.ratopati.com/media/albums/Shahi_Yuawa_Pashupati_Khadka_Mq4p93EjtC.jpg",
+          "images": [
+            "https://rpcdn.ratopati.com/media/albums/Shahi_Yuawa_Pashupati_Khadka_Mq4p93EjtC.jpg"
+          ],
+          "description": "काठमाडौँ । राजसंस्था र हिन्दु अधिराज्य पुनःस्थापनाको माग गर्दै शाही युवा शक्ति नेपालले आगामी पुस २५ गते काठमाडौँको खुलामञ्चमा आमसभा गर्ने भएको छ । ‘हामी नेपालीलाई राष्ट्रपति होइन, राजा चाहिन्छ’ भन्ने नारासहित आमसभा गर्न लागिएको शाही"
+        }
+      ]
+    },
+    {
+      "id": "1079f72d266b0f39",
+      "title": "पुस ६ गतेदेखि सूर्य नेपाल गल्फ टुर",
+      "summary": "",
+      "publishedAt": "2026-12-20T16:36:13+00:00",
+      "updatedAt": "2026-12-20T16:36:13+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Baahrakhari"
+      ],
+      "categories": [
+        "business",
+        "politics",
+        "society"
+      ],
+      "items": [
+        {
+          "id": "5ba1d66f1f64e7ac",
+          "title": "पुस ६ गतेदेखि सूर्य नेपाल गल्फ टुर",
+          "link": "https://baahrakhari.com/detail/510714",
+          "source": "Baahrakhari",
+          "sourceUrl": "https://baahrakhari.com/feed",
+          "pubDate": "2026-12-20T16:36:13+00:00",
+          "categories": [
+            "politics",
+            "business",
+            "society"
+          ],
+          "image": "",
+          "images": [],
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "ecaadf3f47e957c1",
+      "title": "मोटरसाइकल एक आपसमा ठोक्किँदा दुईको मृत्यु",
+      "summary": "अविनाश चौधरीकैलाली, पुस ५ गते । कैलालीको धनगढी उपमहानगरपालिका–१५ कनरीमा आज भएको सडक दुर्घटनामा दुई जनाको मृत्यु भएको छ । सुपप्र ०१०१४ प २३३३ र सुपप्र ०१००१० प ०५४१ नम्बरको मोटरसाइक...",
+      "publishedAt": "2026-12-20T16:34:54+00:00",
+      "updatedAt": "2026-12-20T16:34:54+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Gorkhapatra"
+      ],
+      "categories": [
+        "business",
+        "politics"
+      ],
+      "items": [
+        {
+          "id": "807edfe8924fcf15",
+          "title": "मोटरसाइकल एक आपसमा ठोक्किँदा दुईको मृत्यु",
+          "link": "https://www.gorkhapatraonline.com/news/233414",
+          "source": "Gorkhapatra",
+          "sourceUrl": "https://gorkhapatraonline.com/rss",
+          "pubDate": "2026-12-20T16:34:54+00:00",
+          "categories": [
+            "politics",
+            "business"
+          ],
+          "image": "https://gorkhapatraonline.com/storage/media/397415/conversions/death-1-original.jpg",
+          "images": [
+            "https://gorkhapatraonline.com/storage/media/397415/conversions/death-1-original.jpg"
+          ],
+          "description": "अविनाश चौधरीकैलाली, पुस ५ गते । कैलालीको धनगढी उपमहानगरपालिका–१५ कनरीमा आज भएको सडक दुर्घटनामा दुई जनाको मृत्यु भएको छ । सुपप्र ०१०१४ प २३३३ र सुपप्र ०१००१० प ०५४१ नम्बरको मोटरसाइक..."
+        }
+      ]
+    },
+    {
+      "id": "b9dca1afb8fcd194",
+      "title": "एकै चरणमा सकियो कांग्रेस तनहुँको निर्वाचन, सभापतिमा श्रेष्ठ विजयी",
+      "summary": "तनहुँ । नेपाली कांग्रेस तनहुँको निर्वाचन एकै चरणमा सकिएको छ । आइतबार सम्पन्न मतगणना अनुसार, सभापतिमा हालका उपसभापति राजेन्द्रकृष्ण श्रेष्ठ निर्वाचित भएका छन् । उनले पहिलो चरणमै ५२.६५ प्रतिशत मत प्राप्त गर्दै विजयी भएका हुन् ।",
+      "publishedAt": "2026-12-20T16:34:32+00:00",
+      "updatedAt": "2026-12-20T16:34:32+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Ratopati"
+      ],
+      "categories": [
+        "politics",
+        "sports"
+      ],
+      "items": [
+        {
+          "id": "08949e0866304317",
+          "title": "एकै चरणमा सकियो कांग्रेस तनहुँको निर्वाचन, सभापतिमा श्रेष्ठ विजयी",
+          "link": "https://www.ratopati.com/story/613082/congress-tanahun-election-concluded-in-a-single-phase-shrestha-wins-as-president",
+          "source": "Ratopati",
+          "sourceUrl": "https://ratopati.com/feed",
+          "pubDate": "2026-12-20T16:34:32+00:00",
+          "categories": [
+            "politics",
+            "sports"
+          ],
+          "image": "https://npcdn.ratopati.com/media/news/939070038_30156232943984988_7933750078596599947_n_QEfiS66xR9.webp",
+          "images": [
+            "https://npcdn.ratopati.com/media/news/939070038_30156232943984988_7933750078596599947_n_QEfiS66xR9.webp"
+          ],
+          "description": "तनहुँ । नेपाली कांग्रेस तनहुँको निर्वाचन एकै चरणमा सकिएको छ । आइतबार सम्पन्न मतगणना अनुसार, सभापतिमा हालका उपसभापति राजेन्द्रकृष्ण श्रेष्ठ निर्वाचित भएका छन् । उनले पहिलो चरणमै ५२.६५ प्रतिशत मत प्राप्त गर्दै विजयी भएका हुन् ।"
+        }
+      ]
+    },
+    {
+      "id": "b601da4416ce1725",
+      "title": "बालाजु–फुटुङ १३२ केभी लाइन चार्ज, विद्युत् आपूर्ति सुचारु",
+      "summary": "काठमाडौँ, पुस ५ गते। नेपाल विद्युत् प्राधिकरणले बालाजु सबस्टेसनमा देखिएको प्राविधिक समस्या समाधान गरी बालाजु–फुटुङ १३२ केभी प्रसारण लाइन चार्ज गरेको छ। लाइन चार्ज भएसँगै बालाजु वित...",
+      "publishedAt": "2026-12-20T16:30:02+00:00",
+      "updatedAt": "2026-12-20T16:30:02+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Gorkhapatra"
+      ],
+      "categories": [
+        "business",
+        "politics"
+      ],
+      "items": [
+        {
+          "id": "ab0b09cfb2d7a40f",
+          "title": "बालाजु–फुटुङ १३२ केभी लाइन चार्ज, विद्युत् आपूर्ति सुचारु",
+          "link": "https://www.gorkhapatraonline.com/news/233413",
+          "source": "Gorkhapatra",
+          "sourceUrl": "https://gorkhapatraonline.com/rss",
+          "pubDate": "2026-12-20T16:30:02+00:00",
+          "categories": [
+            "politics",
+            "business"
+          ],
+          "image": "https://gorkhapatraonline.com/storage/media/397411/conversions/image_555f6fb4-original.jpg",
+          "images": [
+            "https://gorkhapatraonline.com/storage/media/397411/conversions/image_555f6fb4-original.jpg"
+          ],
+          "description": "काठमाडौँ, पुस ५ गते। नेपाल विद्युत् प्राधिकरणले बालाजु सबस्टेसनमा देखिएको प्राविधिक समस्या समाधान गरी बालाजु–फुटुङ १३२ केभी प्रसारण लाइन चार्ज गरेको छ। लाइन चार्ज भएसँगै बालाजु वित..."
+        }
+      ]
+    },
+    {
+      "id": "9253963dbf770ec2",
+      "title": "भोटेकोशी बाढीमा परी मृत्यु भएकाको परिवारलाई सम्पर्कमा आउन अनुरोध",
+      "summary": "",
+      "publishedAt": "2026-12-20T16:30:00+00:00",
+      "updatedAt": "2026-12-20T16:30:00+00:00",
+      "sourceCount": 2,
+      "languageCount": 1,
+      "sources": [
+        "Nepal Live",
+        "Thaha Khabar"
+      ],
+      "categories": [
+        "business",
+        "politics",
+        "sports",
+        "technology"
+      ],
+      "items": [
+        {
+          "id": "cae4a3665172403b",
+          "title": "भोटेकोशी बाढीमा परी मृत्यु भएकाको परिवारलाई सम्पर्कमा आउन अनुरोध",
+          "link": "https://www.thahakhabar.com/detail/314008",
+          "source": "Thaha Khabar",
+          "sourceUrl": "https://www.thahakhabar.com/feed",
+          "pubDate": "2026-12-20T16:30:00+00:00",
+          "categories": [
+            "politics",
+            "business",
+            "sports"
+          ],
+          "image": "https://www.thahakhabar.com/uploads/posts/death-badhi--1788364751-1789914022.jpg",
+          "images": [
+            "https://www.thahakhabar.com/uploads/posts/death-badhi--1788364751-1789914022.jpg"
+          ],
+          "description": ""
+        },
+        {
+          "id": "e0cd6c614f3e2cf9",
+          "title": "भोटेकोशी बाढीमा परी मृत्यु भएकाको परिवारलाई सम्पर्कमा आउन प्रशासनको अनुरोध",
+          "link": "https://nepallive.com/story/354678",
+          "source": "Nepal Live",
+          "sourceUrl": "https://nepallive.com/feed",
+          "pubDate": "2026-12-20T15:45:00+00:00",
+          "categories": [
+            "politics",
+            "technology"
+          ],
+          "image": "https://nepallive.net/uploads/posts/bhotekoshi-1797414472.png",
+          "images": [
+            "https://nepallive.net/uploads/posts/bhotekoshi-1797414472.png"
+          ],
+          "description": "भोटेकोशी बाढीमा परी मृत्यु भएकामध्ये २४ जनाको पहिचान खुलेपछि जिल्ला प्रशासन कार्यालय चितवनले उनीहरूका परिवारलाई सम्पर्कमा आउन आग्रह गरेको छ ।"
+        }
+      ]
+    },
+    {
+      "id": "2883995b901a05e3",
+      "title": "जेनजी विद्रोहको सन्दर्भ जोड्दै सीबी साहको चेतावनी : मधेसमा पनि असन्तुष्टि विस्फोट हुन सक्छ",
+      "summary": "धनुषा । मधेस प्रदेशको पछिल्लो सत्ता राजनीति, गठबन्धनको राजनीतिक प्रतिबद्धता र नेतृत्वको कार्यशैलीमाथि प्रश्न उठाउँदै युवा नेता चन्द्र भूषण साहले राजनीतिक दलका शीर्ष नेतृत्वप्रति कडा व्यङ्ग्य तथा आलोचना गरेका छन्। नवगठित ‘अग्रगामी मोर्चा’ को राजनीतिक प्रतिबद्धता र",
+      "publishedAt": "2026-12-20T16:28:40+00:00",
+      "updatedAt": "2026-12-20T16:28:40+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Ratopati"
+      ],
+      "categories": [
+        "politics",
+        "sports"
+      ],
+      "items": [
+        {
+          "id": "32a6691b8d5642ea",
+          "title": "जेनजी विद्रोहको सन्दर्भ जोड्दै सीबी साहको चेतावनी : मधेसमा पनि असन्तुष्टि विस्फोट हुन सक्छ",
+          "link": "https://www.ratopati.com/story/613081/cb-sah-warns-referring-to-the-genji-rebellion-dissatisfaction-may-explode-in-madhesh-too",
+          "source": "Ratopati",
+          "sourceUrl": "https://ratopati.com/feed",
+          "pubDate": "2026-12-20T16:28:40+00:00",
+          "categories": [
+            "politics",
+            "sports"
+          ],
+          "image": "https://npcdn.ratopati.com/media/news/957313035_1169127252327788_4920289881010482858_n_Q0MZ7hflYV.webp",
+          "images": [
+            "https://npcdn.ratopati.com/media/news/957313035_1169127252327788_4920289881010482858_n_Q0MZ7hflYV.webp"
+          ],
+          "description": "धनुषा । मधेस प्रदेशको पछिल्लो सत्ता राजनीति, गठबन्धनको राजनीतिक प्रतिबद्धता र नेतृत्वको कार्यशैलीमाथि प्रश्न उठाउँदै युवा नेता चन्द्र भूषण साहले राजनीतिक दलका शीर्ष नेतृत्वप्रति कडा व्यङ्ग्य तथा आलोचना गरेका छन्। नवगठित ‘अग्रगामी मोर्चा’ को राजनीतिक प्रतिबद्धता र"
+        }
+      ]
+    },
+    {
+      "id": "9b93b5d24e1162e7",
+      "title": "व्यवसायीका समस्या समाधान गर्न सरकार गम्भीर छ : मन्त्री साह",
+      "summary": "काठमाडौँ, पुस ५ गते । उद्योग, वाणिज्य तथा आपूर्तिमन्त्री दीपककुमार साहले उद्योगी तथा व्यवसायीका समस्या समाधान गर्न सरकार गम्भीर रहेको बताउनुभएको छ । उहाँले निजी क्षेत्रलाई आर्थिक व...",
+      "publishedAt": "2026-12-20T16:23:10+00:00",
+      "updatedAt": "2026-12-20T16:23:10+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Gorkhapatra"
+      ],
+      "categories": [
+        "business",
+        "politics"
+      ],
+      "items": [
+        {
+          "id": "d485c9ca7c8af169",
+          "title": "व्यवसायीका समस्या समाधान गर्न सरकार गम्भीर छ : मन्त्री साह",
+          "link": "https://www.gorkhapatraonline.com/news/233412",
+          "source": "Gorkhapatra",
+          "sourceUrl": "https://gorkhapatraonline.com/rss",
+          "pubDate": "2026-12-20T16:23:10+00:00",
+          "categories": [
+            "politics",
+            "business"
+          ],
+          "image": "https://gorkhapatraonline.com/storage/media/397410/conversions/BB_KTM_MG_2071-original.jpg",
+          "images": [
+            "https://gorkhapatraonline.com/storage/media/397410/conversions/BB_KTM_MG_2071-original.jpg"
+          ],
+          "description": "काठमाडौँ, पुस ५ गते । उद्योग, वाणिज्य तथा आपूर्तिमन्त्री दीपककुमार साहले उद्योगी तथा व्यवसायीका समस्या समाधान गर्न सरकार गम्भीर रहेको बताउनुभएको छ । उहाँले निजी क्षेत्रलाई आर्थिक व..."
+        }
+      ]
+    },
+    {
+      "id": "783776d4fe56843b",
+      "title": "टानको अध्यक्षमा केशव पाण्डे निर्वाचित",
+      "summary": "",
+      "publishedAt": "2026-12-20T16:21:25+00:00",
+      "updatedAt": "2026-12-20T16:21:25+00:00",
+      "sourceCount": 3,
+      "languageCount": 1,
+      "sources": [
+        "Baahrakhari",
+        "Bizmandu",
+        "Rajdhani Daily"
+      ],
+      "categories": [
+        "business",
+        "politics",
+        "society",
+        "technology"
+      ],
+      "items": [
+        {
+          "id": "36842941450adf44",
+          "title": "टानको अध्यक्षमा केशव पाण्डे निर्वाचित",
+          "link": "https://baahrakhari.com/detail/510713",
+          "source": "Baahrakhari",
+          "sourceUrl": "https://baahrakhari.com/feed",
+          "pubDate": "2026-12-20T16:21:25+00:00",
+          "categories": [
+            "politics",
+            "business",
+            "society"
+          ],
+          "image": "",
+          "images": [],
+          "description": ""
+        },
+        {
+          "id": "c9d68fc8ececcff0",
+          "title": "टानको अध्यक्षमा केशव पाण्डे निर्वाचित, अन्य पदाधिकारी र सदस्यमा को-को?",
+          "link": "https://bizmandu.com/content/20261220211838.html",
+          "source": "Bizmandu",
+          "sourceUrl": "https://bizmandu.com/feed",
+          "pubDate": "2026-12-20T15:33:38+00:00",
+          "categories": [
+            "business",
+            "technology"
+          ],
+          "image": "https://bizmandu.com/wp-content/uploads/2026/12/957869736_1404597944945555_2488801159174437746_n-1-1024x768.jpg",
+          "images": [
+            "https://bizmandu.com/wp-content/uploads/2026/12/957869736_1404597944945555_2488801159174437746_n-1-1024x768.jpg"
+          ],
+          "description": "काठमाडौं। ट्रेकिङ एजेन्सिज एसोसिएसन अफ नेपाल (टान) को अध्यक्षमा केशव पाण्डे निर्वाचित भएका छन्। यस्तै वरिष्ठ उपाध्यक्ष किरण धरेल, उपाध्यक्ष देवराज ढकाल, महासचिव सोनाम याङ्जी शेर्पा, कोषाध्यक्ष विष्णु थापा निर्वाचित भएका छन्। सचिवमा रेन्जेन लमिनी निर्विरोध भएका छन्। महिला सदस्यमा गीता पाण्डे पनि निर्विरोध भएकी छिन्। यस्तै सदस्यहरूमा तारानाथ भट्ट, शरण अधिकारी, प्रवेश बज्राचार्य र […] The post टानको अध्यक्षमा केशव पाण्डे निर्वाचित, अन्य पदाधिकारी र सदस्यमा को-को? appeared first on BIZMANDU ."
+        },
+        {
+          "id": "b50b5390ff274bbb",
+          "title": "टानको अध्यक्षमा केशव पाण्डे निर्वाचित, १२८ मतान्तरले शेर्पालाई हराए",
+          "link": "https://rajdhanidaily.com/id/153320/",
+          "source": "Rajdhani Daily",
+          "sourceUrl": "https://rajdhanidaily.com/feed/",
+          "pubDate": "2026-12-20T14:19:51+00:00",
+          "categories": [
+            "politics",
+            "business"
+          ],
+          "image": "https://rajdhanidaily.com/wp-content/uploads/2026/12/keshav-pande-tan.jpg",
+          "images": [
+            "https://rajdhanidaily.com/wp-content/uploads/2026/12/keshav-pande-tan.jpg"
+          ],
+          "description": "काठमाडौं । ट्रेकिङ व्यवसायीहरूको छाता संस्था ट्रेकिङ एजेन्सिज एसोसिएसन अफ नेपाल (टान)को अध्यक्षमा केशव पाण्डे निर्वाचित भएका छन् । टानको ४८औँ वार्षिक साधारणसभा तथा निर्वाचनबाट पाण्डे आगामी कार्यकालका लागि अध्यक्षमा निर्वाचित भएका हुन् । शनिबार सम्पन्न निर्वाचनमा पाण्डेले ३७३ मत प्राप्त गर्दै आफ्ना निकटतम प्रतिस्पर्धी लाक्पा तेम्बा शेर्पालाई पराजित गरेका हुन् । शेर्पाले २४५ मत […] The post टानको अध्यक्षमा केशव पाण्डे निर्वाचित, १२८ मतान्तरले शेर्पालाई हराए appeared first on राजधानी राष्ट्रिय दैनि"
+        }
+      ]
+    },
+    {
+      "id": "1d4ca0ff75dadd11",
+      "title": "बाढीपीडित प्रभावित उद्यमीको ऋण मिनाहा गर्न सरकारसँग माग",
+      "summary": "नेपाल घरेलु तथा साना उद्योग महासंघकी अध्यक्ष शोभा गुरुङले भोटेकोशीका बाढीपीडित व्यवसायीले बीमा रकम नपाएको अवस्थामा पनि बैंकले ऋणको किस्ता बुझाउन निरन्तर ताकेता गरिरहेको गुनासो गरेकी छन् ।",
+      "publishedAt": "2026-12-20T16:18:06+00:00",
+      "updatedAt": "2026-12-20T16:18:06+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Nepal Live"
+      ],
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "items": [
+        {
+          "id": "337e20bccf79acc6",
+          "title": "बाढीपीडित प्रभावित उद्यमीको ऋण मिनाहा गर्न सरकारसँग माग",
+          "link": "https://nepallive.com/story/354681",
+          "source": "Nepal Live",
+          "sourceUrl": "https://nepallive.com/feed",
+          "pubDate": "2026-12-20T16:18:06+00:00",
+          "categories": [
+            "politics",
+            "technology"
+          ],
+          "image": "https://nepallive.net/uploads/posts/shobha-gurung-1797783455.jpg",
+          "images": [
+            "https://nepallive.net/uploads/posts/shobha-gurung-1797783455.jpg"
+          ],
+          "description": "नेपाल घरेलु तथा साना उद्योग महासंघकी अध्यक्ष शोभा गुरुङले भोटेकोशीका बाढीपीडित व्यवसायीले बीमा रकम नपाएको अवस्थामा पनि बैंकले ऋणको किस्ता बुझाउन निरन्तर ताकेता गरिरहेको गुनासो गरेकी छन् ।"
+        }
+      ]
+    },
+    {
+      "id": "7786018e75db7778",
+      "title": "१० बजे १० समाचार : मधेसका मुख्यमन्त्रीले पाएनन् विश्वासको मत, प्रतिनिधिसभामा विपक्षीहरूले चार प्रस्ताव लैजाने",
+      "summary": "आज २०८३ पुस ५ गते आइतबार । आज दिनभरका मुख्य १० घटनाक्रम रातोपाटी डटकमको नियमित प्रस्तुति ‘१० बजे १० समाचार’मा प्रस्तुत गरेका छौँ– आजका मुख्य समाचारमा मधेसका मुख्यमन्त्रीले पाएनन् विश्वासको मत, प्रतिनिधि सभामा विपक्षीहरूले चार प्रस्ताव",
+      "publishedAt": "2026-12-20T16:15:00+00:00",
+      "updatedAt": "2026-12-20T16:15:00+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Ratopati"
+      ],
+      "categories": [
+        "politics",
+        "sports"
+      ],
+      "items": [
+        {
+          "id": "167d598c49cebd54",
+          "title": "१० बजे १० समाचार : मधेसका मुख्यमन्त्रीले पाएनन् विश्वासको मत, प्रतिनिधिसभामा विपक्षीहरूले चार प्रस्ताव लैजाने",
+          "link": "https://www.ratopati.com/story/613080/10-news-at-10-madhesh-chief-minister-fails-to-get-vote-of-confidence-opposition-to-move-four-proposals-in-house-of-representatives",
+          "source": "Ratopati",
+          "sourceUrl": "https://ratopati.com/feed",
+          "pubDate": "2026-12-20T16:15:00+00:00",
+          "categories": [
+            "politics",
+            "sports"
+          ],
+          "image": "https://npcdn.ratopati.com/media/news/ccc_yZ3yYNEEAW.webp",
+          "images": [
+            "https://npcdn.ratopati.com/media/news/ccc_yZ3yYNEEAW.webp"
+          ],
+          "description": "आज २०८३ पुस ५ गते आइतबार । आज दिनभरका मुख्य १० घटनाक्रम रातोपाटी डटकमको नियमित प्रस्तुति ‘१० बजे १० समाचार’मा प्रस्तुत गरेका छौँ– आजका मुख्य समाचारमा मधेसका मुख्यमन्त्रीले पाएनन् विश्वासको मत, प्रतिनिधि सभामा विपक्षीहरूले चार प्रस्ताव"
+        }
+      ]
+    },
+    {
+      "id": "a937cdb07374f2d5",
+      "title": "संसद् बैठकमा मुख्य चार प्रस्ताव लैजाने विपक्षीको तयारी, डाक्टरको मुखमा कालो टेप!",
+      "summary": "",
+      "publishedAt": "2026-12-20T16:15:00+00:00",
+      "updatedAt": "2026-12-20T16:15:00+00:00",
       "sourceCount": 1,
       "languageCount": 1,
       "sources": [
@@ -22,11 +1030,11 @@
       "items": [
         {
           "id": "4bd824018d195c54",
-          "title": "संसद् बैठकमा मुख्य चार प्रस्ताव लैजाने विपक्षीको तयारी, डाक्टरको मुखमा कालो टेप!, सभामुख छान्न सकस",
+          "title": "संसद् बैठकमा मुख्य चार प्रस्ताव लैजाने विपक्षीको तयारी, डाक्टरको मुखमा कालो टेप!",
           "link": "https://www.thahakhabar.com/detail/314007",
           "source": "Thaha Khabar",
           "sourceUrl": "https://www.thahakhabar.com/feed",
-          "pubDate": "2026-12-20T16:15:16+00:00",
+          "pubDate": "2026-12-20T16:15:00+00:00",
           "categories": [
             "politics",
             "business",
@@ -164,9 +1172,9 @@
       ],
       "items": [
         {
-          "id": "559782c1e0f3cbdd",
+          "id": "1f68edd36ac876fe",
           "title": "ठगी आरोपमा धार्चे गाउँपालिकाका पूर्वअध्यक्ष पक्राउ",
-          "link": "https://gorkhapatraonline.com/news/233411",
+          "link": "https://www.gorkhapatraonline.com/news/233411",
           "source": "Gorkhapatra",
           "sourceUrl": "https://gorkhapatraonline.com/rss",
           "pubDate": "2026-12-20T16:07:02+00:00",
@@ -286,41 +1294,6 @@
             "https://nepalsamaya.com/uploads/posts/fgjhgj-1797782427.png"
           ],
           "description": ""
-        }
-      ]
-    },
-    {
-      "id": "e9063479ce533693",
-      "title": "डडेलधुराको दुनीलामा पहिलोपटक पुग्यो विद्युत्, ४० घरधुरी लाभान्वित",
-      "summary": "शेरबहादुर भण्डारी डडेलधुरा, पुस ५ गते । डडेल्धुराको नवदुर्गा गाउँपालिका–५ को दुनीलामा विद्युत् सेवा विस्तार गरिएको छ । गाउँपालिकाको अन्तिम बस्तीका रूपमा रहेको दुनीलामा आजदेखि विद्य...",
-      "publishedAt": "2026-12-20T16:00:08+00:00",
-      "updatedAt": "2026-12-20T16:00:08+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Gorkhapatra"
-      ],
-      "categories": [
-        "business",
-        "politics"
-      ],
-      "items": [
-        {
-          "id": "45bac1a9c62e25e1",
-          "title": "डडेलधुराको दुनीलामा पहिलोपटक पुग्यो विद्युत्, ४० घरधुरी लाभान्वित",
-          "link": "https://gorkhapatraonline.com/news/233410",
-          "source": "Gorkhapatra",
-          "sourceUrl": "https://gorkhapatraonline.com/rss",
-          "pubDate": "2026-12-20T16:00:08+00:00",
-          "categories": [
-            "politics",
-            "business"
-          ],
-          "image": "https://gorkhapatraonline.com/storage/media/397405/conversions/bidhut-original.jpg",
-          "images": [
-            "https://gorkhapatraonline.com/storage/media/397405/conversions/bidhut-original.jpg"
-          ],
-          "description": "शेरबहादुर भण्डारी डडेलधुरा, पुस ५ गते । डडेल्धुराको नवदुर्गा गाउँपालिका–५ को दुनीलामा विद्युत् सेवा विस्तार गरिएको छ । गाउँपालिकाको अन्तिम बस्तीका रूपमा रहेको दुनीलामा आजदेखि विद्य..."
         }
       ]
     },
@@ -1278,41 +2251,6 @@
       ]
     },
     {
-      "id": "6bb8e89b0b0f69fe",
-      "title": "भोटेकोशी बाढीमा परी मृत्यु भएकाको परिवारलाई सम्पर्कमा आउन प्रशासनको अनुरोध",
-      "summary": "भोटेकोशी बाढीमा परी मृत्यु भएकामध्ये २४ जनाको पहिचान खुलेपछि जिल्ला प्रशासन कार्यालय चितवनले उनीहरूका परिवारलाई सम्पर्कमा आउन आग्रह गरेको छ ।",
-      "publishedAt": "2026-12-20T15:45:00+00:00",
-      "updatedAt": "2026-12-20T15:45:00+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Nepal Live"
-      ],
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "items": [
-        {
-          "id": "e0cd6c614f3e2cf9",
-          "title": "भोटेकोशी बाढीमा परी मृत्यु भएकाको परिवारलाई सम्पर्कमा आउन प्रशासनको अनुरोध",
-          "link": "https://nepallive.com/story/354678",
-          "source": "Nepal Live",
-          "sourceUrl": "https://nepallive.com/feed",
-          "pubDate": "2026-12-20T15:45:00+00:00",
-          "categories": [
-            "politics",
-            "technology"
-          ],
-          "image": "https://nepallive.net/uploads/posts/bhotekoshi-1797414472.png",
-          "images": [
-            "https://nepallive.net/uploads/posts/bhotekoshi-1797414472.png"
-          ],
-          "description": "भोटेकोशी बाढीमा परी मृत्यु भएकामध्ये २४ जनाको पहिचान खुलेपछि जिल्ला प्रशासन कार्यालय चितवनले उनीहरूका परिवारलाई सम्पर्कमा आउन आग्रह गरेको छ ।"
-        }
-      ]
-    },
-    {
       "id": "cf16b575042db91f",
       "title": "एआई र डिपफेकबाट उत्पन्न चुनौती अनुगमनमा आयोगको प्राथमिकता : अध्यक्ष मगर",
       "summary": "ललितपुर । राष्ट्रिय मानव अधिकार आयोगका अध्यक्ष तपबहादुर मगरले मानव अधिकार रक्षकको सुरक्षा र सीमान्तकृत समुदायको अधिकार संरक्षणमा आयोग प्रतिबद्ध रहेको बताएका छन् । मानव अधिकार एलाइन्सको आयोजना तथा आयोग र विभिन्न नागरिक सङ्घसंस्थाको सहकार्यमा",
@@ -1457,76 +2395,6 @@
       ]
     },
     {
-      "id": "992431638d378eb7",
-      "title": "२६ जिल्लाका कांग्रेस सभापति चयन",
-      "summary": "",
-      "publishedAt": "2026-12-20T15:40:16+00:00",
-      "updatedAt": "2026-12-20T15:40:16+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Baahrakhari"
-      ],
-      "categories": [
-        "business",
-        "politics",
-        "society"
-      ],
-      "items": [
-        {
-          "id": "e9f974c1fb0039d0",
-          "title": "२६ जिल्लाका कांग्रेस सभापति चयन",
-          "link": "https://baahrakhari.com/detail/510711",
-          "source": "Baahrakhari",
-          "sourceUrl": "https://baahrakhari.com/feed",
-          "pubDate": "2026-12-20T15:40:16+00:00",
-          "categories": [
-            "politics",
-            "business",
-            "society"
-          ],
-          "image": "",
-          "images": [],
-          "description": ""
-        }
-      ]
-    },
-    {
-      "id": "0c8678013f453f41",
-      "title": "शौर्य सिमेन्टको ‘शौर्यको साथमा, उपहार हातमा’ उपहार योजना सार्वजनिक",
-      "summary": "हरेक १०० बोरा सिमेन्ट खरिदमा एउटा ‘स्योर सट’ स्क्र्याच कुपन, नगद पुरस्कारदेखि टिभिएस एनटर्क स्कुटरसम्म जित्ने अवसर",
-      "publishedAt": "2026-12-20T15:39:35+00:00",
-      "updatedAt": "2026-12-20T15:39:35+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Nepal Live"
-      ],
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "items": [
-        {
-          "id": "9c0675fc1011e9b2",
-          "title": "शौर्य सिमेन्टको ‘शौर्यको साथमा, उपहार हातमा’ उपहार योजना सार्वजनिक",
-          "link": "https://nepallive.com/story/354677",
-          "source": "Nepal Live",
-          "sourceUrl": "https://nepallive.com/feed",
-          "pubDate": "2026-12-20T15:39:35+00:00",
-          "categories": [
-            "politics",
-            "technology"
-          ],
-          "image": "https://nepallive.net/uploads/posts/IMG-1_edited-1797781136.jpg",
-          "images": [
-            "https://nepallive.net/uploads/posts/IMG-1_edited-1797781136.jpg"
-          ],
-          "description": "हरेक १०० बोरा सिमेन्ट खरिदमा एउटा ‘स्योर सट’ स्क्र्याच कुपन, नगद पुरस्कारदेखि टिभिएस एनटर्क स्कुटरसम्म जित्ने अवसर"
-        }
-      ]
-    },
-    {
       "id": "c3fefec6d98bc8ff",
       "title": "ग्याससम्बन्धि कानुन, गुणस्तर जाँच्ने ल्याब र भण्डारण बनाउन अध्यक्ष चन्दको माग",
       "summary": "काठमाडाैँ । नेपाल एलपी ग्यास उद्योग संघका अध्यक्ष दिवानबहादुर चन्दले नेपालमा हालसम्म ग्यास तथा विष्फोटक पदार्थसम्बन्धी आफ्नै कानुन नहुँदा उद्योगहरू भारतीय मापदण्डको भरमा चल्नुपरेको गुनासो गरेका छन्। संघको २८औं वार्षिकोत्सव कार्यक्रमलाई आइतबार सम्बोधन गर्दै अध्यक्ष चन्दले",
@@ -1632,114 +2500,6 @@
             "https://npcdn.ratopati.com/media/news/kabindra-burlakoti_pIKgbX0ESN.jpg"
           ],
           "description": "काठमाडौँ। राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा) का सचिवालय सदस्य तथा प्रतिनिधि सभा सदस्य कविन्द्र बुर्लाकोटीले सामाजिक सञ्जालमा चर्चा भएझैँ रोहिङ्ग्या समुदायका व्यक्ति खुलेआम नेपाल भित्रिएका हुन् भने त्यो दुःखद हुने बताएका छन्। उनले आइतबार फेसबुकमार्फत यस्तो धारणा"
-        }
-      ]
-    },
-    {
-      "id": "3bc0aa457741d7a6",
-      "title": "कार दुर्घटनामा एक जनाको मृत्यु",
-      "summary": "",
-      "publishedAt": "2026-12-20T15:34:00+00:00",
-      "updatedAt": "2026-12-20T15:34:00+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Nepal Live"
-      ],
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "items": [
-        {
-          "id": "7ab742d0a895ea5b",
-          "title": "कार दुर्घटनामा एक जनाको मृत्यु",
-          "link": "https://nepallive.com/story/354676",
-          "source": "Nepal Live",
-          "sourceUrl": "https://nepallive.com/feed",
-          "pubDate": "2026-12-20T15:34:00+00:00",
-          "categories": [
-            "politics",
-            "technology"
-          ],
-          "image": "https://nepallive.net/uploads/posts/ACCIDENT1691152311-1786589337-1794158538.jpg",
-          "images": [
-            "https://nepallive.net/uploads/posts/ACCIDENT1691152311-1786589337-1794158538.jpg"
-          ],
-          "description": ""
-        }
-      ]
-    },
-    {
-      "id": "974fdfb2146d9eb1",
-      "title": "टानको अध्यक्षमा केशव पाण्डे निर्वाचित, अन्य पदाधिकारी र सदस्यमा को-को?",
-      "summary": "काठमाडौं। ट्रेकिङ एजेन्सिज एसोसिएसन अफ नेपाल (टान) को अध्यक्षमा केशव पाण्डे निर्वाचित भएका छन्। यस्तै वरिष्ठ उपाध्यक्ष किरण धरेल, उपाध्यक्ष देवराज ढकाल, महासचिव सोनाम याङ्जी शेर्पा, कोषाध्यक्ष विष्णु थापा निर्वाचित भएका छन्। सचिवमा रेन्जेन लमिनी निर्विरोध भएका छन्। महिला सदस्यमा गीता पाण्डे पनि निर्विरोध भएकी छिन्। यस्तै सदस्यहरूमा तारानाथ भट्ट, शरण अधिकारी, प्रवेश बज्राचार्य र […] The post टानको अध्यक्षमा केशव पाण्डे निर्वाचित, अन्य पदाधिकारी र सदस्यमा को-को? appeared first on BIZMANDU .",
-      "publishedAt": "2026-12-20T15:33:38+00:00",
-      "updatedAt": "2026-12-20T15:33:38+00:00",
-      "sourceCount": 3,
-      "languageCount": 1,
-      "sources": [
-        "Bizmandu",
-        "Himal Press",
-        "Ratopati"
-      ],
-      "categories": [
-        "business",
-        "politics",
-        "society",
-        "sports",
-        "technology"
-      ],
-      "items": [
-        {
-          "id": "c9d68fc8ececcff0",
-          "title": "टानको अध्यक्षमा केशव पाण्डे निर्वाचित, अन्य पदाधिकारी र सदस्यमा को-को?",
-          "link": "https://bizmandu.com/content/20261220211838.html",
-          "source": "Bizmandu",
-          "sourceUrl": "https://bizmandu.com/feed",
-          "pubDate": "2026-12-20T15:33:38+00:00",
-          "categories": [
-            "business",
-            "technology"
-          ],
-          "image": "https://bizmandu.com/wp-content/uploads/2026/12/957869736_1404597944945555_2488801159174437746_n-1-1024x768.jpg",
-          "images": [
-            "https://bizmandu.com/wp-content/uploads/2026/12/957869736_1404597944945555_2488801159174437746_n-1-1024x768.jpg"
-          ],
-          "description": "काठमाडौं। ट्रेकिङ एजेन्सिज एसोसिएसन अफ नेपाल (टान) को अध्यक्षमा केशव पाण्डे निर्वाचित भएका छन्। यस्तै वरिष्ठ उपाध्यक्ष किरण धरेल, उपाध्यक्ष देवराज ढकाल, महासचिव सोनाम याङ्जी शेर्पा, कोषाध्यक्ष विष्णु थापा निर्वाचित भएका छन्। सचिवमा रेन्जेन लमिनी निर्विरोध भएका छन्। महिला सदस्यमा गीता पाण्डे पनि निर्विरोध भएकी छिन्। यस्तै सदस्यहरूमा तारानाथ भट्ट, शरण अधिकारी, प्रवेश बज्राचार्य र […] The post टानको अध्यक्षमा केशव पाण्डे निर्वाचित, अन्य पदाधिकारी र सदस्यमा को-को? appeared first on BIZMANDU ."
-        },
-        {
-          "id": "d93cb3cb1d5d2e50",
-          "title": "टानको अध्यक्षमा केशव पाण्डे निर्वाचित",
-          "link": "https://himalpress.com/2026/12/20/keshav-pandey-elected-taan-chairman/",
-          "source": "Himal Press",
-          "sourceUrl": "https://himalpress.com/feed/",
-          "pubDate": "2026-12-20T14:57:53+00:00",
-          "categories": [
-            "politics",
-            "business",
-            "society"
-          ],
-          "image": "",
-          "images": [],
-          "description": "काठमाडौँ – पर्यटन व्यवसायीको छाता संस्था ट्रेकिङ एजेन्सिज एसोसियसन अफ नेपाल (टान) को अध्यक्षमा केशव पाण्डे निर्वाचित भएका छन्। टानको आइतबार सम्पन्न ४८औँ वार्षिक साधारणसभा तथा निर्वाचनमा पाण्डेले ३७३ मत प्राप्त गरी विजयी भएको निर्वाचन समितिका संयोजक कृष्ण घिमिरेले जानकारी दिए। उनका निकटतम प्रतिस्पर्धी लाक्पा तेम्बा शेर्पाले २४५ मत प्राप्त गरे। यस्तै, वरिष्ठ उपाध्यक्षमा किरण धरेल […]"
-        },
-        {
-          "id": "dd3475523d86f774",
-          "title": "टानको ४८औँ साधारणसभा : अध्यक्षमा केशव पाण्डे निर्वाचित",
-          "link": "https://www.ratopati.com/story/613056/taans-48th-general-assembly-keshav-pandey-elected-as-chairman",
-          "source": "Ratopati",
-          "sourceUrl": "https://ratopati.com/feed",
-          "pubDate": "2026-12-20T13:59:27+00:00",
-          "categories": [
-            "politics",
-            "sports"
-          ],
-          "image": "https://npcdn.ratopati.com/media/news/keshab-pandey_w9OYdoQATb.webp",
-          "images": [
-            "https://npcdn.ratopati.com/media/news/keshab-pandey_w9OYdoQATb.webp"
-          ],
-          "description": "काठमाडौँ । ट्रेकिङ एजेन्सिज एसोसिएसन अफ नेपाल (टान) को ४८औँ वार्षिक साधारणसभाअन्तर्गत सम्पन्न कार्यसमिति निर्वाचनमा केशव पाण्डे अध्यक्षमा निर्वाचित भएका छन् । विद्युतीय मतदान उपकरणमार्फत भएको मतपरिणामअनुसार पाण्डेले आफ्ना प्रतिस्पर्धी लाक्पा तेम्बा शेर्पालाई पराजित गरेका"
         }
       ]
     },
@@ -1880,41 +2640,6 @@
             "https://npcdn.ratopati.com/media/news/khadkaraj-paudel_jUGJdLivu4.jpg"
           ],
           "description": "तनहुँ। संस्कृति, पर्यटन तथा नागरिक उड्डयनमन्त्री खडक राज पौडेलले देवघाट क्षेत्रको समग्र अवस्थाबारे चासो व्यक्त गरेका छन् । उनले तनहुँको देवघाट गाउँपालिका–५ स्थित चक्रवर्ती मन्दिर तथा आसपासका क्षेत्रको स्थलगत निरीक्षण गर्दै धार्मिक, सांस्कृतिक, ऐतिहासिक तथा"
-        }
-      ]
-    },
-    {
-      "id": "c3297a23bc07be60",
-      "title": "सोमबारदेखि बुधबारसम्म काठमाडौंका विभिन्न क्षेत्रमा विद्युत् आपूर्ति प्रभावित, यस्तो छ तालिका",
-      "summary": "",
-      "publishedAt": "2026-12-20T15:28:00+00:00",
-      "updatedAt": "2026-12-20T15:28:00+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Baahrakhari"
-      ],
-      "categories": [
-        "business",
-        "politics",
-        "society"
-      ],
-      "items": [
-        {
-          "id": "453b9427659c56f1",
-          "title": "सोमबारदेखि बुधबारसम्म काठमाडौंका विभिन्न क्षेत्रमा विद्युत् आपूर्ति प्रभावित, यस्तो छ तालिका",
-          "link": "https://baahrakhari.com/detail/510710",
-          "source": "Baahrakhari",
-          "sourceUrl": "https://baahrakhari.com/feed",
-          "pubDate": "2026-12-20T15:28:00+00:00",
-          "categories": [
-            "politics",
-            "business",
-            "society"
-          ],
-          "image": "",
-          "images": [],
-          "description": ""
         }
       ]
     },
@@ -2314,41 +3039,6 @@
       ]
     },
     {
-      "id": "19cb152d0e2e9182",
-      "title": "धनकुटाका भूमिहीनले यसै महिनाभित्र जग्गाधनी पुर्जा पाउने",
-      "summary": "",
-      "publishedAt": "2026-12-20T15:06:04+00:00",
-      "updatedAt": "2026-12-20T15:06:04+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Baahrakhari"
-      ],
-      "categories": [
-        "business",
-        "politics",
-        "society"
-      ],
-      "items": [
-        {
-          "id": "30746f8dbbdfcfed",
-          "title": "धनकुटाका भूमिहीनले यसै महिनाभित्र जग्गाधनी पुर्जा पाउने",
-          "link": "https://baahrakhari.com/detail/510709",
-          "source": "Baahrakhari",
-          "sourceUrl": "https://baahrakhari.com/feed",
-          "pubDate": "2026-12-20T15:06:04+00:00",
-          "categories": [
-            "politics",
-            "business",
-            "society"
-          ],
-          "image": "",
-          "images": [],
-          "description": ""
-        }
-      ]
-    },
-    {
       "id": "d5637659a3dd7300",
       "title": "इरानको राजधानी तेहराननजिक कार विस्फोट, दुई जनाको हत्या भएको दाबी",
       "summary": "काठमाडाैँ । इरानको राजधानी तेहरानको पश्चिमी क्षेत्रमा आइतबार एउटा कार विस्फोट भएको छ । स्थानीय सञ्चारमाध्यमहरूले घटनालाई लक्षित हत्या भएको बताएका छन्। घटनाबारे थप विवरण सार्वजनिक गरिएको छैन। इरानको तस्निम समाचार संस्थाका अनुसार तेहरानको पश्चिममा पर्ने",
@@ -2491,39 +3181,39 @@
       ]
     },
     {
-      "id": "11729bd94bf8f7eb",
-      "title": "टेबल टेनिसमा प्राज्ना र सात्विकलाई स्वर्ण",
-      "summary": "काठमाडौँ। चौथो थन्डरबोल्ट्स कप २०२६ अन्तर्गत आइतबार भएको टेबल टेनिस यु १३ छात्रा एकलतर्फ आरम्भ संस्कार विद्यालयकी प्राज्ना महर्जनले स्वर्ण जितेकी छन् । उनले फाइनलमा सोही विद्यालयकी आभा प्रधानलाई हराएकी हुन् । यस्तै आरम्भ संस्कारकी यामिला श्रेष्ठ र भास्सरा सेकेन्डरी स्कुलकी सुप्रिया खड्गीले कांस्य पदक जिते । यू–१३ छात्र एकलतर्फ भने आइडियल मोडलका सात्विकरत्न शाक्यले […]",
-      "publishedAt": "2026-12-20T14:56:14+00:00",
-      "updatedAt": "2026-12-20T14:56:14+00:00",
+      "id": "ed12a4bdec538c51",
+      "title": "‘अक्षराम्भ डान्स १.०’ को उपाधि सर्लाहीको दिव्यज्योति माविलाई",
+      "summary": "पाँच जिल्लाका २२ विद्यालयबीच प्रतिस्पर्धा, लोकसंस्कृति संरक्षणको सन्देश दिँदै विद्यार्थीले प्रस्तुत गरे मौलिक नृत्य वीरगन्ज । नेपाली मौलिक कला, संस्कृति तथा लोकपरम्पराको संरक्षण र प्रवर्द्धन गर्ने उद्देश्यले आयोजित मधेश प्रदेशस्तरीय ‘अक्षराम्भ डान्स १.०’ प्रतियोगिताको उपाधि सर्लाहीको दिव्यज्योति माध्यमिक विद्यालयले जितेको छ । मधेश प्रदेशका पाँच जिल्लाका २२ विद्यालयबीच भएको प्रतिस्पर्धामा उत्कृष्ट नृत्य प्रस्तुत गर्दै दिव्यज्योति […] The post ‘अक्षराम्भ डान्स १.०’ को उपाधि सर्लाहीको दिव्यज्योति म",
+      "publishedAt": "2026-12-20T14:56:11+00:00",
+      "updatedAt": "2026-12-20T14:56:11+00:00",
       "sourceCount": 1,
       "languageCount": 1,
       "sources": [
-        "News of Nepal"
+        "Rajdhani Daily"
       ],
       "categories": [
         "business",
-        "politics",
-        "sports"
+        "politics"
       ],
       "items": [
         {
-          "id": "14851bdbd106d694",
-          "title": "टेबल टेनिसमा प्राज्ना र सात्विकलाई स्वर्ण",
-          "link": "https://newsofnepal.com/2026/12/20/801125/",
-          "source": "News of Nepal",
-          "sourceUrl": "https://newsofnepal.com/feed/",
-          "pubDate": "2026-12-20T14:56:14+00:00",
+          "id": "efc15300c5ec6a1b",
+          "title": "‘अक्षराम्भ डान्स १.०’ को उपाधि सर्लाहीको दिव्यज्योति माविलाई",
+          "link": "https://rajdhanidaily.com/id/153328/",
+          "source": "Rajdhani Daily",
+          "sourceUrl": "https://rajdhanidaily.com/feed/",
+          "pubDate": "2026-12-20T14:56:11+00:00",
           "categories": [
             "politics",
-            "business",
-            "sports"
+            "business"
           ],
-          "image": "https://newsofnepal.com/wp-content/uploads/2026/12/thunder-bolts-150x150.jpg",
+          "image": "https://rajdhanidaily.com/wp-content/uploads/2026/12/bo.jpeg",
           "images": [
-            "https://newsofnepal.com/wp-content/uploads/2026/12/thunder-bolts-150x150.jpg"
+            "https://rajdhanidaily.com/wp-content/uploads/2026/12/bo.jpeg",
+            "https://rajdhanidaily.com/wp-content/uploads/2026/12/b2.jpeg",
+            "https://rajdhanidaily.com/wp-content/uploads/2026/12/b1.jpeg"
           ],
-          "description": "काठमाडौँ। चौथो थन्डरबोल्ट्स कप २०२६ अन्तर्गत आइतबार भएको टेबल टेनिस यु १३ छात्रा एकलतर्फ आरम्भ संस्कार विद्यालयकी प्राज्ना महर्जनले स्वर्ण जितेकी छन् । उनले फाइनलमा सोही विद्यालयकी आभा प्रधानलाई हराएकी हुन् । यस्तै आरम्भ संस्कारकी यामिला श्रेष्ठ र भास्सरा सेकेन्डरी स्कुलकी सुप्रिया खड्गीले कांस्य पदक जिते । यू–१३ छात्र एकलतर्फ भने आइडियल मोडलका सात्विकरत्न शाक्यले […]"
+          "description": "पाँच जिल्लाका २२ विद्यालयबीच प्रतिस्पर्धा, लोकसंस्कृति संरक्षणको सन्देश दिँदै विद्यार्थीले प्रस्तुत गरे मौलिक नृत्य वीरगन्ज । नेपाली मौलिक कला, संस्कृति तथा लोकपरम्पराको संरक्षण र प्रवर्द्धन गर्ने उद्देश्यले आयोजित मधेश प्रदेशस्तरीय ‘अक्षराम्भ डान्स १.०’ प्रतियोगिताको उपाधि सर्लाहीको दिव्यज्योति माध्यमिक विद्यालयले जितेको छ । मधेश प्रदेशका पाँच जिल्लाका २२ विद्यालयबीच भएको प्रतिस्पर्धामा उत्कृष्ट नृत्य प्रस्तुत गर्दै दिव्यज्योति […] The post ‘अक्षराम्भ डान्स १.०’ को उपाधि सर्लाहीको दिव्यज्योति म"
         }
       ]
     },
@@ -2773,37 +3463,37 @@
       ]
     },
     {
-      "id": "a5f668108f2fd570",
-      "title": "प्रभावमा आधारित मौसम पूर्वानुमान सूचना प्रणालीलाई देशैभर विस्तारको तयारी",
-      "summary": "",
-      "publishedAt": "2026-12-20T14:44:46+00:00",
-      "updatedAt": "2026-12-20T14:44:46+00:00",
+      "id": "263338c85958ffbe",
+      "title": "कांग्रेस जिल्ला अधिवेशन : २६ जिल्लामा नेतृत्व चयन, मोरङसहितका जिल्लामा मतगणना जारी",
+      "summary": "काठमाडौं । नेपाली कांग्रेसको १५औँ महाधिवेशनअन्तर्गत जारी जिल्ला अधिवेशनबाट अहिलेसम्म २६ जिल्लामा नयाँ नेतृत्व चयन भएको छ । केही जिल्लामा सर्वसम्मत रूपमा जिल्ला सभापति चयन भएका छन् भने केही जिल्लामा मतदान प्रक्रियाबाट नेतृत्व चुनिएको छ । आज निर्वाचन सम्पन्न भएका मोरङ, इलाम, सिन्धुली, तनहुँ, डोटीलगायतका जिल्लामा भने मतगणना जारी रहेको छ । नेपाली कांग्रेस केन्द्रीय […] The post कांग्रेस जिल्ला अधिवेशन : २६ जिल्लामा नेतृत्व चयन, मोरङसहितका जिल्लामा मतगणना जारी appeared first on राजधानी राष्ट्रिय दैनि",
+      "publishedAt": "2026-12-20T14:45:13+00:00",
+      "updatedAt": "2026-12-20T14:45:13+00:00",
       "sourceCount": 1,
       "languageCount": 1,
       "sources": [
-        "Baahrakhari"
+        "Rajdhani Daily"
       ],
       "categories": [
         "business",
-        "politics",
-        "society"
+        "politics"
       ],
       "items": [
         {
-          "id": "1f3f0cd808e7e5ab",
-          "title": "प्रभावमा आधारित मौसम पूर्वानुमान सूचना प्रणालीलाई देशैभर विस्तारको तयारी",
-          "link": "https://baahrakhari.com/detail/510708",
-          "source": "Baahrakhari",
-          "sourceUrl": "https://baahrakhari.com/feed",
-          "pubDate": "2026-12-20T14:44:46+00:00",
+          "id": "f37066185cc099a8",
+          "title": "कांग्रेस जिल्ला अधिवेशन : २६ जिल्लामा नेतृत्व चयन, मोरङसहितका जिल्लामा मतगणना जारी",
+          "link": "https://rajdhanidaily.com/id/153327/",
+          "source": "Rajdhani Daily",
+          "sourceUrl": "https://rajdhanidaily.com/feed/",
+          "pubDate": "2026-12-20T14:45:13+00:00",
           "categories": [
             "politics",
-            "business",
-            "society"
+            "business"
           ],
-          "image": "",
-          "images": [],
-          "description": ""
+          "image": "https://rajdhanidaily.com/wp-content/uploads/2021/02/congress-flage-1.jpg",
+          "images": [
+            "https://rajdhanidaily.com/wp-content/uploads/2021/02/congress-flage-1.jpg"
+          ],
+          "description": "काठमाडौं । नेपाली कांग्रेसको १५औँ महाधिवेशनअन्तर्गत जारी जिल्ला अधिवेशनबाट अहिलेसम्म २६ जिल्लामा नयाँ नेतृत्व चयन भएको छ । केही जिल्लामा सर्वसम्मत रूपमा जिल्ला सभापति चयन भएका छन् भने केही जिल्लामा मतदान प्रक्रियाबाट नेतृत्व चुनिएको छ । आज निर्वाचन सम्पन्न भएका मोरङ, इलाम, सिन्धुली, तनहुँ, डोटीलगायतका जिल्लामा भने मतगणना जारी रहेको छ । नेपाली कांग्रेस केन्द्रीय […] The post कांग्रेस जिल्ला अधिवेशन : २६ जिल्लामा नेतृत्व चयन, मोरङसहितका जिल्लामा मतगणना जारी appeared first on राजधानी राष्ट्रिय दैनि"
         }
       ]
     },
@@ -2994,6 +3684,41 @@
       ]
     },
     {
+      "id": "36dcee887de8ea7a",
+      "title": "मोरङ कांग्रेस सभापतिमा ललितबहादुर श्रेष्ठको बलियो दाबेदारी, १३ पालिका सभापतिको समर्थन रहेको दाबी",
+      "summary": "सुन्दरहरैँचा । नेपाली कांग्रेस मोरङको जिल्ला सभापति पदमा वर्तमान जिल्ला सचिव ललितबहादुर श्रेष्ठले आफ्नो दाबेदारी प्रस्तुत गरेसँगै जिल्लाको राजनीतिक तथा सांगठनिक वृत्तमा चुनावी सरगर्मी बढेको छ । साढे तीन दशकभन्दा लामो राजनीतिक अनुभव, पार्टी संगठनमा विभिन्न तहमा रहेर काम गरेको अनुभव र जिल्ला तहका नेताहरूको समर्थनलाई आधार बनाउँदै श्रेष्ठले सभापति पदमा उम्मेदवारी दिएका हुन् । […] The post मोरङ कांग्रेस सभापतिमा ललितबहादुर श्रेष्ठको बलियो दाबेदारी, १३ पालिका सभापतिको समर्थन रहेको दाबी appeared first ",
+      "publishedAt": "2026-12-20T14:36:45+00:00",
+      "updatedAt": "2026-12-20T14:36:45+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Rajdhani Daily"
+      ],
+      "categories": [
+        "business",
+        "politics"
+      ],
+      "items": [
+        {
+          "id": "e85a4458d2319c76",
+          "title": "मोरङ कांग्रेस सभापतिमा ललितबहादुर श्रेष्ठको बलियो दाबेदारी, १३ पालिका सभापतिको समर्थन रहेको दाबी",
+          "link": "https://rajdhanidaily.com/id/153325/",
+          "source": "Rajdhani Daily",
+          "sourceUrl": "https://rajdhanidaily.com/feed/",
+          "pubDate": "2026-12-20T14:36:45+00:00",
+          "categories": [
+            "politics",
+            "business"
+          ],
+          "image": "https://rajdhanidaily.com/wp-content/uploads/2026/12/lalit-bahadur-shrestha.jpg",
+          "images": [
+            "https://rajdhanidaily.com/wp-content/uploads/2026/12/lalit-bahadur-shrestha.jpg"
+          ],
+          "description": "सुन्दरहरैँचा । नेपाली कांग्रेस मोरङको जिल्ला सभापति पदमा वर्तमान जिल्ला सचिव ललितबहादुर श्रेष्ठले आफ्नो दाबेदारी प्रस्तुत गरेसँगै जिल्लाको राजनीतिक तथा सांगठनिक वृत्तमा चुनावी सरगर्मी बढेको छ । साढे तीन दशकभन्दा लामो राजनीतिक अनुभव, पार्टी संगठनमा विभिन्न तहमा रहेर काम गरेको अनुभव र जिल्ला तहका नेताहरूको समर्थनलाई आधार बनाउँदै श्रेष्ठले सभापति पदमा उम्मेदवारी दिएका हुन् । […] The post मोरङ कांग्रेस सभापतिमा ललितबहादुर श्रेष्ठको बलियो दाबेदारी, १३ पालिका सभापतिको समर्थन रहेको दाबी appeared first "
+        }
+      ]
+    },
+    {
       "id": "141bf28770526513",
       "title": "Chief Minister Yadav fails to secure vote of confidence",
       "summary": "Janakpur, Dec 20: Chief Minister of Madhesh Province, Saroj Kumar Yadav, has failed to secure a vote of confidence from...",
@@ -3120,6 +3845,41 @@
       ]
     },
     {
+      "id": "2c2e62d393e9abc2",
+      "title": "सिटिईभिटीको सीप विकास प्रणालीमा निजी क्षेत्रलाई निर्णायक भूमिका दिने प्रस्ताव",
+      "summary": "काठमाडौं । प्राविधिक तथा व्यावसायिक शिक्षा तथा तालिम परिषद् (सिटिईभिटी) को सीप विकास तथा तालिम प्रणालीमा निजी क्षेत्रलाई थप निर्णायक भूमिका दिने प्रस्ताव गरिएको छ । सीप विकासका कार्यक्रमलाई उद्योगको आवश्यकता र श्रम बजारको मागसँग जोड्ने उद्देश्यसहित प्रस्तावित टिभेट बिधेयकमा नीति निर्माणदेखि पाठ्यक्रम विकास, सीप परीक्षण र कार्यस्थलमा आधारित तालिमसम्म उद्योग क्षेत्रको सहभागिता बढाउने व्यवस्था […] The post सिटिईभिटीको सीप विकास प्रणालीमा निजी क्षेत्रलाई निर्णायक भूमिका दिने प्रस्ताव appeared first ",
+      "publishedAt": "2026-12-20T14:30:26+00:00",
+      "updatedAt": "2026-12-20T14:30:26+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Rajdhani Daily"
+      ],
+      "categories": [
+        "business",
+        "politics"
+      ],
+      "items": [
+        {
+          "id": "f4cd94668c44dec3",
+          "title": "सिटिईभिटीको सीप विकास प्रणालीमा निजी क्षेत्रलाई निर्णायक भूमिका दिने प्रस्ताव",
+          "link": "https://rajdhanidaily.com/id/153324/",
+          "source": "Rajdhani Daily",
+          "sourceUrl": "https://rajdhanidaily.com/feed/",
+          "pubDate": "2026-12-20T14:30:26+00:00",
+          "categories": [
+            "politics",
+            "business"
+          ],
+          "image": "https://rajdhanidaily.com/wp-content/uploads/2020/02/Council-for-Technical-Education-and-Vocational-TrainingCTEVT.jpg",
+          "images": [
+            "https://rajdhanidaily.com/wp-content/uploads/2020/02/Council-for-Technical-Education-and-Vocational-TrainingCTEVT.jpg"
+          ],
+          "description": "काठमाडौं । प्राविधिक तथा व्यावसायिक शिक्षा तथा तालिम परिषद् (सिटिईभिटी) को सीप विकास तथा तालिम प्रणालीमा निजी क्षेत्रलाई थप निर्णायक भूमिका दिने प्रस्ताव गरिएको छ । सीप विकासका कार्यक्रमलाई उद्योगको आवश्यकता र श्रम बजारको मागसँग जोड्ने उद्देश्यसहित प्रस्तावित टिभेट बिधेयकमा नीति निर्माणदेखि पाठ्यक्रम विकास, सीप परीक्षण र कार्यस्थलमा आधारित तालिमसम्म उद्योग क्षेत्रको सहभागिता बढाउने व्यवस्था […] The post सिटिईभिटीको सीप विकास प्रणालीमा निजी क्षेत्रलाई निर्णायक भूमिका दिने प्रस्ताव appeared first "
+        }
+      ]
+    },
+    {
       "id": "f75c47d80a367005",
       "title": "एमाले महासचिव भन्छन्- पार्टी बलियो बनाउन पहिले कार्यकर्ताको मन जित्नुपर्छ",
       "summary": "पोखरेलले आगामी निर्वाचनमा कम्युनिस्ट पार्टीहरूबीच एकताको सम्भावना रहेको पनि बताए । तर त्यस्तो एकता नेताहरूको स्वार्थमा नभई जनताको आवश्यकता र चाहनाका आधारमा हुनुपर्ने उनको भनाइ थियो ।",
@@ -3159,76 +3919,6 @@
       ]
     },
     {
-      "id": "e23dd48c6e527fe8",
-      "title": "मधेस प्रदेशका मुख्यमन्त्री यादवले पाउनुभएन विश्वासको मत",
-      "summary": "धर्बेन्द्र झा जनकपुरधाम, पुस ५गते । मधेस प्रदेशका मुख्यमन्त्री सरोज कुमार यादवले आइतबार बसेको मधेस प्रदेश सभाको वैठकमा विश्वासको मत प्राप्त गर्न पेस गर्नुभएको प्रस्ताव बहुमतले अस्व...",
-      "publishedAt": "2026-12-20T14:27:22+00:00",
-      "updatedAt": "2026-12-20T14:27:22+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Gorkhapatra"
-      ],
-      "categories": [
-        "business",
-        "politics"
-      ],
-      "items": [
-        {
-          "id": "ec9d454edb68be1c",
-          "title": "मधेस प्रदेशका मुख्यमन्त्री यादवले पाउनुभएन विश्वासको मत",
-          "link": "https://gorkhapatraonline.com/news/233409",
-          "source": "Gorkhapatra",
-          "sourceUrl": "https://gorkhapatraonline.com/rss",
-          "pubDate": "2026-12-20T14:27:22+00:00",
-          "categories": [
-            "politics",
-            "business"
-          ],
-          "image": "https://gorkhapatraonline.com/storage/media/397404/conversions/mukhay-mantri-original.jpg",
-          "images": [
-            "https://gorkhapatraonline.com/storage/media/397404/conversions/mukhay-mantri-original.jpg"
-          ],
-          "description": "धर्बेन्द्र झा जनकपुरधाम, पुस ५गते । मधेस प्रदेशका मुख्यमन्त्री सरोज कुमार यादवले आइतबार बसेको मधेस प्रदेश सभाको वैठकमा विश्वासको मत प्राप्त गर्न पेस गर्नुभएको प्रस्ताव बहुमतले अस्व..."
-        }
-      ]
-    },
-    {
-      "id": "0125d59e277ab9a3",
-      "title": "सीटीईभीटीको सीप विकास प्रणालीमा निजी क्षेत्रलाई निर्णायक भूमिका दिने प्रस्ताव",
-      "summary": "काठमाडौँ । प्राविधिक तथा व्यावसायिक शिक्षा तथा तालिम परिषद् (सीटीईभीटी) को सीप विकास तथा तालिम प्रणालीमा निजी क्षेत्रलाई थप निर्णायक भूमिका दिने प्रस्ताव गरिएको छ। सीप विकासका कार्यक्रमलाई उद्योगको आवश्यकता र श्रम बजारको मागसँग जोड्ने उद्देश्यसहित",
-      "publishedAt": "2026-12-20T14:26:59+00:00",
-      "updatedAt": "2026-12-20T14:26:59+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Ratopati"
-      ],
-      "categories": [
-        "politics",
-        "sports"
-      ],
-      "items": [
-        {
-          "id": "e78ee20fa72da233",
-          "title": "सीटीईभीटीको सीप विकास प्रणालीमा निजी क्षेत्रलाई निर्णायक भूमिका दिने प्रस्ताव",
-          "link": "https://www.ratopati.com/story/613061/proposal-to-give-the-private-sector-a-decisive-role-in-ctevts-skill-development-system",
-          "source": "Ratopati",
-          "sourceUrl": "https://ratopati.com/feed",
-          "pubDate": "2026-12-20T14:26:59+00:00",
-          "categories": [
-            "politics",
-            "sports"
-          ],
-          "image": "https://npcdn.ratopati.com/media/news/prabidhik-tatha-byabasayik-prarisad-ctevt_vvoj1jyqiy_wAYj0UucCW.jpg",
-          "images": [
-            "https://npcdn.ratopati.com/media/news/prabidhik-tatha-byabasayik-prarisad-ctevt_vvoj1jyqiy_wAYj0UucCW.jpg"
-          ],
-          "description": "काठमाडौँ । प्राविधिक तथा व्यावसायिक शिक्षा तथा तालिम परिषद् (सीटीईभीटी) को सीप विकास तथा तालिम प्रणालीमा निजी क्षेत्रलाई थप निर्णायक भूमिका दिने प्रस्ताव गरिएको छ। सीप विकासका कार्यक्रमलाई उद्योगको आवश्यकता र श्रम बजारको मागसँग जोड्ने उद्देश्यसहित"
-        }
-      ]
-    },
-    {
       "id": "49cec9f67d607890",
       "title": "विदेशबाट फर्किएर गाउँमै बंगुरपालन, रोक्का दम्पतीको वार्षिक बचत आठ लाख",
       "summary": "काभ्रे- धुलिखेल नगरपालिका-९ घट्टेरुम्टीका रोक्का दम्पती व्यावसायिक बंगुरपालनबाट जीविकोपार्जन गर्दै आएका छन्। मलेसियामा तीन वर्ष काम गरेर फर्किएका दीपक रोक्काले आफ्नै गाउँमा उद्यम गर्ने सोच बनाएपछि श्रीमती मनीषाले उनलाई साथ दिइन्। यो दम्पतीले २०७५ मा ६ वटा बंगुरबाट सुरु गरेको ‘आइतेबारे बहुउद्देश्यीय कृषि तथा पशुपन्छी फार्म’ अहिले ५० वटा हाइब्रिड जातका बंगुरमा विस्तार भइसकेको छ। […]",
@@ -3260,6 +3950,41 @@
           "image": "",
           "images": [],
           "description": "काभ्रे- धुलिखेल नगरपालिका-९ घट्टेरुम्टीका रोक्का दम्पती व्यावसायिक बंगुरपालनबाट जीविकोपार्जन गर्दै आएका छन्। मलेसियामा तीन वर्ष काम गरेर फर्किएका दीपक रोक्काले आफ्नै गाउँमा उद्यम गर्ने सोच बनाएपछि श्रीमती मनीषाले उनलाई साथ दिइन्। यो दम्पतीले २०७५ मा ६ वटा बंगुरबाट सुरु गरेको ‘आइतेबारे बहुउद्देश्यीय कृषि तथा पशुपन्छी फार्म’ अहिले ५० वटा हाइब्रिड जातका बंगुरमा विस्तार भइसकेको छ। […]"
+        }
+      ]
+    },
+    {
+      "id": "2e10394ba601320c",
+      "title": "टानको ४८औँ साधारणसभामा नरेन्द्र रौलेसहित चार पत्रकार सम्मानित",
+      "summary": "काठमाडौं । पदयात्रा तथा पर्वतीय पर्यटन प्रवर्द्धनमा सञ्चार क्षेत्रमार्फत पुर्‍याएको सक्रिय सहयोग र महत्वपूर्ण योगदानको उच्च कदर गर्दै ट्रेकिङ एजेन्सिज एसोसिएसन अफ नेपाल (टान) ले चार जना पत्रकारलाई सम्मान गरेको छ । टानको ४८औँ वार्षिक साधारणसभा तथा निर्वाचनको अवसर पारेर विभिन्न सञ्चारमाध्यममा कार्यरत चार जना पत्रकारलाई जनही १० हजार रुपैयाँ नगदसहित सम्मान प्रदान गरिएको हो […] The post टानको ४८औँ साधारणसभामा नरेन्द्र रौलेसहित चार पत्रकार सम्मानित appeared first on राजधानी राष्ट्रिय दैनिक (लोकप्रिय र",
+      "publishedAt": "2026-12-20T14:25:12+00:00",
+      "updatedAt": "2026-12-20T14:25:12+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Rajdhani Daily"
+      ],
+      "categories": [
+        "business",
+        "politics"
+      ],
+      "items": [
+        {
+          "id": "a72767f1ba477cb9",
+          "title": "टानको ४८औँ साधारणसभामा नरेन्द्र रौलेसहित चार पत्रकार सम्मानित",
+          "link": "https://rajdhanidaily.com/id/153322/",
+          "source": "Rajdhani Daily",
+          "sourceUrl": "https://rajdhanidaily.com/feed/",
+          "pubDate": "2026-12-20T14:25:12+00:00",
+          "categories": [
+            "politics",
+            "business"
+          ],
+          "image": "https://rajdhanidaily.com/wp-content/uploads/2026/12/narendra-raule.jpg",
+          "images": [
+            "https://rajdhanidaily.com/wp-content/uploads/2026/12/narendra-raule.jpg"
+          ],
+          "description": "काठमाडौं । पदयात्रा तथा पर्वतीय पर्यटन प्रवर्द्धनमा सञ्चार क्षेत्रमार्फत पुर्‍याएको सक्रिय सहयोग र महत्वपूर्ण योगदानको उच्च कदर गर्दै ट्रेकिङ एजेन्सिज एसोसिएसन अफ नेपाल (टान) ले चार जना पत्रकारलाई सम्मान गरेको छ । टानको ४८औँ वार्षिक साधारणसभा तथा निर्वाचनको अवसर पारेर विभिन्न सञ्चारमाध्यममा कार्यरत चार जना पत्रकारलाई जनही १० हजार रुपैयाँ नगदसहित सम्मान प्रदान गरिएको हो […] The post टानको ४८औँ साधारणसभामा नरेन्द्र रौलेसहित चार पत्रकार सम्मानित appeared first on राजधानी राष्ट्रिय दैनिक (लोकप्रिय र"
         }
       ]
     },
@@ -3532,59 +4257,6 @@
       ]
     },
     {
-      "id": "0aa9859d3112aafa",
-      "title": "दिक्तेल–बाक्सिला बजार सडक कालोपत्र सुरु",
-      "summary": "खोटाङ, पुस ५ गते । दिक्तेल–सोल्मा–खार्मी–पाथेका–खार्तम्छा–बाक्सिला सडक कालोपत्र सुरु गरिएको छ । कोशी प्रदेश स्थानीय पूर्वाधार विकास आयोजना कार्यालय इटहरीको दुई करोड ३४ लाख ७८ हजार...",
-      "publishedAt": "2026-12-20T14:13:47+00:00",
-      "updatedAt": "2026-12-20T14:13:47+00:00",
-      "sourceCount": 2,
-      "languageCount": 1,
-      "sources": [
-        "Gorkhapatra",
-        "Himal Press"
-      ],
-      "categories": [
-        "business",
-        "politics",
-        "society"
-      ],
-      "items": [
-        {
-          "id": "c54d5972def3856e",
-          "title": "दिक्तेल–बाक्सिला बजार सडक कालोपत्र सुरु",
-          "link": "https://gorkhapatraonline.com/news/233407",
-          "source": "Gorkhapatra",
-          "sourceUrl": "https://gorkhapatraonline.com/rss",
-          "pubDate": "2026-12-20T14:13:47+00:00",
-          "categories": [
-            "politics",
-            "business"
-          ],
-          "image": "https://gorkhapatraonline.com/storage/media/397402/conversions/Diktel-Kharmi-Sadak-{Khotang}-original.jpg",
-          "images": [
-            "https://gorkhapatraonline.com/storage/media/397402/conversions/Diktel-Kharmi-Sadak-{Khotang}-original.jpg"
-          ],
-          "description": "खोटाङ, पुस ५ गते । दिक्तेल–सोल्मा–खार्मी–पाथेका–खार्तम्छा–बाक्सिला सडक कालोपत्र सुरु गरिएको छ । कोशी प्रदेश स्थानीय पूर्वाधार विकास आयोजना कार्यालय इटहरीको दुई करोड ३४ लाख ७८ हजार..."
-        },
-        {
-          "id": "490d96d02adde18f",
-          "title": "दिक्तेल-बाक्सिला सडकमा कालोपत्र सुरु",
-          "link": "https://himalpress.com/2026/12/20/blacktop-begins-diktel-baxila-road/",
-          "source": "Himal Press",
-          "sourceUrl": "https://himalpress.com/feed/",
-          "pubDate": "2026-12-20T12:36:44+00:00",
-          "categories": [
-            "politics",
-            "business",
-            "society"
-          ],
-          "image": "",
-          "images": [],
-          "description": "खोटाङ- दिक्तेल-सोल्मा-खार्मी-पाथेका-खार्तम्छा-बाक्सिला सडक कालोपत्र सुरु गरिएको छ। कोशी प्रदेश स्थानीय पूर्वाधार विकास आयोजना कार्यालय इटहरीको रु दुई करोड ३४ लाख ७८ हजार २६९ लागतमा दिक्तेलस्थित सोल्माबाट एक हजार ५०० मिटर सडकखण्ड कालोपत्र गर्न लागिएको हो। ठेकेदार कम्पनी एस-एस आइडी-पिङ्गला जेभी धरान, सुनसरीले यो सडक कालापत्रका लागि २०८२ फागुन १० गते सम्झौता गरेको थियो। कार्यालयसँगको सम्झौताअनुसार […]"
-        }
-      ]
-    },
-    {
       "id": "dbb710f03cbc068e",
       "title": "Foreign Minister Khanal reiterates demand for independent UN-led investigation with UNDOF Head of Mission",
       "summary": "Kathmandu, Dec 20: Minister for Foreign Affairs, Shisir Khanal, has stressed that attacks on UN facilities violate inter...",
@@ -3618,41 +4290,6 @@
           "image": "",
           "images": [],
           "description": "Kathmandu, Dec 20: Minister for Foreign Affairs, Shisir Khanal, has stressed that attacks on UN facilities violate inter..."
-        }
-      ]
-    },
-    {
-      "id": "a14db971ed18bb9c",
-      "title": "पोखरा ड्रागन बोट रेस : शीर्ष पाँचै स्थानमा चिनियाँ टोलीको वर्चस्व",
-      "summary": "पोखरा । नेपाल र चीनबीचको सांस्कृतिक तथा जनस्तरको सम्बन्ध सुमधुर बनाउन पोखरामा आयोजित तेस्रो संस्करणको ड्रागन बोट रेस प्रतियोगिताको उपाधि चिनियाँ टोलीले जितेको छ । १६ टोली सहभागी प्रतियोगितामा नेपालका ८ र चीनका ८ टोलीले",
-      "publishedAt": "2026-12-20T14:12:14+00:00",
-      "updatedAt": "2026-12-20T14:12:14+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Ratopati"
-      ],
-      "categories": [
-        "politics",
-        "sports"
-      ],
-      "items": [
-        {
-          "id": "5201d40f05c7db66",
-          "title": "पोखरा ड्रागन बोट रेस : शीर्ष पाँचै स्थानमा चिनियाँ टोलीको वर्चस्व",
-          "link": "https://www.ratopati.com/story/613058/pokhara-dragon-boat-race-chinese-team-dominates-top-five-positions",
-          "source": "Ratopati",
-          "sourceUrl": "https://ratopati.com/feed",
-          "pubDate": "2026-12-20T14:12:14+00:00",
-          "categories": [
-            "politics",
-            "sports"
-          ],
-          "image": "https://npcdn.ratopati.com/media/news/player_zfUKUp9Cug.webp",
-          "images": [
-            "https://npcdn.ratopati.com/media/news/player_zfUKUp9Cug.webp"
-          ],
-          "description": "पोखरा । नेपाल र चीनबीचको सांस्कृतिक तथा जनस्तरको सम्बन्ध सुमधुर बनाउन पोखरामा आयोजित तेस्रो संस्करणको ड्रागन बोट रेस प्रतियोगिताको उपाधि चिनियाँ टोलीले जितेको छ । १६ टोली सहभागी प्रतियोगितामा नेपालका ८ र चीनका ८ टोलीले"
         }
       ]
     },
@@ -3692,87 +4329,18 @@
       ]
     },
     {
-      "id": "eac090dc85574d4b",
-      "title": "सिरियामा भएको घटनास्थलको परराष्ट्रमन्त्रीले गरे निरीक्षण",
-      "summary": "काठमाडौँ। परराष्ट्रमन्त्री शिशिर खनालले सिरियास्थित संयुक्त राष्ट्रसंघीय शान्ति मिसनमा खटिएका नेपाली सैनिकमाथि भएको आक्रमणस्थलको स्थलगत निरीक्षण गरेका छन् । इजरायल हुँदै सिरिया पुगेका मन्त्री खनालले माउन्ट हर्मननजिक रहेको शान्ति सैनिक मिसन प्रमुख तथा फोर्स कमान्डर मेजर",
-      "publishedAt": "2026-12-20T14:08:30+00:00",
-      "updatedAt": "2026-12-20T14:08:30+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Ratopati"
-      ],
-      "categories": [
-        "politics",
-        "sports"
-      ],
-      "items": [
-        {
-          "id": "e224e074000feea4",
-          "title": "सिरियामा भएको घटनास्थलको परराष्ट्रमन्त्रीले गरे निरीक्षण",
-          "link": "https://www.ratopati.com/story/613057/foreign-minister-inspects-the-scene-of-the-incident-in-syria",
-          "source": "Ratopati",
-          "sourceUrl": "https://ratopati.com/feed",
-          "pubDate": "2026-12-20T14:08:30+00:00",
-          "categories": [
-            "politics",
-            "sports"
-          ],
-          "image": "https://npcdn.ratopati.com/media/news/sisir_1KdAF7TjT0.webp",
-          "images": [
-            "https://npcdn.ratopati.com/media/news/sisir_1KdAF7TjT0.webp"
-          ],
-          "description": "काठमाडौँ। परराष्ट्रमन्त्री शिशिर खनालले सिरियास्थित संयुक्त राष्ट्रसंघीय शान्ति मिसनमा खटिएका नेपाली सैनिकमाथि भएको आक्रमणस्थलको स्थलगत निरीक्षण गरेका छन् । इजरायल हुँदै सिरिया पुगेका मन्त्री खनालले माउन्ट हर्मननजिक रहेको शान्ति सैनिक मिसन प्रमुख तथा फोर्स कमान्डर मेजर"
-        }
-      ]
-    },
-    {
-      "id": "ff033ffae5cb52fd",
-      "title": "छ दिनदेखि इन्टर्न चिकित्सक आन्दोलनमा",
-      "summary": "गोरखापत्र समाचारदाता काठमाडौँ, पुस ५ गते । निजी मेडिकल कलेजमा कार्यरत इन्टर्न चिकित्सकहरू निर्वाह भत्ता (स्टाइपेन्ड) सम्बन्धी माग राख्दै छैटौँ दिनदेखि आन्दोलनमा उत्रिएका छन्।सरोकार...",
-      "publishedAt": "2026-12-20T14:06:01+00:00",
-      "updatedAt": "2026-12-20T14:06:01+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Gorkhapatra"
-      ],
-      "categories": [
-        "business",
-        "politics"
-      ],
-      "items": [
-        {
-          "id": "b8ff5d0b60808e9f",
-          "title": "छ दिनदेखि इन्टर्न चिकित्सक आन्दोलनमा",
-          "link": "https://gorkhapatraonline.com/news/233406",
-          "source": "Gorkhapatra",
-          "sourceUrl": "https://gorkhapatraonline.com/rss",
-          "pubDate": "2026-12-20T14:06:01+00:00",
-          "categories": [
-            "politics",
-            "business"
-          ],
-          "image": "https://gorkhapatraonline.com/storage/media/397400/conversions/IMG-20261220-WA0035-original.jpg",
-          "images": [
-            "https://gorkhapatraonline.com/storage/media/397400/conversions/IMG-20261220-WA0035-original.jpg"
-          ],
-          "description": "गोरखापत्र समाचारदाता काठमाडौँ, पुस ५ गते । निजी मेडिकल कलेजमा कार्यरत इन्टर्न चिकित्सकहरू निर्वाह भत्ता (स्टाइपेन्ड) सम्बन्धी माग राख्दै छैटौँ दिनदेखि आन्दोलनमा उत्रिएका छन्।सरोकार..."
-        }
-      ]
-    },
-    {
-      "id": "48a93c35713a703e",
-      "title": "मुख्यमन्त्री यादवले पाएनन् विश्वासको मत, ढल्यो मधेश सरकार",
-      "summary": "जनकपुरधाम । मधेश प्रदेश सरकार ढलेको छ । मुख्यमन्त्री सरोजकुमार यादवले प्रदेशसभाबाट विश्वासको मत नपाएपछि सरकार ढलेको हो । संविधानको धारा १६८ को उपधारा ९३० अनुसार मुख्यमन्त्री नियुक्त भएका यादवले धारा १६८ को उपधारा (४) बमोजिम प्रदेशसभाबाट विश्वासको मत लिनुपर्ने संवैधानिक व्यवस्था अनुसार आइतबार विश्वासको मत लिएका थिए । १०० सांसद उपस्थित भएकामा ९४ जनाले ...",
-      "publishedAt": "2026-12-20T13:58:37+00:00",
-      "updatedAt": "2026-12-20T13:58:37+00:00",
-      "sourceCount": 3,
+      "id": "d81bbf1a78e49387",
+      "title": "मधेसका मुख्यमन्त्री सरोजकुमार यादवले पाएनन् विश्वासको मत, सरकार ढल्यो",
+      "summary": "जनकपुरधाम । मधेस प्रदेशका मुख्यमन्त्री सरोजकुमार यादवले प्रदेशसभाबाट विश्वासको मत प्राप्त गर्न असफल भएका छन् । विश्वासको मतका लागि पेस गरेको प्रस्ताव आवश्यक बहुमतबाट पारित हुन नसकेपछि यादव नेतृत्वको प्रदेश सरकार पदमुक्त भएको छ । आइतबार साँझ बसेको मधेस प्रदेशसभाको बैठकमा मुख्यमन्त्री यादवले नेपालको संविधानको धारा १६८ को उपधारा (४) बमोजिम विश्वासको मत मागेका थिए […] The post मधेसका मुख्यमन्त्री सरोजकुमार यादवले पाएनन् विश्वासको मत, सरकार ढल्यो appeared first on राजधानी राष्ट्रिय दैनिक (लोकप्रिय रा",
+      "publishedAt": "2026-12-20T14:10:29+00:00",
+      "updatedAt": "2026-12-20T14:10:29+00:00",
+      "sourceCount": 4,
       "languageCount": 2,
       "sources": [
         "Dainik Nepal",
         "Nepal News",
-        "Online Khabar"
+        "Online Khabar",
+        "Rajdhani Daily"
       ],
       "categories": [
         "business",
@@ -3783,6 +4351,23 @@
         "world"
       ],
       "items": [
+        {
+          "id": "9e2ac28fcfdc06e7",
+          "title": "मधेसका मुख्यमन्त्री सरोजकुमार यादवले पाएनन् विश्वासको मत, सरकार ढल्यो",
+          "link": "https://rajdhanidaily.com/id/153318/",
+          "source": "Rajdhani Daily",
+          "sourceUrl": "https://rajdhanidaily.com/feed/",
+          "pubDate": "2026-12-20T14:10:29+00:00",
+          "categories": [
+            "politics",
+            "business"
+          ],
+          "image": "https://rajdhanidaily.com/wp-content/uploads/2026/12/saroj-kumar-yadav.jpg",
+          "images": [
+            "https://rajdhanidaily.com/wp-content/uploads/2026/12/saroj-kumar-yadav.jpg"
+          ],
+          "description": "जनकपुरधाम । मधेस प्रदेशका मुख्यमन्त्री सरोजकुमार यादवले प्रदेशसभाबाट विश्वासको मत प्राप्त गर्न असफल भएका छन् । विश्वासको मतका लागि पेस गरेको प्रस्ताव आवश्यक बहुमतबाट पारित हुन नसकेपछि यादव नेतृत्वको प्रदेश सरकार पदमुक्त भएको छ । आइतबार साँझ बसेको मधेस प्रदेशसभाको बैठकमा मुख्यमन्त्री यादवले नेपालको संविधानको धारा १६८ को उपधारा (४) बमोजिम विश्वासको मत मागेका थिए […] The post मधेसका मुख्यमन्त्री सरोजकुमार यादवले पाएनन् विश्वासको मत, सरकार ढल्यो appeared first on राजधानी राष्ट्रिय दैनिक (लोकप्रिय रा"
+        },
         {
           "id": "5d513d22036e12f8",
           "title": "मुख्यमन्त्री यादवले पाएनन् विश्वासको मत, ढल्यो मधेश सरकार",
@@ -3835,37 +4420,37 @@
       ]
     },
     {
-      "id": "03857dcb4fdfea63",
-      "title": "रोहितको ‘साइलेन्ट सफरिङ’ले जित्यो ‘सोसल अवेयरनेस भिडियो च्यालेन्ज’",
-      "summary": "काठमाडौँ । रोहित खनाल कन्टेन्ट क्रियसनको क्षेत्रमा केही न केही नयाँ गरिरहन खोज्छन् । पेसाले भिडियोग्राफर तथा भिडियो एडिटर उनी डकुमेन्ट्री तथा म्युजिक भिडियो निर्माणमा पनि उत्तिकै रूचि देखाउँछन् । टीभीसी र छोटा भिडियोमा पनि",
-      "publishedAt": "2026-12-20T13:49:43+00:00",
-      "updatedAt": "2026-12-20T13:49:43+00:00",
+      "id": "b06931d89c613b57",
+      "title": "कानुनका धारासँगै गीतका शब्दमा पोखिए सरकारी वकिल लुइँटेल",
+      "summary": "काठमाडौं । सरकारी वकिलको व्यस्त पेसागत जीवनबीच पनि सिर्जनशीलतालाई निरन्तरता दिन सकिन्छ भन्ने उदाहरण बनेका छन् शान्तिप्रसाद लुइँटेल । सरकारी सेवामा आबद्ध लुइँटेलले गीतकारका रूपमा आफ्नो अर्को परिचय सार्वजनिक गरेका छन् । उनले लेखेको ‘जिउनैपर्ने भो, जिन्दगी यो भुमरीमा परे पनि…’ बोलको गीत युट्युबमार्फत सार्वजनिक भएको छ । गीतमा उदय सोताङको स्वर र शान्तिराम राईको […] The post कानुनका धारासँगै गीतका शब्दमा पोखिए सरकारी वकिल लुइँटेल appeared first on राजधानी राष्ट्रिय दैनिक (लोकप्रिय राष्ट्रिय दैनिक)-Raj",
+      "publishedAt": "2026-12-20T14:02:54+00:00",
+      "updatedAt": "2026-12-20T14:02:54+00:00",
       "sourceCount": 1,
       "languageCount": 1,
       "sources": [
-        "Ratopati"
+        "Rajdhani Daily"
       ],
       "categories": [
-        "politics",
-        "sports"
+        "business",
+        "politics"
       ],
       "items": [
         {
-          "id": "71a00fac77f1c3c4",
-          "title": "रोहितको ‘साइलेन्ट सफरिङ’ले जित्यो ‘सोसल अवेयरनेस भिडियो च्यालेन्ज’",
-          "link": "https://www.ratopati.com/story/613054/rohits-silent-killer-wins-social-awareness-video-challenge",
-          "source": "Ratopati",
-          "sourceUrl": "https://ratopati.com/feed",
-          "pubDate": "2026-12-20T13:49:43+00:00",
+          "id": "7e0f6633e570fde4",
+          "title": "कानुनका धारासँगै गीतका शब्दमा पोखिए सरकारी वकिल लुइँटेल",
+          "link": "https://rajdhanidaily.com/id/153316/",
+          "source": "Rajdhani Daily",
+          "sourceUrl": "https://rajdhanidaily.com/feed/",
+          "pubDate": "2026-12-20T14:02:54+00:00",
           "categories": [
             "politics",
-            "sports"
+            "business"
           ],
-          "image": "https://npcdn.ratopati.com/media/news/price_74pXGLJKnd.webp",
+          "image": "https://rajdhanidaily.com/wp-content/uploads/2026/12/jiunai-parne-bho.jpg",
           "images": [
-            "https://npcdn.ratopati.com/media/news/price_74pXGLJKnd.webp"
+            "https://rajdhanidaily.com/wp-content/uploads/2026/12/jiunai-parne-bho.jpg"
           ],
-          "description": "काठमाडौँ । रोहित खनाल कन्टेन्ट क्रियसनको क्षेत्रमा केही न केही नयाँ गरिरहन खोज्छन् । पेसाले भिडियोग्राफर तथा भिडियो एडिटर उनी डकुमेन्ट्री तथा म्युजिक भिडियो निर्माणमा पनि उत्तिकै रूचि देखाउँछन् । टीभीसी र छोटा भिडियोमा पनि"
+          "description": "काठमाडौं । सरकारी वकिलको व्यस्त पेसागत जीवनबीच पनि सिर्जनशीलतालाई निरन्तरता दिन सकिन्छ भन्ने उदाहरण बनेका छन् शान्तिप्रसाद लुइँटेल । सरकारी सेवामा आबद्ध लुइँटेलले गीतकारका रूपमा आफ्नो अर्को परिचय सार्वजनिक गरेका छन् । उनले लेखेको ‘जिउनैपर्ने भो, जिन्दगी यो भुमरीमा परे पनि…’ बोलको गीत युट्युबमार्फत सार्वजनिक भएको छ । गीतमा उदय सोताङको स्वर र शान्तिराम राईको […] The post कानुनका धारासँगै गीतका शब्दमा पोखिए सरकारी वकिल लुइँटेल appeared first on राजधानी राष्ट्रिय दैनिक (लोकप्रिय राष्ट्रिय दैनिक)-Raj"
         }
       ]
     },
@@ -3903,76 +4488,6 @@
             "https://newsofnepal.com/wp-content/uploads/2026/12/saroj-kumar-yadav-150x150.jpg"
           ],
           "description": "वीरगन्ज मधेश प्रदेशका मुख्यमन्त्री सरोजकुमार यादव (बारा) प्रदेशसभाबाट विश्वासको मत प्राप्त गर्न असफल भएसँगै मुख्यमन्त्री पदबाट स्वतः पदमुक्त हुनुभएको छ। आइतबार अपराह्न बसेको प्रदेशसभा बैठकमा भएको मत विभाजनमा उहाँले बहुमत जुटाउन नसकेपछि पद गुमाउनुभएको हो । संविधानको धारा १६८ को उपधारा (३) बमोजिम प्रदेशसभामा सबैभन्दा ठूलो दल जनता समाजवादी पार्टी (जसपा) नेपालको संसदीय दलको नेताको […]"
-        }
-      ]
-    },
-    {
-      "id": "f1d7f108266c0276",
-      "title": "पर्वत कांग्रेसको सभापतिमा ५ जनाको उम्मेदवारी",
-      "summary": "पोखरा । नेपाली कांग्रेसको १५ औँ महाधिवेशन अन्तर्गत पर्वत जिल्लाको सभापतिमा ५ जनाको उम्मेदवारी परेको छ । सभापतिमा प्रदेश मन्त्रीदेखि पालिकाका जनप्रतिनिधिसम्म छन् । प्रदेशको सामाजिक विकास मन्त्री रेखा गुरुङ, हालका सभापति युवराज जोशी, कुश्मा नगरपालिकाका",
-      "publishedAt": "2026-12-20T13:44:29+00:00",
-      "updatedAt": "2026-12-20T13:44:29+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Ratopati"
-      ],
-      "categories": [
-        "politics",
-        "sports"
-      ],
-      "items": [
-        {
-          "id": "5a7206812d044f9f",
-          "title": "पर्वत कांग्रेसको सभापतिमा ५ जनाको उम्मेदवारी",
-          "link": "https://www.ratopati.com/story/613053/5-candidates-for-parbat-congress-president",
-          "source": "Ratopati",
-          "sourceUrl": "https://ratopati.com/feed",
-          "pubDate": "2026-12-20T13:44:29+00:00",
-          "categories": [
-            "politics",
-            "sports"
-          ],
-          "image": "https://npcdn.ratopati.com/media/news/neta_Qicff3Kcle.webp",
-          "images": [
-            "https://npcdn.ratopati.com/media/news/neta_Qicff3Kcle.webp"
-          ],
-          "description": "पोखरा । नेपाली कांग्रेसको १५ औँ महाधिवेशन अन्तर्गत पर्वत जिल्लाको सभापतिमा ५ जनाको उम्मेदवारी परेको छ । सभापतिमा प्रदेश मन्त्रीदेखि पालिकाका जनप्रतिनिधिसम्म छन् । प्रदेशको सामाजिक विकास मन्त्री रेखा गुरुङ, हालका सभापति युवराज जोशी, कुश्मा नगरपालिकाका"
-        }
-      ]
-    },
-    {
-      "id": "ba73018493e3f10c",
-      "title": "परराष्ट्रमन्त्री खनालद्वारा घटनास्थलको अवलोकन",
-      "summary": "काठमाडौँ, पुस ५ गते । सिरियाको माउन्ट हर्मोन नजिकै रहेको संयुक्त राष्ट्रसङ्घीय शान्ति मिसनको अनडफ क्याम्प नम्बर १२ मा परराष्ट्रमन्त्री शिशिर खनालले आइतबार स्थलगत अवलोकन गर्नुभएको छ...",
-      "publishedAt": "2026-12-20T13:43:26+00:00",
-      "updatedAt": "2026-12-20T13:43:26+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Gorkhapatra"
-      ],
-      "categories": [
-        "business",
-        "politics"
-      ],
-      "items": [
-        {
-          "id": "49c8d2c22028cc13",
-          "title": "परराष्ट्रमन्त्री खनालद्वारा घटनास्थलको अवलोकन",
-          "link": "https://gorkhapatraonline.com/news/233405",
-          "source": "Gorkhapatra",
-          "sourceUrl": "https://gorkhapatraonline.com/rss",
-          "pubDate": "2026-12-20T13:43:26+00:00",
-          "categories": [
-            "politics",
-            "business"
-          ],
-          "image": "https://gorkhapatraonline.com/storage/media/397399/conversions/48d3db47-33d3-43a6-a718-137d01a2ec6e-original.jpg",
-          "images": [
-            "https://gorkhapatraonline.com/storage/media/397399/conversions/48d3db47-33d3-43a6-a718-137d01a2ec6e-original.jpg"
-          ],
-          "description": "काठमाडौँ, पुस ५ गते । सिरियाको माउन्ट हर्मोन नजिकै रहेको संयुक्त राष्ट्रसङ्घीय शान्ति मिसनको अनडफ क्याम्प नम्बर १२ मा परराष्ट्रमन्त्री शिशिर खनालले आइतबार स्थलगत अवलोकन गर्नुभएको छ..."
         }
       ]
     },
@@ -4043,41 +4558,6 @@
             "https://newsofnepal.com/wp-content/uploads/2026/12/1797773840614-150x150.jpg"
           ],
           "description": "काठमाडौ । बेलायतको मौसम पूर्वानुमान कार्यालय (मेट अफिस) ले सन् २०२७ पृथ्वीमा अहिलेसम्मकै सबैभन्दा गर्मी वर्ष बन्न सक्ने अनुमान सार्वजनिक गरेको छ। कार्यालयका अनुसार आगामी वर्ष विश्वको औसत तापक्रमले यसअघिका सबै रेकर्ड तोड्ने सम्भावना छ। मेट अफिसले सन् २०२७ मा विश्वको औसत तापक्रम औद्योगिक क्रान्तिअघिको सन् १८५० देखि १९०० सम्मको औसतभन्दा १.५८ देखि १.८२ डिग्री […]"
-        }
-      ]
-    },
-    {
-      "id": "87408e45d7c505be",
-      "title": "शंकरलाल अग्रवाललाई हदम्याद नाघेर मुद्दा दायर, पुर्पक्ष नै सजाय बन्ने जोखिम",
-      "summary": "काठमाडौँ । विवादित व्यवसायी दीपक भट्ट र जगदम्बा स्टिल्स जोडिएको बैंकिङ कसुर तथा सम्पत्ति शुद्धीकरण अनुसन्धानमा तानिएका व्यवसायी शंकरलाल अग्रवाल सम्पत्ति शुद्धीकरण मुद्दामा विशेष अदालतको आदेश बमोजिम पुर्पक्षका लागि थुनामा छन् । अग्रवालसँग जोडिएको उक्त मुद्दा",
-      "publishedAt": "2026-12-20T13:36:17+00:00",
-      "updatedAt": "2026-12-20T13:36:17+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Ratopati"
-      ],
-      "categories": [
-        "politics",
-        "sports"
-      ],
-      "items": [
-        {
-          "id": "19ab7db639c6112b",
-          "title": "शंकरलाल अग्रवाललाई हदम्याद नाघेर मुद्दा दायर, पुर्पक्ष नै सजाय बन्ने जोखिम",
-          "link": "https://www.ratopati.com/story/613052/case-filed-against-shankarlal-agrawal-after-exceeding-the-time-limit-risking-trial-as-punishment",
-          "source": "Ratopati",
-          "sourceUrl": "https://ratopati.com/feed",
-          "pubDate": "2026-12-20T13:36:17+00:00",
-          "categories": [
-            "politics",
-            "sports"
-          ],
-          "image": "https://npcdn.ratopati.com/media/news/shankar_hvg1skjvak_qFFvGbqNI8.jpg",
-          "images": [
-            "https://npcdn.ratopati.com/media/news/shankar_hvg1skjvak_qFFvGbqNI8.jpg"
-          ],
-          "description": "काठमाडौँ । विवादित व्यवसायी दीपक भट्ट र जगदम्बा स्टिल्स जोडिएको बैंकिङ कसुर तथा सम्पत्ति शुद्धीकरण अनुसन्धानमा तानिएका व्यवसायी शंकरलाल अग्रवाल सम्पत्ति शुद्धीकरण मुद्दामा विशेष अदालतको आदेश बमोजिम पुर्पक्षका लागि थुनामा छन् । अग्रवालसँग जोडिएको उक्त मुद्दा"
         }
       ]
     },
@@ -4222,166 +4702,6 @@
       ]
     },
     {
-      "id": "87e7a99182eb9e4a",
-      "title": "कांग्रेस म्याग्दीको सभापतिमा केवी भण्डारी निर्वाचित",
-      "summary": "ठाकुर प्रसाद आचार्य म्याग्दी, पुस ५ गते। नेपाली कांग्रेस म्याग्दीको सभापतिमा कर्णबहादुर (केवी) भण्डारी निर्वाचित हुनुभएको छ। आइतबार बेनीमा सम्पन्न पार्टीको आठौँ जिल्ला अधिवेशनअन्तर...",
-      "publishedAt": "2026-12-20T13:34:00+00:00",
-      "updatedAt": "2026-12-20T13:34:00+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Gorkhapatra"
-      ],
-      "categories": [
-        "business",
-        "politics"
-      ],
-      "items": [
-        {
-          "id": "8d626a67378c0c2a",
-          "title": "कांग्रेस म्याग्दीको सभापतिमा केवी भण्डारी निर्वाचित",
-          "link": "https://gorkhapatraonline.com/news/233397",
-          "source": "Gorkhapatra",
-          "sourceUrl": "https://gorkhapatraonline.com/rss",
-          "pubDate": "2026-12-20T13:34:00+00:00",
-          "categories": [
-            "politics",
-            "business"
-          ],
-          "image": "https://gorkhapatraonline.com/storage/media/397387/conversions/1000113224-original.jpg",
-          "images": [
-            "https://gorkhapatraonline.com/storage/media/397387/conversions/1000113224-original.jpg"
-          ],
-          "description": "ठाकुर प्रसाद आचार्य म्याग्दी, पुस ५ गते। नेपाली कांग्रेस म्याग्दीको सभापतिमा कर्णबहादुर (केवी) भण्डारी निर्वाचित हुनुभएको छ। आइतबार बेनीमा सम्पन्न पार्टीको आठौँ जिल्ला अधिवेशनअन्तर..."
-        }
-      ]
-    },
-    {
-      "id": "19fd997d0123b3bb",
-      "title": "कांग्रेस गोरखाको सभापतिमा राजनराज पन्त विजयी",
-      "summary": "पोखरा । नेपाली कांग्रेस गोरखाको सभापति पदमा राजनराज पन्त विजयी भएका छन् । १५औँ जिल्ला अधिवेशन अन्तर्गत सभापतिका लागि भएको दोस्रो चरणको निर्वाचनको मतगणना सम्पन्न भएको छ । दोस्रो चरणको मतदानमा १ हजार ७ सय २३",
-      "publishedAt": "2026-12-20T13:33:04+00:00",
-      "updatedAt": "2026-12-20T13:33:04+00:00",
-      "sourceCount": 2,
-      "languageCount": 1,
-      "sources": [
-        "Online Khabar",
-        "Ratopati"
-      ],
-      "categories": [
-        "business",
-        "entertainment",
-        "politics",
-        "sports",
-        "technology"
-      ],
-      "items": [
-        {
-          "id": "320b7169b4a81005",
-          "title": "कांग्रेस गोरखाको सभापतिमा राजनराज पन्त विजयी",
-          "link": "https://www.ratopati.com/story/613051/rajan-raj-pant-elected-as-president-of-nepali-congress-gorkha",
-          "source": "Ratopati",
-          "sourceUrl": "https://ratopati.com/feed",
-          "pubDate": "2026-12-20T13:33:04+00:00",
-          "categories": [
-            "politics",
-            "sports"
-          ],
-          "image": "https://npcdn.ratopati.com/media/news/rajan-raj-pant_gcF7LaPVAT.webp",
-          "images": [
-            "https://npcdn.ratopati.com/media/news/rajan-raj-pant_gcF7LaPVAT.webp"
-          ],
-          "description": "पोखरा । नेपाली कांग्रेस गोरखाको सभापति पदमा राजनराज पन्त विजयी भएका छन् । १५औँ जिल्ला अधिवेशन अन्तर्गत सभापतिका लागि भएको दोस्रो चरणको निर्वाचनको मतगणना सम्पन्न भएको छ । दोस्रो चरणको मतदानमा १ हजार ७ सय २३"
-        },
-        {
-          "id": "78200aef712bf330",
-          "title": "कांग्रेस गोरखाको सभापतिमा राजनराज पन्त निर्वाचित",
-          "link": "https://www.onlinekhabar.com/2026/12/2081066/congress-rajanrajpanta",
-          "source": "Online Khabar",
-          "sourceUrl": "https://www.onlinekhabar.com/feed",
-          "pubDate": "2026-12-20T13:23:29+00:00",
-          "categories": [
-            "politics",
-            "business",
-            "sports",
-            "technology",
-            "entertainment"
-          ],
-          "image": "",
-          "images": [],
-          "description": "नेपाली कांग्रेस गोरखाको सभापति पदमा राजनराज पन्त निर्वाचित भएका छन्।"
-        }
-      ]
-    },
-    {
-      "id": "edde0225313f1585",
-      "title": "छैटौं भेज फेस्ट २०२६ को आयोजना हुँदै",
-      "summary": "गोरखापत्र समाचारदाताकाठमाडौँ, पुस ५ गते । स्नेहाज् केयरले पशु अधिकार, पशु कल्याण, वातावरण संरक्षण तथा वनस्पतिमा आधारित खानालाई प्रवर्धन गर्ने उद्देश्यले छैटौं वार्षिक “भेज फेस्ट २०...",
-      "publishedAt": "2026-12-20T13:29:47+00:00",
-      "updatedAt": "2026-12-20T13:29:47+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Gorkhapatra"
-      ],
-      "categories": [
-        "business",
-        "politics"
-      ],
-      "items": [
-        {
-          "id": "3030b83494b9b891",
-          "title": "छैटौं भेज फेस्ट २०२६ को आयोजना हुँदै",
-          "link": "https://gorkhapatraonline.com/news/233404",
-          "source": "Gorkhapatra",
-          "sourceUrl": "https://gorkhapatraonline.com/rss",
-          "pubDate": "2026-12-20T13:29:47+00:00",
-          "categories": [
-            "politics",
-            "business"
-          ],
-          "image": "https://gorkhapatraonline.com/storage/media/397396/conversions/veg-fest-2026-pic-original.jpg",
-          "images": [
-            "https://gorkhapatraonline.com/storage/media/397396/conversions/veg-fest-2026-pic-original.jpg"
-          ],
-          "description": "गोरखापत्र समाचारदाताकाठमाडौँ, पुस ५ गते । स्नेहाज् केयरले पशु अधिकार, पशु कल्याण, वातावरण संरक्षण तथा वनस्पतिमा आधारित खानालाई प्रवर्धन गर्ने उद्देश्यले छैटौं वार्षिक “भेज फेस्ट २०..."
-        }
-      ]
-    },
-    {
-      "id": "7e5184df605620b7",
-      "title": "बजाजको चेतक सी३५०३ मा ३० हजार रुपैयाँ नगद छुट, शून्य ब्याजदरमा ईएमआई सुविधा",
-      "summary": "काठमाडौं। बजाज नेपालले आफ्नो विद्युतीय स्कुटर चेतक सी३५०३ मा ३० हजार रुपैयाँ नगद छुट दिने अफर ल्याएको छ। कम्पनीको नयाँ योजनाअन्तर्गत ग्राहकले शून्य ब्याजदरमा ईएमआई सुविधासहित स्कुटर खरिद गर्न सक्नेछन्। यो योजनाअनुसार ३ लाख ४९ हजार ९०० रुपैयाँको चेतक सी३५०३ अब ३ लाख १९ हजार ९०० रुपैयाँमा पाइने भएको छ। कम्पनीले आफ्नो लामो रेन्ज दिने […] The post बजाजको चेतक सी३५०३ मा ३० हजार रुपैयाँ नगद छुट, शून्य ब्याजदरमा ईएमआई सुविधा appeared first on BIZMANDU .",
-      "publishedAt": "2026-12-20T13:29:28+00:00",
-      "updatedAt": "2026-12-20T13:29:28+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Bizmandu"
-      ],
-      "categories": [
-        "business",
-        "technology"
-      ],
-      "items": [
-        {
-          "id": "13e5e78969c593d4",
-          "title": "बजाजको चेतक सी३५०३ मा ३० हजार रुपैयाँ नगद छुट, शून्य ब्याजदरमा ईएमआई सुविधा",
-          "link": "https://bizmandu.com/content/20261220191428.html",
-          "source": "Bizmandu",
-          "sourceUrl": "https://bizmandu.com/feed",
-          "pubDate": "2026-12-20T13:29:28+00:00",
-          "categories": [
-            "business",
-            "technology"
-          ],
-          "image": "",
-          "images": [],
-          "description": "काठमाडौं। बजाज नेपालले आफ्नो विद्युतीय स्कुटर चेतक सी३५०३ मा ३० हजार रुपैयाँ नगद छुट दिने अफर ल्याएको छ। कम्पनीको नयाँ योजनाअन्तर्गत ग्राहकले शून्य ब्याजदरमा ईएमआई सुविधासहित स्कुटर खरिद गर्न सक्नेछन्। यो योजनाअनुसार ३ लाख ४९ हजार ९०० रुपैयाँको चेतक सी३५०३ अब ३ लाख १९ हजार ९०० रुपैयाँमा पाइने भएको छ। कम्पनीले आफ्नो लामो रेन्ज दिने […] The post बजाजको चेतक सी३५०३ मा ३० हजार रुपैयाँ नगद छुट, शून्य ब्याजदरमा ईएमआई सुविधा appeared first on BIZMANDU ."
-        }
-      ]
-    },
-    {
       "id": "8af74d4179a5359a",
       "title": "इरानी आक्रमणबाट बच्न अमेरिकी सैनिकलाई नागरिक बस्ती र होटलमा लुकाइएको खुलासा",
       "summary": "",
@@ -4415,6 +4735,45 @@
             "https://nepalviews.cdnsolution.net/en/media/setting/banner_FHsSzcWYKk.jpg"
           ],
           "description": ""
+        }
+      ]
+    },
+    {
+      "id": "c61fe5b7cd1669c2",
+      "title": "कांग्रेस गोरखाको सभापतिमा राजनराज पन्त निर्वाचित",
+      "summary": "नेपाली कांग्रेस गोरखाको सभापति पदमा राजनराज पन्त निर्वाचित भएका छन्।",
+      "publishedAt": "2026-12-20T13:23:29+00:00",
+      "updatedAt": "2026-12-20T13:23:29+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Online Khabar"
+      ],
+      "categories": [
+        "business",
+        "entertainment",
+        "politics",
+        "sports",
+        "technology"
+      ],
+      "items": [
+        {
+          "id": "78200aef712bf330",
+          "title": "कांग्रेस गोरखाको सभापतिमा राजनराज पन्त निर्वाचित",
+          "link": "https://www.onlinekhabar.com/2026/12/2081066/congress-rajanrajpanta",
+          "source": "Online Khabar",
+          "sourceUrl": "https://www.onlinekhabar.com/feed",
+          "pubDate": "2026-12-20T13:23:29+00:00",
+          "categories": [
+            "politics",
+            "business",
+            "sports",
+            "technology",
+            "entertainment"
+          ],
+          "image": "",
+          "images": [],
+          "description": "नेपाली कांग्रेस गोरखाको सभापति पदमा राजनराज पन्त निर्वाचित भएका छन्।"
         }
       ]
     },
@@ -4657,41 +5016,6 @@
           "image": "",
           "images": [],
           "description": "BIRGUNJ: Minister for Youth, Labour and Employment Ramji Yadav has said the government is preparing to amend the Foreign Employment Act, 2064 BS, to make foreign employment governance more transparent, systematic and accountable. Addressing a programme organised by the Parsa district committee of the Rastriya Swatantra Party (RSP) on Sunday, Minister Yadav said the amendment […]"
-        }
-      ]
-    },
-    {
-      "id": "4048845de43bbfc9",
-      "title": "थारू सभ्यता र परम्परागत ज्ञानको संरक्षणका लागी माघ महोत्सव",
-      "summary": "सन्तोष दहितदाङ, पुस ५ गते । थारू समुदायको मौलिक सभ्यता, भाषा, संस्कृति र पुस्तौँदेखि अभ्यास हुँदै आएको परम्परागत ज्ञानको संरक्षण तथा पुस्तान्तरणसँगै स्थानीय उत्पादन र पर्यटन व्यवसा...",
-      "publishedAt": "2026-12-20T13:07:47+00:00",
-      "updatedAt": "2026-12-20T13:07:47+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Gorkhapatra"
-      ],
-      "categories": [
-        "business",
-        "politics"
-      ],
-      "items": [
-        {
-          "id": "0f0e61236b8e6b1b",
-          "title": "थारू सभ्यता र परम्परागत ज्ञानको संरक्षणका लागी माघ महोत्सव",
-          "link": "https://gorkhapatraonline.com/news/233403",
-          "source": "Gorkhapatra",
-          "sourceUrl": "https://gorkhapatraonline.com/rss",
-          "pubDate": "2026-12-20T13:07:47+00:00",
-          "categories": [
-            "politics",
-            "business"
-          ],
-          "image": "https://gorkhapatraonline.com/storage/media/397394/conversions/%E0%A4%AE%E0%A4%98%E0%A5%8C%E0%A4%9F%E0%A4%BE-%E0%A4%A8%E0%A4%BE%E0%A4%9A-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4-%E0%A4%97%E0%A4%B0%E0%A5%8D%E0%A4%A6%E0%A5%88-%E0%A4%A5%E0%A4%BE%E0%A4%B0%E0%A5%82-%E0%A4%B8%E0%A4%AE%E0%A5%81%E0%A4%A6%E0%A4%BE%E0%A4%AF-original.jpg",
-          "images": [
-            "https://gorkhapatraonline.com/storage/media/397394/conversions/%E0%A4%AE%E0%A4%98%E0%A5%8C%E0%A4%9F%E0%A4%BE-%E0%A4%A8%E0%A4%BE%E0%A4%9A-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4-%E0%A4%97%E0%A4%B0%E0%A5%8D%E0%A4%A6%E0%A5%88-%E0%A4%A5%E0%A4%BE%E0%A4%B0%E0%A5%82-%E0%A4%B8%E0%A4%AE%E0%A5%81%E0%A4%A6%E0%A4%BE%E0%A4%AF-original.jpg"
-          ],
-          "description": "सन्तोष दहितदाङ, पुस ५ गते । थारू समुदायको मौलिक सभ्यता, भाषा, संस्कृति र पुस्तौँदेखि अभ्यास हुँदै आएको परम्परागत ज्ञानको संरक्षण तथा पुस्तान्तरणसँगै स्थानीय उत्पादन र पर्यटन व्यवसा..."
         }
       ]
     },
@@ -4953,41 +5277,6 @@
       ]
     },
     {
-      "id": "e962d46b0c442345",
-      "title": "सडन डेथमा भोजपुर विजयी",
-      "summary": "मोरङ समाचारदातामोरङ (बेलबारी),पुस ५ गते । सडन डेथमा रेडस्टार क्लब विर्तामोड झापालाई हराउँदै भोजपुर जिल्ला फुटबल सङ्घ बेलबारीमा जारी नवौँ बेलबारी अन्तर्राष्ट्रिय आमन्त्रण रनिङ गोल्ड...",
-      "publishedAt": "2026-12-20T12:56:44+00:00",
-      "updatedAt": "2026-12-20T12:56:44+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Gorkhapatra"
-      ],
-      "categories": [
-        "business",
-        "politics"
-      ],
-      "items": [
-        {
-          "id": "bdc25f2eed0903f3",
-          "title": "सडन डेथमा भोजपुर विजयी",
-          "link": "https://gorkhapatraonline.com/news/233402",
-          "source": "Gorkhapatra",
-          "sourceUrl": "https://gorkhapatraonline.com/rss",
-          "pubDate": "2026-12-20T12:56:44+00:00",
-          "categories": [
-            "politics",
-            "business"
-          ],
-          "image": "https://gorkhapatraonline.com/storage/media/397393/conversions/bhojpur-fc-original.jpg",
-          "images": [
-            "https://gorkhapatraonline.com/storage/media/397393/conversions/bhojpur-fc-original.jpg"
-          ],
-          "description": "मोरङ समाचारदातामोरङ (बेलबारी),पुस ५ गते । सडन डेथमा रेडस्टार क्लब विर्तामोड झापालाई हराउँदै भोजपुर जिल्ला फुटबल सङ्घ बेलबारीमा जारी नवौँ बेलबारी अन्तर्राष्ट्रिय आमन्त्रण रनिङ गोल्ड..."
-        }
-      ]
-    },
-    {
       "id": "380019cdf44b1cd9",
       "title": "शिक्षा सुधार र खेलकुद विकासमा मन्त्रालयका यस्ता कार्यक्रम",
       "summary": "काठमाडौँ- शिक्षा तथा खेलकुद मन्त्रालयले विद्यालय शिक्षाको पाठ्यक्रम सुधार, अटिजम भएका बालबालिकाको शिक्षामा पहुँच, शैक्षिक परामर्श सेवाको नियमनदेखि उच्च शिक्षा र खेलकुद पूर्वाधार विकाससम्मका विभिन्न काम भएको जनाएको छ। प्रधानमन्त्री वालेन्द्र शाह (बालेन) सँग भएको कार्यसम्पादन सम्झौताअनुसार मन्त्रालयले अघि बढाएका कार्यक्रममध्ये केही सम्पन्न भएका छन् भने केही मस्यौदा लेखन र कार्यान्वयनको चरणमा छन्। मन्त्रालयको कार्यसम्पादन […]",
@@ -5238,6 +5527,41 @@
             "http://english.onlinekhabar.com/wp-content/uploads/2026/12/Dudha-milk-1024x744-1.jpg"
           ],
           "description": "Kathmandu, December 20 Consumers in Nepal are facing a steep increase in milk prices, with the state-owned Dairy Development Corporation (DDC) raising retail rates by up to Rs 20 per litre, despite farmers receiving an increase of only Rs 7 to Rs 8 per litre for raw milk. The new prices came into effect on […] The post DDC raises milk prices by up to Rs 20 per litre, drawing consumer backlash appeared first on OnlineKhabar English News ."
+        }
+      ]
+    },
+    {
+      "id": "7c288352346f8e20",
+      "title": "दिक्तेल-बाक्सिला सडकमा कालोपत्र सुरु",
+      "summary": "खोटाङ- दिक्तेल-सोल्मा-खार्मी-पाथेका-खार्तम्छा-बाक्सिला सडक कालोपत्र सुरु गरिएको छ। कोशी प्रदेश स्थानीय पूर्वाधार विकास आयोजना कार्यालय इटहरीको रु दुई करोड ३४ लाख ७८ हजार २६९ लागतमा दिक्तेलस्थित सोल्माबाट एक हजार ५०० मिटर सडकखण्ड कालोपत्र गर्न लागिएको हो। ठेकेदार कम्पनी एस-एस आइडी-पिङ्गला जेभी धरान, सुनसरीले यो सडक कालापत्रका लागि २०८२ फागुन १० गते सम्झौता गरेको थियो। कार्यालयसँगको सम्झौताअनुसार […]",
+      "publishedAt": "2026-12-20T12:36:44+00:00",
+      "updatedAt": "2026-12-20T12:36:44+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Himal Press"
+      ],
+      "categories": [
+        "business",
+        "politics",
+        "society"
+      ],
+      "items": [
+        {
+          "id": "490d96d02adde18f",
+          "title": "दिक्तेल-बाक्सिला सडकमा कालोपत्र सुरु",
+          "link": "https://himalpress.com/2026/12/20/blacktop-begins-diktel-baxila-road/",
+          "source": "Himal Press",
+          "sourceUrl": "https://himalpress.com/feed/",
+          "pubDate": "2026-12-20T12:36:44+00:00",
+          "categories": [
+            "politics",
+            "business",
+            "society"
+          ],
+          "image": "",
+          "images": [],
+          "description": "खोटाङ- दिक्तेल-सोल्मा-खार्मी-पाथेका-खार्तम्छा-बाक्सिला सडक कालोपत्र सुरु गरिएको छ। कोशी प्रदेश स्थानीय पूर्वाधार विकास आयोजना कार्यालय इटहरीको रु दुई करोड ३४ लाख ७८ हजार २६९ लागतमा दिक्तेलस्थित सोल्माबाट एक हजार ५०० मिटर सडकखण्ड कालोपत्र गर्न लागिएको हो। ठेकेदार कम्पनी एस-एस आइडी-पिङ्गला जेभी धरान, सुनसरीले यो सडक कालापत्रका लागि २०८२ फागुन १० गते सम्झौता गरेको थियो। कार्यालयसँगको सम्झौताअनुसार […]"
         }
       ]
     },
@@ -5657,41 +5981,6 @@
       ]
     },
     {
-      "id": "d8c63d5ec8b6afb3",
-      "title": "रोजगारीका लागि एक महिनामै झण्डै एक लाख नेपाली विदेशिए",
-      "summary": "काठमाडौं। स्वदेशमा रोजगारीको पर्याप्त अवसर नहुँदा वैदेशिक रोजगारीमा जाने नेपालीको संख्या बढ्दो क्रममा देखिएको छ। पछिल्लो एक महिनामै झण्डै एक लाख नेपाली रोजगारीको खोजीमा विदेशिएका छन्। वैदेशिक रोजगारीमा जाने अधिकांश नेपालीको प्रमुख गन्तव्य खाडी मुलुकहरू बन्ने गरेका छन्। पछिल्लो समय ती मुलुकमा रोजगारी खोज्दै जाने नेपालीको संख्या उल्लेख्य रहेको देखिएको छ। स्वदेशमा रोजगारीको अभाव, न्यून […]",
-      "publishedAt": "2026-12-20T12:13:53+00:00",
-      "updatedAt": "2026-12-20T12:13:53+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Nepal News"
-      ],
-      "categories": [
-        "business",
-        "politics",
-        "world"
-      ],
-      "items": [
-        {
-          "id": "57328b159bf9d9e8",
-          "title": "रोजगारीका लागि एक महिनामै झण्डै एक लाख नेपाली विदेशिए",
-          "link": "https://nepalnews.com/2026/12/20/nearly-100000-nepalis-left-for-work-in-one-month/",
-          "source": "Nepal News",
-          "sourceUrl": "https://nepalnews.com/feed",
-          "pubDate": "2026-12-20T12:13:53+00:00",
-          "categories": [
-            "politics",
-            "business",
-            "world"
-          ],
-          "image": "",
-          "images": [],
-          "description": "काठमाडौं। स्वदेशमा रोजगारीको पर्याप्त अवसर नहुँदा वैदेशिक रोजगारीमा जाने नेपालीको संख्या बढ्दो क्रममा देखिएको छ। पछिल्लो एक महिनामै झण्डै एक लाख नेपाली रोजगारीको खोजीमा विदेशिएका छन्। वैदेशिक रोजगारीमा जाने अधिकांश नेपालीको प्रमुख गन्तव्य खाडी मुलुकहरू बन्ने गरेका छन्। पछिल्लो समय ती मुलुकमा रोजगारी खोज्दै जाने नेपालीको संख्या उल्लेख्य रहेको देखिएको छ। स्वदेशमा रोजगारीको अभाव, न्यून […]"
-        }
-      ]
-    },
-    {
       "id": "67ce8669d1e8e988",
       "title": "देशमा उद्योग व्यवसाय गर्ने वातावरण छैन : गोकर्ण बिष्ट",
       "summary": "नेकपा (एमाले)का उपाध्यक्ष गोकर्ण बिष्टले नेपालको आर्थिक अवस्था सन्तोषजनक नरहेको बताएका छन् ।",
@@ -5727,41 +6016,6 @@
           "image": "",
           "images": [],
           "description": "नेकपा (एमाले)का उपाध्यक्ष गोकर्ण बिष्टले नेपालको आर्थिक अवस्था सन्तोषजनक नरहेको बताएका छन् ।"
-        }
-      ]
-    },
-    {
-      "id": "7f8c8c1f7a8c2546",
-      "title": "स्टन्टबाजी छाडेर देश विकास र रक्षाको नीतिमा ध्यान दिन ओलीको आग्रह",
-      "summary": "काठमाडौं। नेकपा (एमाले) का अध्यक्ष केपी शर्मा ओलीले भ्रम र स्टन्टबाजीको राजनीति त्यागेर देशको वास्तविक विकास र रक्षाका लागि ठोस नीति निर्माण गर्नुपर्ने बताएका छन्। एमाले काठमाडौं महानगर कमिटीले आइतबार वसन्तपुरमा आयोजना गरेको नेपाल सम्वत् ११४७ को शुभकामना आदानप्रदान कार्यक्रममा बोल्दै अध्यक्ष ओलीले यस्तो धारणा राखेका हुन्। उनले झुटा भ्रमको खेतीभन्दा देशको विकास र राष्ट्रिय […]",
-      "publishedAt": "2026-12-20T12:11:59+00:00",
-      "updatedAt": "2026-12-20T12:11:59+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Nepal News"
-      ],
-      "categories": [
-        "business",
-        "politics",
-        "world"
-      ],
-      "items": [
-        {
-          "id": "0e77b63624dccec8",
-          "title": "स्टन्टबाजी छाडेर देश विकास र रक्षाको नीतिमा ध्यान दिन ओलीको आग्रह",
-          "link": "https://nepalnews.com/2026/12/20/oli-urges-people-to-stop-playing-stunts-and-focus-on-national-development-and-defense-policies/",
-          "source": "Nepal News",
-          "sourceUrl": "https://nepalnews.com/feed",
-          "pubDate": "2026-12-20T12:11:59+00:00",
-          "categories": [
-            "politics",
-            "business",
-            "world"
-          ],
-          "image": "",
-          "images": [],
-          "description": "काठमाडौं। नेकपा (एमाले) का अध्यक्ष केपी शर्मा ओलीले भ्रम र स्टन्टबाजीको राजनीति त्यागेर देशको वास्तविक विकास र रक्षाका लागि ठोस नीति निर्माण गर्नुपर्ने बताएका छन्। एमाले काठमाडौं महानगर कमिटीले आइतबार वसन्तपुरमा आयोजना गरेको नेपाल सम्वत् ११४७ को शुभकामना आदानप्रदान कार्यक्रममा बोल्दै अध्यक्ष ओलीले यस्तो धारणा राखेका हुन्। उनले झुटा भ्रमको खेतीभन्दा देशको विकास र राष्ट्रिय […]"
         }
       ]
     },
@@ -6134,45 +6388,6 @@
           "image": "",
           "images": [],
           "description": "५ पुस, काठमाडौं । १७ वर्षीय शिवराज ढकालले राष्ट्रिय क्यालिस्थेनिक्स च्याम्पियनसिपमा दोहोरो स्वर्ण पदक जितेका छन्। आइतबार नक्सालस्थित नारायणचौरमा सम्पन्न प्रतियोगितामा उनले पुरुष ओपन र यू–१८ दुवै विधामा स्वर्ण जितेका हुन्। एक्स्ट्रिम स्ट्रिट गेम्स २०२६ अन्तर्गत आयोजित प्रतियोगितामा एनवाईएफसी नेपालगन्जबाट प्रतिस्पर्धा गरेका शिवराजले पुरुष ओपन विधामा आफ्नै टिमका सञ्जोग थापा र ललित शाहीलाई पछि पारे। […]"
-        }
-      ]
-    },
-    {
-      "id": "3ff4f96e188782c5",
-      "title": "काभा महिला भलिबल लिगमा ७ टोली, पुलिसको पहिलो खेल बिस्केकसँग",
-      "summary": "५ पुस, काठमाडौं । माल्दिभ्समा यही डिसेम्बर २४ देखि ३० सम्म सञ्चालन हुने काभा महिला भलिबल लिग २०२६ को खेलतालिका सार्वजनिक भएको छ । सेन्ट्रल एसियाका क्लबहरुले प्रतिस्पर्धा गर्ने यस प्रतियोगितामा ७ क्लबले प्रतिस्पर्धा गर्नेछन् । नेपालबाट नेपालको च्याम्पियन टोली नेपाल पुलिस क्लबले प्रतिस्पर्धा गर्नेछ । पुलिससहित कीर्गिस्तानको बिस्केक, काजखस्तानको क्वान्सी भिसी र माल्दिभ्सको पुलिस […]",
-      "publishedAt": "2026-12-20T11:50:54+00:00",
-      "updatedAt": "2026-12-20T11:50:54+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Online Khabar"
-      ],
-      "categories": [
-        "business",
-        "entertainment",
-        "politics",
-        "sports",
-        "technology"
-      ],
-      "items": [
-        {
-          "id": "192f560bb612c536",
-          "title": "काभा महिला भलिबल लिगमा ७ टोली, पुलिसको पहिलो खेल बिस्केकसँग",
-          "link": "https://www.onlinekhabar.com/2026/12/2080971/7-teams-in-kava-womens-volleyball-league-polices-first-match-against-bishkek",
-          "source": "Online Khabar",
-          "sourceUrl": "https://www.onlinekhabar.com/feed",
-          "pubDate": "2026-12-20T11:50:54+00:00",
-          "categories": [
-            "politics",
-            "business",
-            "sports",
-            "technology",
-            "entertainment"
-          ],
-          "image": "",
-          "images": [],
-          "description": "५ पुस, काठमाडौं । माल्दिभ्समा यही डिसेम्बर २४ देखि ३० सम्म सञ्चालन हुने काभा महिला भलिबल लिग २०२६ को खेलतालिका सार्वजनिक भएको छ । सेन्ट्रल एसियाका क्लबहरुले प्रतिस्पर्धा गर्ने यस प्रतियोगितामा ७ क्लबले प्रतिस्पर्धा गर्नेछन् । नेपालबाट नेपालको च्याम्पियन टोली नेपाल पुलिस क्लबले प्रतिस्पर्धा गर्नेछ । पुलिससहित कीर्गिस्तानको बिस्केक, काजखस्तानको क्वान्सी भिसी र माल्दिभ्सको पुलिस […]"
         }
       ]
     },
@@ -6857,6 +7072,42 @@
       ]
     },
     {
+      "id": "f5cdb945f4a6562c",
+      "title": "३३ हजारभन्दा बढी करदाताले लिए कर छुट सुविधा, साढे ५ अर्ब मिनाहा",
+      "summary": "काठमाडौं । सरकारले आर्थिक ऐन, २०८३ मार्फत दिएको कर छुट सुविधाबाट हालसम्म ३३ हजार ७१३ करदाता लाभान्वित भएका छन् । उनीहरूले रु २ अर्ब ४४ करोड ८६ लाख कर दाखिला गरी रु ५ अर्ब ६५ करोड ६८ लाख बराबरको ब्याज, जरिवाना तथा शुल्क छुट पाएका छन् । आन्तरिक राजस्व विभागका अनुसार पुस ३ सम्ममा विभिन्न […] The post ३३ हजारभन्दा बढी करदाताले लिए कर छुट सुविधा, साढे ५ अर्ब मिनाहा appeared first on राजधानी राष्ट्रिय दैनिक (लोकप्रिय राष्ट्रिय दैनिक)-RajdhaniDaily.com - Online Nepali News Portal-Latest Nepali Online N",
+      "publishedAt": "2026-12-20T10:58:11+00:00",
+      "updatedAt": "2026-12-20T10:58:11+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Rajdhani Daily"
+      ],
+      "categories": [
+        "business",
+        "politics"
+      ],
+      "items": [
+        {
+          "id": "3f8ead0400a70352",
+          "title": "३३ हजारभन्दा बढी करदाताले लिए कर छुट सुविधा, साढे ५ अर्ब मिनाहा",
+          "link": "https://rajdhanidaily.com/id/153312/",
+          "source": "Rajdhani Daily",
+          "sourceUrl": "https://rajdhanidaily.com/feed/",
+          "pubDate": "2026-12-20T10:58:11+00:00",
+          "categories": [
+            "politics",
+            "business"
+          ],
+          "image": "https://rajdhanidaily.com/wp-content/uploads/2026/12/tax-chhut.jpeg",
+          "images": [
+            "https://rajdhanidaily.com/wp-content/uploads/2026/12/tax-chhut.jpeg",
+            "https://rajdhanidaily.com/wp-content/uploads/2026/12/tax-chhut-next.jpeg"
+          ],
+          "description": "काठमाडौं । सरकारले आर्थिक ऐन, २०८३ मार्फत दिएको कर छुट सुविधाबाट हालसम्म ३३ हजार ७१३ करदाता लाभान्वित भएका छन् । उनीहरूले रु २ अर्ब ४४ करोड ८६ लाख कर दाखिला गरी रु ५ अर्ब ६५ करोड ६८ लाख बराबरको ब्याज, जरिवाना तथा शुल्क छुट पाएका छन् । आन्तरिक राजस्व विभागका अनुसार पुस ३ सम्ममा विभिन्न […] The post ३३ हजारभन्दा बढी करदाताले लिए कर छुट सुविधा, साढे ५ अर्ब मिनाहा appeared first on राजधानी राष्ट्रिय दैनिक (लोकप्रिय राष्ट्रिय दैनिक)-RajdhaniDaily.com - Online Nepali News Portal-Latest Nepali Online N"
+        }
+      ]
+    },
+    {
       "id": "8115dc53fa281b7b",
       "title": "३३ हजारभन्दा बढीले लिए कर छुटको सुविधा",
       "summary": "काठमाडौँ- सरकारले आर्थिक ऐन, २०८३ मार्फत दिएको कर छुट सुविधाको उपयोग गर्ने करदाताको सङ्ख्या ३३ हजार ७१३ पुगेको छ। उनीहरूले कर, शुल्क तथा ब्याजमा छुट पाउन सरकारलाई २४ अर्ब ४८ करोड ६२ लाख रुपैयाँ दाखिला गरेका छन्। आन्तरिक राजस्व विभागका अनुसार पुस ३ सम्म करदाताले विभिन्न शीर्षकमा गरी ५६ अर्ब ५६ करोड ८२ लाख रुपैयाँ […]",
@@ -6995,6 +7246,41 @@
             "https://media.nepalitimes.com/cover/946297932_18343883962260524_1437916677227254611_n.jpg"
           ],
           "description": "In the age of AI-generated art, it may sound old-fashioned to have a retrospective of printmaking, but it revives an art form that has drawn…"
+        }
+      ]
+    },
+    {
+      "id": "adcefd76048bf236",
+      "title": "राप्रपाको पहिलो केन्द्रीय समिति बैठकका निर्णय सार्वजनिक, तीनमहिने कार्यक्रम घोषणा",
+      "summary": "काठमाडौं । राष्ट्रिय प्रजातन्त्र पार्टी (राप्रपा) का अध्यक्ष राजेन्द्र लिङ्देनले पार्टीको आठौँ महाधिवेशनबाट निर्वाचित नयाँ केन्द्रीय कार्यसमितिको पहिलो बैठकका निर्णय सार्वजनिक गरेका छन् । अध्यक्ष लिङ्देनका अनुसार बैठकले सर्वप्रथम महाधिवेशन सफल बनाउन सहभागी भएका प्रतिनिधि तथा सहयोग गर्ने सबैप्रति धन्यवाद व्यक्त गरेको छ । बैठकले स्थानीय तहको निर्वाचनलाई केन्द्रमा राखेर नेताहरूको जिम्मेवारी बाँडफाँट गर्ने र […] The post राप्रपाको पहिलो केन्द्रीय समिति बैठकका निर्णय सार्वजनिक, तीनमहिने कार्यक्रम घोष",
+      "publishedAt": "2026-12-20T10:32:57+00:00",
+      "updatedAt": "2026-12-20T10:32:57+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Rajdhani Daily"
+      ],
+      "categories": [
+        "business",
+        "politics"
+      ],
+      "items": [
+        {
+          "id": "bf80ba86d8deb65b",
+          "title": "राप्रपाको पहिलो केन्द्रीय समिति बैठकका निर्णय सार्वजनिक, तीनमहिने कार्यक्रम घोषणा",
+          "link": "https://rajdhanidaily.com/id/153310/",
+          "source": "Rajdhani Daily",
+          "sourceUrl": "https://rajdhanidaily.com/feed/",
+          "pubDate": "2026-12-20T10:32:57+00:00",
+          "categories": [
+            "politics",
+            "business"
+          ],
+          "image": "https://rajdhanidaily.com/wp-content/uploads/2026/12/rajendra-lingden-1.jpg",
+          "images": [
+            "https://rajdhanidaily.com/wp-content/uploads/2026/12/rajendra-lingden-1.jpg"
+          ],
+          "description": "काठमाडौं । राष्ट्रिय प्रजातन्त्र पार्टी (राप्रपा) का अध्यक्ष राजेन्द्र लिङ्देनले पार्टीको आठौँ महाधिवेशनबाट निर्वाचित नयाँ केन्द्रीय कार्यसमितिको पहिलो बैठकका निर्णय सार्वजनिक गरेका छन् । अध्यक्ष लिङ्देनका अनुसार बैठकले सर्वप्रथम महाधिवेशन सफल बनाउन सहभागी भएका प्रतिनिधि तथा सहयोग गर्ने सबैप्रति धन्यवाद व्यक्त गरेको छ । बैठकले स्थानीय तहको निर्वाचनलाई केन्द्रमा राखेर नेताहरूको जिम्मेवारी बाँडफाँट गर्ने र […] The post राप्रपाको पहिलो केन्द्रीय समिति बैठकका निर्णय सार्वजनिक, तीनमहिने कार्यक्रम घोष"
         }
       ]
     },
@@ -10897,279 +11183,6 @@
             "https://media.nepalitimes.com/cover/New%20Project%20(4).jpg"
           ],
           "description": "Kidpreneur Market is taking place on 20 December at Le Sherpa Restaurant in Maharajgunj. The fifth edition of the market is targeted towards…"
-        }
-      ]
-    },
-    {
-      "id": "0016244d9a0109f6",
-      "title": "Yango report",
-      "summary": "Yango Group released its second annual impact report, revealing 1.6 million new driver partners and first time couriers across its 35 country…",
-      "publishedAt": "2026-12-17T09:24:24+00:00",
-      "updatedAt": "2026-12-17T09:24:24+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Nepali Times"
-      ],
-      "categories": [
-        "business",
-        "politics",
-        "society",
-        "technology"
-      ],
-      "items": [
-        {
-          "id": "1d116bdc7101f9b3",
-          "title": "Yango report",
-          "link": "https://nepalitimes.com/yango-report",
-          "source": "Nepali Times",
-          "sourceUrl": "https://www.nepalitimes.com/feed/",
-          "pubDate": "2026-12-17T09:24:24+00:00",
-          "categories": [
-            "politics",
-            "business",
-            "society",
-            "technology"
-          ],
-          "image": "https://media.nepalitimes.com/cover/yango.png",
-          "images": [
-            "https://media.nepalitimes.com/cover/yango.png"
-          ],
-          "description": "Yango Group released its second annual impact report, revealing 1.6 million new driver partners and first time couriers across its 35 country…"
-        }
-      ]
-    },
-    {
-      "id": "dbc02c1aa1f79335",
-      "title": "Government bonds",
-      "summary": "The government is set to issue bonds worth Rs10 billion to raise funds and meet its financial demand from domestic sources. The bidding started…",
-      "publishedAt": "2026-12-17T09:23:46+00:00",
-      "updatedAt": "2026-12-17T09:23:46+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Nepali Times"
-      ],
-      "categories": [
-        "business",
-        "politics",
-        "society",
-        "technology"
-      ],
-      "items": [
-        {
-          "id": "00f67eb1698ec431",
-          "title": "Government bonds",
-          "link": "https://nepalitimes.com/government-bonds",
-          "source": "Nepali Times",
-          "sourceUrl": "https://www.nepalitimes.com/feed/",
-          "pubDate": "2026-12-17T09:23:46+00:00",
-          "categories": [
-            "politics",
-            "business",
-            "society",
-            "technology"
-          ],
-          "image": "https://media.nepalitimes.com/cover/New%20Project%20(2).jpg",
-          "images": [
-            "https://media.nepalitimes.com/cover/New%20Project%20(2).jpg"
-          ],
-          "description": "The government is set to issue bonds worth Rs10 billion to raise funds and meet its financial demand from domestic sources. The bidding started…"
-        }
-      ]
-    },
-    {
-      "id": "62995594982f3fd5",
-      "title": "Nepal-South Korea",
-      "summary": "The Embassy of Korea in Nepal organised the ‘Korea-Nepal Climate Change and Green Technology Seminar 2026’ on 15 December, where climate change…",
-      "publishedAt": "2026-12-17T09:22:44+00:00",
-      "updatedAt": "2026-12-17T09:22:44+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Nepali Times"
-      ],
-      "categories": [
-        "business",
-        "politics",
-        "society",
-        "technology"
-      ],
-      "items": [
-        {
-          "id": "a51f5981fdea3b9d",
-          "title": "Nepal-South Korea",
-          "link": "https://nepalitimes.com/nepal-south-korea",
-          "source": "Nepali Times",
-          "sourceUrl": "https://www.nepalitimes.com/feed/",
-          "pubDate": "2026-12-17T09:22:44+00:00",
-          "categories": [
-            "politics",
-            "business",
-            "society",
-            "technology"
-          ],
-          "image": "https://media.nepalitimes.com/cover/Nepal-South-Korea.jpg",
-          "images": [
-            "https://media.nepalitimes.com/cover/Nepal-South-Korea.jpg"
-          ],
-          "description": "The Embassy of Korea in Nepal organised the ‘Korea-Nepal Climate Change and Green Technology Seminar 2026’ on 15 December, where climate change…"
-        }
-      ]
-    },
-    {
-      "id": "112f02af92afaffe",
-      "title": "InterContinental PKR",
-      "summary": "InterContinental Pokhara Resort has been opened in Nepal as a part of IHG Hotels & Resorts. The 36-suite resort promises guests to discover…",
-      "publishedAt": "2026-12-17T09:22:05+00:00",
-      "updatedAt": "2026-12-17T09:22:05+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Nepali Times"
-      ],
-      "categories": [
-        "business",
-        "politics",
-        "society",
-        "technology"
-      ],
-      "items": [
-        {
-          "id": "6c1b5b71dfae9afb",
-          "title": "InterContinental PKR",
-          "link": "https://nepalitimes.com/intercontinental-pkr",
-          "source": "Nepali Times",
-          "sourceUrl": "https://www.nepalitimes.com/feed/",
-          "pubDate": "2026-12-17T09:22:05+00:00",
-          "categories": [
-            "politics",
-            "business",
-            "society",
-            "technology"
-          ],
-          "image": "https://media.nepalitimes.com/cover/InterContinental%20Pokhara2.jpeg",
-          "images": [
-            "https://media.nepalitimes.com/cover/InterContinental%20Pokhara2.jpeg"
-          ],
-          "description": "InterContinental Pokhara Resort has been opened in Nepal as a part of IHG Hotels & Resorts. The 36-suite resort promises guests to discover…"
-        }
-      ]
-    },
-    {
-      "id": "1034c5d925c16688",
-      "title": "PPA for hydropower",
-      "summary": "The government has initiated Power Purchase Agreement (PPA) for 50 hydropower projects, as part of the effort to reach the target of 28,500MW…",
-      "publishedAt": "2026-12-17T09:20:23+00:00",
-      "updatedAt": "2026-12-17T09:20:23+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Nepali Times"
-      ],
-      "categories": [
-        "business",
-        "politics",
-        "society",
-        "technology"
-      ],
-      "items": [
-        {
-          "id": "844c8cc401df7345",
-          "title": "PPA for hydropower",
-          "link": "https://nepalitimes.com/ppa-for-hydropower",
-          "source": "Nepali Times",
-          "sourceUrl": "https://www.nepalitimes.com/feed/",
-          "pubDate": "2026-12-17T09:20:23+00:00",
-          "categories": [
-            "politics",
-            "business",
-            "society",
-            "technology"
-          ],
-          "image": "https://media.nepalitimes.com/cover/PPA%20hydropower.jpg",
-          "images": [
-            "https://media.nepalitimes.com/cover/PPA%20hydropower.jpg"
-          ],
-          "description": "The government has initiated Power Purchase Agreement (PPA) for 50 hydropower projects, as part of the effort to reach the target of 28,500MW…"
-        }
-      ]
-    },
-    {
-      "id": "841fe578b5313ed0",
-      "title": "UAE aid deal",
-      "summary": "The UAE Aid Agency has signed an agreement with the United Nations Office for the Coordination of Humanitarian Affairs (OCHA) to support the UN…",
-      "publishedAt": "2026-12-17T09:19:29+00:00",
-      "updatedAt": "2026-12-17T09:19:29+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Nepali Times"
-      ],
-      "categories": [
-        "business",
-        "politics",
-        "society",
-        "technology"
-      ],
-      "items": [
-        {
-          "id": "11ea23cd308d2a37",
-          "title": "UAE aid deal",
-          "link": "https://nepalitimes.com/uae-aid-deal",
-          "source": "Nepali Times",
-          "sourceUrl": "https://www.nepalitimes.com/feed/",
-          "pubDate": "2026-12-17T09:19:29+00:00",
-          "categories": [
-            "politics",
-            "business",
-            "society",
-            "technology"
-          ],
-          "image": "https://media.nepalitimes.com/cover/UAE%20AID.png",
-          "images": [
-            "https://media.nepalitimes.com/cover/UAE%20AID.png"
-          ],
-          "description": "The UAE Aid Agency has signed an agreement with the United Nations Office for the Coordination of Humanitarian Affairs (OCHA) to support the UN…"
-        }
-      ]
-    },
-    {
-      "id": "61bfe01096370797",
-      "title": "Samsung offer",
-      "summary": "Samsung Nepal has brought in winter offers on products with attractive cashbacks and gifts on each purchase. Customers can get upto 25% rebate…",
-      "publishedAt": "2026-12-17T09:18:36+00:00",
-      "updatedAt": "2026-12-17T09:18:36+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Nepali Times"
-      ],
-      "categories": [
-        "business",
-        "politics",
-        "society",
-        "technology"
-      ],
-      "items": [
-        {
-          "id": "3008513966e5989d",
-          "title": "Samsung offer",
-          "link": "https://nepalitimes.com/samsung-offer-1",
-          "source": "Nepali Times",
-          "sourceUrl": "https://www.nepalitimes.com/feed/",
-          "pubDate": "2026-12-17T09:18:36+00:00",
-          "categories": [
-            "politics",
-            "business",
-            "society",
-            "technology"
-          ],
-          "image": "https://media.nepalitimes.com/cover/samsung-1.jpg",
-          "images": [
-            "https://media.nepalitimes.com/cover/samsung-1.jpg"
-          ],
-          "description": "Samsung Nepal has brought in winter offers on products with attractive cashbacks and gifts on each purchase. Customers can get upto 25% rebate…"
         }
       ]
     }
