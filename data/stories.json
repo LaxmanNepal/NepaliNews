@@ -1,8 +1,253 @@
 {
-  "generatedAt": "2026-12-31T18:55:24.409469+00:00",
+  "generatedAt": "2026-12-31T23:57:24.226271+00:00",
   "sourceItemCount": 348,
-  "storyCount": 332,
+  "storyCount": 333,
   "stories": [
+    {
+      "id": "bec1a852844b8f22",
+      "title": "सात महिनादेखि रोकिएको बागलुङपानी–घलेगाउँ–भुजुङ सडक निर्माण पुनः सुरु",
+      "summary": "लामो समयदेखि रोकिएको सडक निर्माण पुनः सुरु भएपछि घलेगाउँ र भुजुङका पर्यटन व्यवसायी उत्साहित भएका छन् ।",
+      "publishedAt": "2026-12-31T23:56:34+00:00",
+      "updatedAt": "2026-12-31T23:56:34+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Nepal Live"
+      ],
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "items": [
+        {
+          "id": "1ad93aecea597449",
+          "title": "सात महिनादेखि रोकिएको बागलुङपानी–घलेगाउँ–भुजुङ सडक निर्माण पुनः सुरु",
+          "link": "https://nepallive.com/story/355733",
+          "source": "Nepal Live",
+          "sourceUrl": "https://nepallive.com/feed",
+          "pubDate": "2026-12-31T23:56:34+00:00",
+          "categories": [
+            "politics",
+            "technology"
+          ],
+          "image": "https://nepallive.net/uploads/posts/Baglung-Pani-Bhujung-1798761363.jpg",
+          "images": [
+            "https://nepallive.net/uploads/posts/Baglung-Pani-Bhujung-1798761363.jpg"
+          ],
+          "description": "लामो समयदेखि रोकिएको सडक निर्माण पुनः सुरु भएपछि घलेगाउँ र भुजुङका पर्यटन व्यवसायी उत्साहित भएका छन् ।"
+        }
+      ]
+    },
+    {
+      "id": "2829997fe32e7bf5",
+      "title": "मेची भन्सारको राजस्व सङ्कलन लक्ष्यभन्दा बढी",
+      "summary": "",
+      "publishedAt": "2026-12-31T23:47:37+00:00",
+      "updatedAt": "2026-12-31T23:47:37+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Nepal Live"
+      ],
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "items": [
+        {
+          "id": "be07349b4f25b179",
+          "title": "मेची भन्सारको राजस्व सङ्कलन लक्ष्यभन्दा बढी",
+          "link": "https://nepallive.com/story/355732",
+          "source": "Nepal Live",
+          "sourceUrl": "https://nepallive.com/feed",
+          "pubDate": "2026-12-31T23:47:37+00:00",
+          "categories": [
+            "politics",
+            "technology"
+          ],
+          "image": "https://nepallive.net/uploads/posts/mechi-bhansar-1718759520.JPG",
+          "images": [
+            "https://nepallive.net/uploads/posts/mechi-bhansar-1718759520.JPG"
+          ],
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "5f69f80abb564d3f",
+      "title": "Gregorian New Year 2027 begins with celebrations",
+      "summary": "KATHMANDU: People across the world are welcoming 2027 today, marking the beginning of the New Year under the Gregorian calendar, which is widely used for civil and official purposes. The Gregorian calendar, named after Pope Gregory XIII, who introduced it in 1582, is based on the birth of Jesus Christ and follows the solar year. […]",
+      "publishedAt": "2026-12-31T23:45:46+00:00",
+      "updatedAt": "2026-12-31T23:45:46+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Khabarhub"
+      ],
+      "categories": [
+        "business",
+        "politics",
+        "world"
+      ],
+      "items": [
+        {
+          "id": "b8047b7b38cc0ef2",
+          "title": "Gregorian New Year 2027 begins with celebrations",
+          "link": "https://english.khabarhub.com/2027/01/581720/",
+          "source": "Khabarhub",
+          "sourceUrl": "https://english.khabarhub.com/feed/",
+          "pubDate": "2026-12-31T23:45:46+00:00",
+          "categories": [
+            "politics",
+            "business",
+            "world"
+          ],
+          "image": "",
+          "images": [],
+          "description": "KATHMANDU: People across the world are welcoming 2027 today, marking the beginning of the New Year under the Gregorian calendar, which is widely used for civil and official purposes. The Gregorian calendar, named after Pope Gregory XIII, who introduced it in 1582, is based on the birth of Jesus Christ and follows the solar year. […]"
+        }
+      ]
+    },
+    {
+      "id": "c75f3326fccac062",
+      "title": "हिमपातपछि ‘गुल्जार’ मुक्तिनाथ",
+      "summary": "",
+      "publishedAt": "2026-12-31T23:43:14+00:00",
+      "updatedAt": "2026-12-31T23:43:14+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Nepal Live"
+      ],
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "items": [
+        {
+          "id": "a83d475c66245271",
+          "title": "हिमपातपछि ‘गुल्जार’ मुक्तिनाथ",
+          "link": "https://nepallive.com/story/355731",
+          "source": "Nepal Live",
+          "sourceUrl": "https://nepallive.com/feed",
+          "pubDate": "2026-12-31T23:43:14+00:00",
+          "categories": [
+            "politics",
+            "technology"
+          ],
+          "image": "https://nepallive.net/uploads/posts/Muktinath-1798760580.jpg",
+          "images": [
+            "https://nepallive.net/uploads/posts/Muktinath-1798760580.jpg"
+          ],
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "f98c9f65d5c85579",
+      "title": "इस्वी संवतको नयाँ वर्ष आजदेखि सुरु",
+      "summary": "",
+      "publishedAt": "2026-12-31T23:35:00+00:00",
+      "updatedAt": "2026-12-31T23:35:00+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Nepal Live"
+      ],
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "items": [
+        {
+          "id": "73198044f1a2987c",
+          "title": "इस्वी संवतको नयाँ वर्ष आजदेखि सुरु",
+          "link": "https://nepallive.com/story/355730",
+          "source": "Nepal Live",
+          "sourceUrl": "https://nepallive.com/feed",
+          "pubDate": "2026-12-31T23:35:00+00:00",
+          "categories": [
+            "politics",
+            "technology"
+          ],
+          "image": "https://nepallive.net/uploads/posts/Australia-1798760125.jpg",
+          "images": [
+            "https://nepallive.net/uploads/posts/Australia-1798760125.jpg"
+          ],
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "be10dcb141711db3",
+      "title": "सिक्लेसमा हराएका ४६ बाख्रा पाँच दिनपछि सकुशल भेटिए",
+      "summary": "",
+      "publishedAt": "2026-12-31T23:31:39+00:00",
+      "updatedAt": "2026-12-31T23:31:39+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Nepal Live"
+      ],
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "items": [
+        {
+          "id": "4370e74a95d78d5d",
+          "title": "सिक्लेसमा हराएका ४६ बाख्रा पाँच दिनपछि सकुशल भेटिए",
+          "link": "https://nepallive.com/story/355729",
+          "source": "Nepal Live",
+          "sourceUrl": "https://nepallive.com/feed",
+          "pubDate": "2026-12-31T23:31:39+00:00",
+          "categories": [
+            "politics",
+            "technology"
+          ],
+          "image": "https://nepallive.net/uploads/posts/Bakhra_Goats1676375836.jpg",
+          "images": [
+            "https://nepallive.net/uploads/posts/Bakhra_Goats1676375836.jpg"
+          ],
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "877cc06f319c5877",
+      "title": "‘Run for Attire’ to connect Basantapur and Patan on International Topi Day",
+      "summary": "KATHMANDU: Bringing Nepal’s cultural heritage and traditional attire to the streets, a five-kilometre cultural run will connect two historic landmarks, Basantapur Durbar Square and Patan Durbar Square, on the occasion of National Attire and International Topi Day. The National Heritage Conservation Foundation Nepal is organizing the run, titled ‘Run for Attire – From Heritage to […]",
+      "publishedAt": "2026-12-31T23:15:31+00:00",
+      "updatedAt": "2026-12-31T23:15:31+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Khabarhub"
+      ],
+      "categories": [
+        "business",
+        "politics",
+        "world"
+      ],
+      "items": [
+        {
+          "id": "bbbb1df8e2852218",
+          "title": "‘Run for Attire’ to connect Basantapur and Patan on International Topi Day",
+          "link": "https://english.khabarhub.com/2027/01/581717/",
+          "source": "Khabarhub",
+          "sourceUrl": "https://english.khabarhub.com/feed/",
+          "pubDate": "2026-12-31T23:15:31+00:00",
+          "categories": [
+            "politics",
+            "business",
+            "world"
+          ],
+          "image": "",
+          "images": [],
+          "description": "KATHMANDU: Bringing Nepal’s cultural heritage and traditional attire to the streets, a five-kilometre cultural run will connect two historic landmarks, Basantapur Durbar Square and Patan Durbar Square, on the occasion of National Attire and International Topi Day. The National Heritage Conservation Foundation Nepal is organizing the run, titled ‘Run for Attire – From Heritage to […]"
+        }
+      ]
+    },
     {
       "id": "2d3380529db09d0c",
       "title": "शार्क ट्यांकबाट ‘लेकबेसी’ ले पायो डेढ करोड लगानी",
@@ -1046,41 +1291,6 @@
       ]
     },
     {
-      "id": "82b7ee90b779c987",
-      "title": "स्थानीयतहबाटै भूमि व्यवस्थापन सेवा सुरु",
-      "summary": "बागलुङको गलकोट नगरपालिकाले स्थानीय तहबाटै भूमि व्यवस्थापनसम्बन्धी सेवा दिन थालेको छ।",
-      "publishedAt": "2026-12-31T16:21:58+00:00",
-      "updatedAt": "2026-12-31T16:21:58+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Nepal Live"
-      ],
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "items": [
-        {
-          "id": "df7cca66d90db253",
-          "title": "स्थानीयतहबाटै भूमि व्यवस्थापन सेवा सुरु",
-          "link": "https://nepallive.com/story/355726",
-          "source": "Nepal Live",
-          "sourceUrl": "https://nepallive.com/feed",
-          "pubDate": "2026-12-31T16:21:58+00:00",
-          "categories": [
-            "politics",
-            "technology"
-          ],
-          "image": "https://nepallive.net/uploads/posts/galkot-nagar2021-08-15-02-38-18-e1657522613376-1798734111.jpeg",
-          "images": [
-            "https://nepallive.net/uploads/posts/galkot-nagar2021-08-15-02-38-18-e1657522613376-1798734111.jpeg"
-          ],
-          "description": "बागलुङको गलकोट नगरपालिकाले स्थानीय तहबाटै भूमि व्यवस्थापनसम्बन्धी सेवा दिन थालेको छ।"
-        }
-      ]
-    },
-    {
       "id": "d782ebe6fd7935c5",
       "title": "फास्ट ट्रयाकको ‘स्लो मोसन’ले सेनामाथि उठायो भ्रष्टाचारको प्रश्न, निगरानी गर्न बन्यो समिति",
       "summary": "काठमाडौं। प्रतिनिधि सभाको राज्य व्यवस्था तथा सुशासन समितिले काठमाडौं-तराईं द्रुतमार्ग (फास्ट ट्रयाक) निर्माणको बेथितिमाथि निगरानी गर्ने भएको छ। समितिले बिहीबार नेपाली सेनाका प्रधान सेनापति अशोकराज सिग्देललाई बोलाएर फास्ट ट्रयाक निर्माणमा भएको ढिलाइबारे जवाफ लिएपछि थप अध्ययन गर्ने भएको हो। ४ वर्षमा सम्पन्न गर्ने गरी २०७४ मा नेपाली सेनाले फास्ट ट्रयाक निर्माणको जिम्मा लिए पनि ९ […] The post फास्ट ट्रयाकको ‘स्लो मोसन’ले सेनामाथि उठायो भ्रष्टाचारको प्रश्न, निगरानी गर्न बन्यो समिति appeared first on ",
@@ -1796,60 +2006,6 @@
       ]
     },
     {
-      "id": "64fa33e4952ce967",
-      "title": "पोखरा-बागलुङ सडक मर्मत तीव्र",
-      "summary": "पूर्वाधार विकास मन्त्रालयले मध्यपहाडी लोकमार्गअन्तर्गत पोखरा-बागलुङ सडकखण्डको मर्मत तथा सुधार कार्यलाई तीव्रता दिएको छ।",
-      "publishedAt": "2026-12-31T15:52:49+00:00",
-      "updatedAt": "2026-12-31T15:52:49+00:00",
-      "sourceCount": 2,
-      "languageCount": 2,
-      "sources": [
-        "Nepal Live",
-        "Nepal News"
-      ],
-      "categories": [
-        "business",
-        "politics",
-        "technology",
-        "world"
-      ],
-      "items": [
-        {
-          "id": "3e3925ff6eecd2a5",
-          "title": "पोखरा-बागलुङ सडक मर्मत तीव्र",
-          "link": "https://nepallive.com/story/355725",
-          "source": "Nepal Live",
-          "sourceUrl": "https://nepallive.com/feed",
-          "pubDate": "2026-12-31T15:52:49+00:00",
-          "categories": [
-            "politics",
-            "technology"
-          ],
-          "image": "https://nepallive.net/uploads/posts/Pokhara-butwal-sadak-(1)-1798732298.jpg",
-          "images": [
-            "https://nepallive.net/uploads/posts/Pokhara-butwal-sadak-(1)-1798732298.jpg"
-          ],
-          "description": "पूर्वाधार विकास मन्त्रालयले मध्यपहाडी लोकमार्गअन्तर्गत पोखरा-बागलुङ सडकखण्डको मर्मत तथा सुधार कार्यलाई तीव्रता दिएको छ।"
-        },
-        {
-          "id": "0a5a16de22458c8c",
-          "title": "पोखरा–बागलुङ सडक मर्मत कार्य तीव्र",
-          "link": "https://nepalnews.com/2026/12/31/pokhara-baglung-road-repair-work-in-full-swing/",
-          "source": "Nepal News",
-          "sourceUrl": "https://nepalnews.com/feed",
-          "pubDate": "2026-12-31T15:49:42+00:00",
-          "categories": [
-            "politics",
-            "business",
-            "world"
-          ],
-          "image": "",
-          "images": [],
-          "description": "पोखरा । पूर्वाधार विकास मन्त्रालयले मध्यपहाडी लोकमार्गअन्तर्गत पोखरा–बागलुङ सडकखण्डको मर्मत तथा सुधार कार्यलाई तीव्रता दिएको छ। सडकमा खाल्डाखुल्डी बढ्दा यात्राको समय लम्बिनुका साथै सवारी आवागमनमा समेत कठिनाइ हुन थालेपछि मन्त्रालयअन्तर्गतको सडक डिभिजन कार्यालय पोखराले मर्मत कार्यलाई प्राथमिकताका साथ अघि बढाएको हो। कार्यालयका अनुसार हालसम्म उक्त सडकखण्डमा करिब १२ हजार वर्गमिटर क्षेत्रफलमा रहेका खाल्डाखुल्डी पुरेर मर्मत […]"
-        }
-      ]
-    },
-    {
       "id": "92d4608b138eb33b",
       "title": "अमेरिकी नाकाबन्दीले कसरी ध्वस्त भए क्युबाका नमुना विद्यालय ?",
       "summary": "दशकौँसम्म क्युबाको शिक्षा प्रणाली र साक्षरता दरले अन्तर्राष्ट्रिय प्रशंसा बटुलेको थियो । तर, आज तीव्र आर्थिक सङ्कटले क्युबाका विद्यालयहरूलाई थिलथिलो बनाएको छ ।",
@@ -2006,6 +2162,41 @@
       ]
     },
     {
+      "id": "76fb211d6e587fc2",
+      "title": "पोखरा–बागलुङ सडक मर्मत कार्य तीव्र",
+      "summary": "पोखरा । पूर्वाधार विकास मन्त्रालयले मध्यपहाडी लोकमार्गअन्तर्गत पोखरा–बागलुङ सडकखण्डको मर्मत तथा सुधार कार्यलाई तीव्रता दिएको छ। सडकमा खाल्डाखुल्डी बढ्दा यात्राको समय लम्बिनुका साथै सवारी आवागमनमा समेत कठिनाइ हुन थालेपछि मन्त्रालयअन्तर्गतको सडक डिभिजन कार्यालय पोखराले मर्मत कार्यलाई प्राथमिकताका साथ अघि बढाएको हो। कार्यालयका अनुसार हालसम्म उक्त सडकखण्डमा करिब १२ हजार वर्गमिटर क्षेत्रफलमा रहेका खाल्डाखुल्डी पुरेर मर्मत […]",
+      "publishedAt": "2026-12-31T15:49:42+00:00",
+      "updatedAt": "2026-12-31T15:49:42+00:00",
+      "sourceCount": 1,
+      "languageCount": 1,
+      "sources": [
+        "Nepal News"
+      ],
+      "categories": [
+        "business",
+        "politics",
+        "world"
+      ],
+      "items": [
+        {
+          "id": "0a5a16de22458c8c",
+          "title": "पोखरा–बागलुङ सडक मर्मत कार्य तीव्र",
+          "link": "https://nepalnews.com/2026/12/31/pokhara-baglung-road-repair-work-in-full-swing/",
+          "source": "Nepal News",
+          "sourceUrl": "https://nepalnews.com/feed",
+          "pubDate": "2026-12-31T15:49:42+00:00",
+          "categories": [
+            "politics",
+            "business",
+            "world"
+          ],
+          "image": "",
+          "images": [],
+          "description": "पोखरा । पूर्वाधार विकास मन्त्रालयले मध्यपहाडी लोकमार्गअन्तर्गत पोखरा–बागलुङ सडकखण्डको मर्मत तथा सुधार कार्यलाई तीव्रता दिएको छ। सडकमा खाल्डाखुल्डी बढ्दा यात्राको समय लम्बिनुका साथै सवारी आवागमनमा समेत कठिनाइ हुन थालेपछि मन्त्रालयअन्तर्गतको सडक डिभिजन कार्यालय पोखराले मर्मत कार्यलाई प्राथमिकताका साथ अघि बढाएको हो। कार्यालयका अनुसार हालसम्म उक्त सडकखण्डमा करिब १२ हजार वर्गमिटर क्षेत्रफलमा रहेका खाल्डाखुल्डी पुरेर मर्मत […]"
+        }
+      ]
+    },
+    {
       "id": "c6a3d324d437ae91",
       "title": "प्रधानसेनापति र सांसदबीच चर्काचर्की, फास्ट ट्र्याक नबन्नुमा पुराना दलको दोष",
       "summary": "",
@@ -2152,41 +2343,6 @@
       ]
     },
     {
-      "id": "b766778cfaaaa6eb",
-      "title": "विपद् प्रभावितको आवास निर्माणमा थप पाँच लाखसम्म सहयोग गर्न पाइने",
-      "summary": "विपदबाट निजी आवास गुमाएका परिवारलाई सरकारी अनुदानका अतिरिक्त साझेदार संघ-संस्थाबाट पाँच लाख रुपैयाँसम्म थप सहयोग उपलब्ध गराउन सकिने भएको छ ।",
-      "publishedAt": "2026-12-31T15:43:12+00:00",
-      "updatedAt": "2026-12-31T15:43:12+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Nepal Live"
-      ],
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "items": [
-        {
-          "id": "649bc41ff7b11eef",
-          "title": "विपद् प्रभावितको आवास निर्माणमा थप पाँच लाखसम्म सहयोग गर्न पाइने",
-          "link": "https://nepallive.com/story/355724",
-          "source": "Nepal Live",
-          "sourceUrl": "https://nepallive.com/feed",
-          "pubDate": "2026-12-31T15:43:12+00:00",
-          "categories": [
-            "politics",
-            "technology"
-          ],
-          "image": "https://nepallive.net/uploads/posts/Sudhan-gurung-1798731750.jpg",
-          "images": [
-            "https://nepallive.net/uploads/posts/Sudhan-gurung-1798731750.jpg"
-          ],
-          "description": "विपदबाट निजी आवास गुमाएका परिवारलाई सरकारी अनुदानका अतिरिक्त साझेदार संघ-संस्थाबाट पाँच लाख रुपैयाँसम्म थप सहयोग उपलब्ध गराउन सकिने भएको छ ।"
-        }
-      ]
-    },
-    {
       "id": "03ef2c019d5cc525",
       "title": "पेट्रोलियम पदार्थ र एलपी ग्यासको मूल्य यथावत",
       "summary": "काठमाडौँ । नेपाल आयल निगमले पेट्रोलियम पदार्थ तथा एलपी ग्यासको खुद्रा बिक्री मूल्य यथावत राखेको छ। इण्डियन आयल कर्पोरेशन (आईओसी) बाट बिहीबार (पुस १६ गते) नयाँ खरिद मूल्य प्राप्त भएपछि बसेको निगम सञ्चालक समितिको बैठकले साबिककै",
@@ -2294,41 +2450,6 @@
             "https://newsofnepal.com/wp-content/uploads/2026/12/Dr-Sasanka-Koirala-ph-150x150.jpg"
           ],
           "description": "भक्तपुर । नेपाली कांग्रेस (शेरबहादुर देउवा समूहका )सभापति डा.शशांक कोइरालाले आगामी दिनमा कांग्रेस एक हुने बताउनुभएको छ । ५० औं राष्ट्रिय एकता तथा मेलमिलाप दिवसका अवसरमा आज भक्तपुरमा आयोजित कार्यक्रममा बोल्दै कोइरालाले पार्टी एकताका लागि नेपाली कांग्रेसका सभापति गगनकुमार थापासँग छलफल भइरहेको बताउनुभयो । कोइरालाले पार्टीभित्रको आन्तरिक विवाद समाधान गरी पार्टीलाई एकताबद्ध बनाउन सभापति थापासँग […]"
-        }
-      ]
-    },
-    {
-      "id": "6cd0fffb61b29377",
-      "title": "विद्युत् प्राधिकरणका कर्मचारीविरुद्ध भ्रष्टाचार मुद्दा",
-      "summary": "अख्तियार दुरुपयोग अनुसन्धान आयोगले नेपाल विद्युत् प्राधिकरणको सरकारी सम्पत्ति हिनामिना गरेको अभियोगमा प्राधिकरणका कर्मचारीविरुद्ध विशेष अदालतमा भ्रष्टाचार मुद्दा दायर गरेको छ।",
-      "publishedAt": "2026-12-31T15:31:00+00:00",
-      "updatedAt": "2026-12-31T15:31:00+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Nepal Live"
-      ],
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "items": [
-        {
-          "id": "bbc7a5333bcaf1e3",
-          "title": "विद्युत् प्राधिकरणका कर्मचारीविरुद्ध भ्रष्टाचार मुद्दा",
-          "link": "https://nepallive.com/story/355723",
-          "source": "Nepal Live",
-          "sourceUrl": "https://nepallive.com/feed",
-          "pubDate": "2026-12-31T15:31:00+00:00",
-          "categories": [
-            "politics",
-            "technology"
-          ],
-          "image": "https://nepallive.net/uploads/posts/Akhtiyar1-1798730951.jpg",
-          "images": [
-            "https://nepallive.net/uploads/posts/Akhtiyar1-1798730951.jpg"
-          ],
-          "description": "अख्तियार दुरुपयोग अनुसन्धान आयोगले नेपाल विद्युत् प्राधिकरणको सरकारी सम्पत्ति हिनामिना गरेको अभियोगमा प्राधिकरणका कर्मचारीविरुद्ध विशेष अदालतमा भ्रष्टाचार मुद्दा दायर गरेको छ।"
         }
       ]
     },
@@ -3106,41 +3227,6 @@
             "https://npcdn.ratopati.com/media/news/karmachari_0Pir7QnIjy.webp"
           ],
           "description": "काठमाडाैँ ।भूमि व्यवस्था,सहकारी,संघीय मामिला तथा सामान्य प्रशासन मन्त्रालयले १० जना उपसचिवकाे सरुवा गरेकाे छ । बिहीबारकाे मन्त्रालयस्तरीय निर्णयअनुसार उनीहरूकाे सरुवा गरिएकाे हाे। सूची"
-        }
-      ]
-    },
-    {
-      "id": "9466f76ef6be1c4a",
-      "title": "रिजाल क्यानिङको जग्गा प्रकरण : पूर्वप्रधानमन्त्री नेपालसँग एक करोड धरौटी माग",
-      "summary": "भ्रष्टाचार मुद्दामा मुछिएका पूर्वप्रधानमन्त्री माधवकुमार नेपालसँग विशेष अदालतले एक करोड रुपैयाँ धरौटी माग गरेको छ।",
-      "publishedAt": "2026-12-31T14:54:00+00:00",
-      "updatedAt": "2026-12-31T14:54:00+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Nepal Live"
-      ],
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "items": [
-        {
-          "id": "11ff8304459cc2c2",
-          "title": "रिजाल क्यानिङको जग्गा प्रकरण : पूर्वप्रधानमन्त्री नेपालसँग एक करोड धरौटी माग",
-          "link": "https://nepallive.com/story/355722",
-          "source": "Nepal Live",
-          "sourceUrl": "https://nepallive.com/feed",
-          "pubDate": "2026-12-31T14:54:00+00:00",
-          "categories": [
-            "politics",
-            "technology"
-          ],
-          "image": "https://nepallive.net/uploads/posts/Madhav-Kumar-Nepal-6-1744092233-1798728889.jpg",
-          "images": [
-            "https://nepallive.net/uploads/posts/Madhav-Kumar-Nepal-6-1744092233-1798728889.jpg"
-          ],
-          "description": "भ्रष्टाचार मुद्दामा मुछिएका पूर्वप्रधानमन्त्री माधवकुमार नेपालसँग विशेष अदालतले एक करोड रुपैयाँ धरौटी माग गरेको छ।"
         }
       ]
     },
@@ -9384,41 +9470,6 @@
       ]
     },
     {
-      "id": "760252cf793b34b4",
-      "title": "Growing tourist numbers pose mounting waste management challenges in Everest region",
-      "summary": "KATHMANDU: Mount Everest draws thousands of trekkers from around the world every year, but the growing popularity of the world’s highest peak comes with an increasingly difficult environmental challenge: waste management. More than 7,112 kilograms of waste is generated daily along the trekking route to Everest Base Camp during the peak tourist season. Over the […]",
-      "publishedAt": "2026-12-31T07:34:13+00:00",
-      "updatedAt": "2026-12-31T07:34:13+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Khabarhub"
-      ],
-      "categories": [
-        "business",
-        "politics",
-        "world"
-      ],
-      "items": [
-        {
-          "id": "6cf3fb768c525cfd",
-          "title": "Growing tourist numbers pose mounting waste management challenges in Everest region",
-          "link": "https://english.khabarhub.com/2026/31/581669/",
-          "source": "Khabarhub",
-          "sourceUrl": "https://english.khabarhub.com/feed/",
-          "pubDate": "2026-12-31T07:34:13+00:00",
-          "categories": [
-            "politics",
-            "business",
-            "world"
-          ],
-          "image": "",
-          "images": [],
-          "description": "KATHMANDU: Mount Everest draws thousands of trekkers from around the world every year, but the growing popularity of the world’s highest peak comes with an increasingly difficult environmental challenge: waste management. More than 7,112 kilograms of waste is generated daily along the trekking route to Everest Base Camp during the peak tourist season. Over the […]"
-        }
-      ]
-    },
-    {
       "id": "48a38c051da9a5c3",
       "title": "Everest region generates over 7,000 kg of waste daily during peak tourist season",
       "summary": "Kathmandu, December 31 Waste management is becoming increasingly challenging in the Everest region as tourism activities continue to grow, with more than 7,112 kg of waste generated daily along the trekking route to Everest Base Camp during the peak tourist season. The number of tourists visiting the region has nearly tripled over the past 25 […] The post Everest region generates over 7,000 kg of waste daily during peak tourist season appeared first on OnlineKhabar English News .",
@@ -9863,41 +9914,6 @@
             "https://nepalviews.cdnsolution.net/en/media/setting/banner_FHsSzcWYKk.jpg"
           ],
           "description": ""
-        }
-      ]
-    },
-    {
-      "id": "ff2fd0192a6aa0ec",
-      "title": "National Council for Disaster Risk Reduction and Management meeting taking place",
-      "summary": "KATHMANDU: The 22nd meeting of the National Council for Disaster Risk Reduction and Management is being held today under the chairmanship of Prime Minister Balendra Shah. The meeting has been scheduled for today at the Office of the Prime Minister and Council of Ministers in Singha Durbar, according to Deepa Dahal, media management coordinator to […]",
-      "publishedAt": "2026-12-31T06:19:56+00:00",
-      "updatedAt": "2026-12-31T06:19:56+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "Khabarhub"
-      ],
-      "categories": [
-        "business",
-        "politics",
-        "world"
-      ],
-      "items": [
-        {
-          "id": "6400102b5af43871",
-          "title": "National Council for Disaster Risk Reduction and Management meeting taking place",
-          "link": "https://english.khabarhub.com/2026/31/581665/",
-          "source": "Khabarhub",
-          "sourceUrl": "https://english.khabarhub.com/feed/",
-          "pubDate": "2026-12-31T06:19:56+00:00",
-          "categories": [
-            "politics",
-            "business",
-            "world"
-          ],
-          "image": "",
-          "images": [],
-          "description": "KATHMANDU: The 22nd meeting of the National Council for Disaster Risk Reduction and Management is being held today under the chairmanship of Prime Minister Balendra Shah. The meeting has been scheduled for today at the Office of the Prime Minister and Council of Ministers in Singha Durbar, according to Deepa Dahal, media management coordinator to […]"
         }
       ]
     },
@@ -11157,43 +11173,6 @@
             "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b065/live/975fa060-042e-11f2-867a-3f6d23f2a099.jpg"
           ],
           "description": "प्रधानमन्त्री वालेन्द्र शाह 'बालेन' र रास्वपा सभापति रवि लामिछानेबीच सम्बन्ध चिसिएको आशङ्का बढिरहे पनि निकटस्थहरूले नियमित संवाद र समन्वय भइरहेको भन्दै कुनै समस्या नरहेको दाबी गरेका छन्।"
-        }
-      ]
-    },
-    {
-      "id": "e5634c4854a7b6d0",
-      "title": "अमेरिकामा जन्मेका ११ वर्षे बालक बने मङ्गोलियाको सर्वोच्च बौद्ध धर्मगुरु",
-      "summary": "अमेरिकामा जन्मिएका ११ वर्षे बालक मङ्गोलियाको सर्वोच्च बौद्ध धर्मगुरु बनेका छन्। उनको नियुक्तिसँग दलाई लामा कसरी जोडिन्छन्?",
-      "publishedAt": "2026-12-30T06:00:37+00:00",
-      "updatedAt": "2026-12-30T06:00:37+00:00",
-      "sourceCount": 1,
-      "languageCount": 1,
-      "sources": [
-        "BBC News नेपाली"
-      ],
-      "categories": [
-        "business",
-        "politics",
-        "technology"
-      ],
-      "items": [
-        {
-          "id": "e483c344c0773199",
-          "title": "अमेरिकामा जन्मेका ११ वर्षे बालक बने मङ्गोलियाको सर्वोच्च बौद्ध धर्मगुरु",
-          "link": "https://www.bbc.com/nepali/articles/cvj66735l0npo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News नेपाली",
-          "sourceUrl": "http://feeds.bbci.co.uk/nepali/rss.xml",
-          "pubDate": "2026-12-30T06:00:37+00:00",
-          "categories": [
-            "politics",
-            "business",
-            "technology"
-          ],
-          "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/19e0/live/8850fde0-040a-11f2-83aa-1be806eb3ef7.jpg",
-          "images": [
-            "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/19e0/live/8850fde0-040a-11f2-83aa-1be806eb3ef7.jpg"
-          ],
-          "description": "अमेरिकामा जन्मिएका ११ वर्षे बालक मङ्गोलियाको सर्वोच्च बौद्ध धर्मगुरु बनेका छन्। उनको नियुक्तिसँग दलाई लामा कसरी जोडिन्छन्?"
         }
       ]
     }

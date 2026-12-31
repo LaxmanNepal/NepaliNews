@@ -1,10 +1,127 @@
 {
-  "generatedAt": "2026-12-31T18:55:23.654232+00:00",
+  "generatedAt": "2026-12-31T23:57:23.583595+00:00",
   "feedCount": 41,
   "healthyFeeds": 23,
   "failedFeeds": 18,
   "itemCount": 348,
   "items": [
+    {
+      "id": "1ad93aecea597449",
+      "title": "सात महिनादेखि रोकिएको बागलुङपानी–घलेगाउँ–भुजुङ सडक निर्माण पुनः सुरु",
+      "link": "https://nepallive.com/story/355733",
+      "source": "Nepal Live",
+      "sourceUrl": "https://nepallive.com/feed",
+      "pubDate": "2026-12-31T23:56:34+00:00",
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "image": "https://nepallive.net/uploads/posts/Baglung-Pani-Bhujung-1798761363.jpg",
+      "images": [
+        "https://nepallive.net/uploads/posts/Baglung-Pani-Bhujung-1798761363.jpg"
+      ],
+      "description": "लामो समयदेखि रोकिएको सडक निर्माण पुनः सुरु भएपछि घलेगाउँ र भुजुङका पर्यटन व्यवसायी उत्साहित भएका छन् ।"
+    },
+    {
+      "id": "be07349b4f25b179",
+      "title": "मेची भन्सारको राजस्व सङ्कलन लक्ष्यभन्दा बढी",
+      "link": "https://nepallive.com/story/355732",
+      "source": "Nepal Live",
+      "sourceUrl": "https://nepallive.com/feed",
+      "pubDate": "2026-12-31T23:47:37+00:00",
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "image": "https://nepallive.net/uploads/posts/mechi-bhansar-1718759520.JPG",
+      "images": [
+        "https://nepallive.net/uploads/posts/mechi-bhansar-1718759520.JPG"
+      ],
+      "description": ""
+    },
+    {
+      "id": "b8047b7b38cc0ef2",
+      "title": "Gregorian New Year 2027 begins with celebrations",
+      "link": "https://english.khabarhub.com/2027/01/581720/",
+      "source": "Khabarhub",
+      "sourceUrl": "https://english.khabarhub.com/feed/",
+      "pubDate": "2026-12-31T23:45:46+00:00",
+      "categories": [
+        "politics",
+        "business",
+        "world"
+      ],
+      "image": "",
+      "images": [],
+      "description": "KATHMANDU: People across the world are welcoming 2027 today, marking the beginning of the New Year under the Gregorian calendar, which is widely used for civil and official purposes. The Gregorian calendar, named after Pope Gregory XIII, who introduced it in 1582, is based on the birth of Jesus Christ and follows the solar year. […]"
+    },
+    {
+      "id": "a83d475c66245271",
+      "title": "हिमपातपछि ‘गुल्जार’ मुक्तिनाथ",
+      "link": "https://nepallive.com/story/355731",
+      "source": "Nepal Live",
+      "sourceUrl": "https://nepallive.com/feed",
+      "pubDate": "2026-12-31T23:43:14+00:00",
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "image": "https://nepallive.net/uploads/posts/Muktinath-1798760580.jpg",
+      "images": [
+        "https://nepallive.net/uploads/posts/Muktinath-1798760580.jpg"
+      ],
+      "description": ""
+    },
+    {
+      "id": "73198044f1a2987c",
+      "title": "इस्वी संवतको नयाँ वर्ष आजदेखि सुरु",
+      "link": "https://nepallive.com/story/355730",
+      "source": "Nepal Live",
+      "sourceUrl": "https://nepallive.com/feed",
+      "pubDate": "2026-12-31T23:35:00+00:00",
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "image": "https://nepallive.net/uploads/posts/Australia-1798760125.jpg",
+      "images": [
+        "https://nepallive.net/uploads/posts/Australia-1798760125.jpg"
+      ],
+      "description": ""
+    },
+    {
+      "id": "4370e74a95d78d5d",
+      "title": "सिक्लेसमा हराएका ४६ बाख्रा पाँच दिनपछि सकुशल भेटिए",
+      "link": "https://nepallive.com/story/355729",
+      "source": "Nepal Live",
+      "sourceUrl": "https://nepallive.com/feed",
+      "pubDate": "2026-12-31T23:31:39+00:00",
+      "categories": [
+        "politics",
+        "technology"
+      ],
+      "image": "https://nepallive.net/uploads/posts/Bakhra_Goats1676375836.jpg",
+      "images": [
+        "https://nepallive.net/uploads/posts/Bakhra_Goats1676375836.jpg"
+      ],
+      "description": ""
+    },
+    {
+      "id": "bbbb1df8e2852218",
+      "title": "‘Run for Attire’ to connect Basantapur and Patan on International Topi Day",
+      "link": "https://english.khabarhub.com/2027/01/581717/",
+      "source": "Khabarhub",
+      "sourceUrl": "https://english.khabarhub.com/feed/",
+      "pubDate": "2026-12-31T23:15:31+00:00",
+      "categories": [
+        "politics",
+        "business",
+        "world"
+      ],
+      "image": "",
+      "images": [],
+      "description": "KATHMANDU: Bringing Nepal’s cultural heritage and traditional attire to the streets, a five-kilometre cultural run will connect two historic landmarks, Basantapur Durbar Square and Patan Durbar Square, on the occasion of National Attire and International Topi Day. The National Heritage Conservation Foundation Nepal is organizing the run, titled ‘Run for Attire – From Heritage to […]"
+    },
     {
       "id": "6ea1239c44b26a12",
       "title": "शार्क ट्यांकबाट ‘लेकबेसी’ ले पायो डेढ करोड लगानी",
@@ -465,23 +582,6 @@
       "description": "सरिता दाहालहेटौंडा, पुस १६ गते। मकवानपुर जिल्लाको थाहा नगरमा तीन वटा घरमा आगलागी हुँदा एक करोड १५ लाख रुपियाँ बराबरको क्षति भएको छ।बिहीबार मकवानपुर जिल्लाको थाहा नगरपालिका ७ ओखरगा..."
     },
     {
-      "id": "df7cca66d90db253",
-      "title": "स्थानीयतहबाटै भूमि व्यवस्थापन सेवा सुरु",
-      "link": "https://nepallive.com/story/355726",
-      "source": "Nepal Live",
-      "sourceUrl": "https://nepallive.com/feed",
-      "pubDate": "2026-12-31T16:21:58+00:00",
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "image": "https://nepallive.net/uploads/posts/galkot-nagar2021-08-15-02-38-18-e1657522613376-1798734111.jpeg",
-      "images": [
-        "https://nepallive.net/uploads/posts/galkot-nagar2021-08-15-02-38-18-e1657522613376-1798734111.jpeg"
-      ],
-      "description": "बागलुङको गलकोट नगरपालिकाले स्थानीय तहबाटै भूमि व्यवस्थापनसम्बन्धी सेवा दिन थालेको छ।"
-    },
-    {
       "id": "b0bd6a12d2e7b2cc",
       "title": "फास्ट ट्रयाकको ‘स्लो मोसन’ले सेनामाथि उठायो भ्रष्टाचारको प्रश्न, निगरानी गर्न बन्यो समिति",
       "link": "https://bizmandu.com/content/20261231220648.html",
@@ -821,23 +921,6 @@
       "description": "सल्लाहकार सदस्यबाट हटाउने यो प्रस्तावको कारण भने गत २३ असारमा बसेको सल्लाहकार परिषद्को बैठक र त्यसले तयार पारेको प्रतिवेदन रहेको नेताहरूको बुझाइ छ ।"
     },
     {
-      "id": "3e3925ff6eecd2a5",
-      "title": "पोखरा-बागलुङ सडक मर्मत तीव्र",
-      "link": "https://nepallive.com/story/355725",
-      "source": "Nepal Live",
-      "sourceUrl": "https://nepallive.com/feed",
-      "pubDate": "2026-12-31T15:52:49+00:00",
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "image": "https://nepallive.net/uploads/posts/Pokhara-butwal-sadak-(1)-1798732298.jpg",
-      "images": [
-        "https://nepallive.net/uploads/posts/Pokhara-butwal-sadak-(1)-1798732298.jpg"
-      ],
-      "description": "पूर्वाधार विकास मन्त्रालयले मध्यपहाडी लोकमार्गअन्तर्गत पोखरा-बागलुङ सडकखण्डको मर्मत तथा सुधार कार्यलाई तीव्रता दिएको छ।"
-    },
-    {
       "id": "7672a1a13e2a2f6d",
       "title": "अमेरिकी नाकाबन्दीले कसरी ध्वस्त भए क्युबाका नमुना विद्यालय ?",
       "link": "https://www.onlinekhabar.com/2026/12/2088007/how-did-the-us-embargo-destroy-cubas-model-schools",
@@ -995,23 +1078,6 @@
       "description": "KATHMANDU: Khabarhub brings you a glimpse of major developments of the day in Nepal, including politics, business/economy, sports, entertainment, and more. Special Court sets Rs 10 million bail for former PM Madhav Nepal The Special Court has ordered former Prime Minister (PM) Madhav Kumar Nepal to deposit Rs 10 million (Rs 1 crore) in bail […]"
     },
     {
-      "id": "649bc41ff7b11eef",
-      "title": "विपद् प्रभावितको आवास निर्माणमा थप पाँच लाखसम्म सहयोग गर्न पाइने",
-      "link": "https://nepallive.com/story/355724",
-      "source": "Nepal Live",
-      "sourceUrl": "https://nepallive.com/feed",
-      "pubDate": "2026-12-31T15:43:12+00:00",
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "image": "https://nepallive.net/uploads/posts/Sudhan-gurung-1798731750.jpg",
-      "images": [
-        "https://nepallive.net/uploads/posts/Sudhan-gurung-1798731750.jpg"
-      ],
-      "description": "विपदबाट निजी आवास गुमाएका परिवारलाई सरकारी अनुदानका अतिरिक्त साझेदार संघ-संस्थाबाट पाँच लाख रुपैयाँसम्म थप सहयोग उपलब्ध गराउन सकिने भएको छ ।"
-    },
-    {
       "id": "7a5222fbdfc4510f",
       "title": "माधव नेपालसँग एक करोड धरौटी माग",
       "link": "https://www.nepalviews.com/story/430004/madhav-nepal-demands-rs-10-million-bail",
@@ -1081,23 +1147,6 @@
         "https://newsofnepal.com/wp-content/uploads/2026/12/Dr-Sasanka-Koirala-ph-150x150.jpg"
       ],
       "description": "भक्तपुर । नेपाली कांग्रेस (शेरबहादुर देउवा समूहका )सभापति डा.शशांक कोइरालाले आगामी दिनमा कांग्रेस एक हुने बताउनुभएको छ । ५० औं राष्ट्रिय एकता तथा मेलमिलाप दिवसका अवसरमा आज भक्तपुरमा आयोजित कार्यक्रममा बोल्दै कोइरालाले पार्टी एकताका लागि नेपाली कांग्रेसका सभापति गगनकुमार थापासँग छलफल भइरहेको बताउनुभयो । कोइरालाले पार्टीभित्रको आन्तरिक विवाद समाधान गरी पार्टीलाई एकताबद्ध बनाउन सभापति थापासँग […]"
-    },
-    {
-      "id": "bbc7a5333bcaf1e3",
-      "title": "विद्युत् प्राधिकरणका कर्मचारीविरुद्ध भ्रष्टाचार मुद्दा",
-      "link": "https://nepallive.com/story/355723",
-      "source": "Nepal Live",
-      "sourceUrl": "https://nepallive.com/feed",
-      "pubDate": "2026-12-31T15:31:00+00:00",
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "image": "https://nepallive.net/uploads/posts/Akhtiyar1-1798730951.jpg",
-      "images": [
-        "https://nepallive.net/uploads/posts/Akhtiyar1-1798730951.jpg"
-      ],
-      "description": "अख्तियार दुरुपयोग अनुसन्धान आयोगले नेपाल विद्युत् प्राधिकरणको सरकारी सम्पत्ति हिनामिना गरेको अभियोगमा प्राधिकरणका कर्मचारीविरुद्ध विशेष अदालतमा भ्रष्टाचार मुद्दा दायर गरेको छ।"
     },
     {
       "id": "541aa61e04a0c8b3",
@@ -1459,23 +1508,6 @@
         "https://npcdn.ratopati.com/media/news/karmachari_0Pir7QnIjy.webp"
       ],
       "description": "काठमाडाैँ ।भूमि व्यवस्था,सहकारी,संघीय मामिला तथा सामान्य प्रशासन मन्त्रालयले १० जना उपसचिवकाे सरुवा गरेकाे छ । बिहीबारकाे मन्त्रालयस्तरीय निर्णयअनुसार उनीहरूकाे सरुवा गरिएकाे हाे। सूची"
-    },
-    {
-      "id": "11ff8304459cc2c2",
-      "title": "रिजाल क्यानिङको जग्गा प्रकरण : पूर्वप्रधानमन्त्री नेपालसँग एक करोड धरौटी माग",
-      "link": "https://nepallive.com/story/355722",
-      "source": "Nepal Live",
-      "sourceUrl": "https://nepallive.com/feed",
-      "pubDate": "2026-12-31T14:54:00+00:00",
-      "categories": [
-        "politics",
-        "technology"
-      ],
-      "image": "https://nepallive.net/uploads/posts/Madhav-Kumar-Nepal-6-1744092233-1798728889.jpg",
-      "images": [
-        "https://nepallive.net/uploads/posts/Madhav-Kumar-Nepal-6-1744092233-1798728889.jpg"
-      ],
-      "description": "भ्रष्टाचार मुद्दामा मुछिएका पूर्वप्रधानमन्त्री माधवकुमार नेपालसँग विशेष अदालतले एक करोड रुपैयाँ धरौटी माग गरेको छ।"
     },
     {
       "id": "d5900110d0342554",
@@ -4589,22 +4621,6 @@
       "description": "MAHENDRANAGAR: Police have arrested five people from different locations in Kanchanpur district on suspicion of possessing brown heroin. According to Deputy Superintendent of Police Tek Bahadur Rawat, spokesperson for the District Police Office, Kanchanpur, the arrests were made in Punarbas Municipality and Laljhadi Rural Municipality following intelligence about suspected narcotics trafficking. The arrested individuals include […]"
     },
     {
-      "id": "6cf3fb768c525cfd",
-      "title": "Growing tourist numbers pose mounting waste management challenges in Everest region",
-      "link": "https://english.khabarhub.com/2026/31/581669/",
-      "source": "Khabarhub",
-      "sourceUrl": "https://english.khabarhub.com/feed/",
-      "pubDate": "2026-12-31T07:34:13+00:00",
-      "categories": [
-        "politics",
-        "business",
-        "world"
-      ],
-      "image": "",
-      "images": [],
-      "description": "KATHMANDU: Mount Everest draws thousands of trekkers from around the world every year, but the growing popularity of the world’s highest peak comes with an increasingly difficult environmental challenge: waste management. More than 7,112 kilograms of waste is generated daily along the trekking route to Everest Base Camp during the peak tourist season. Over the […]"
-    },
-    {
       "id": "27c6555f16248e95",
       "title": "Everest region generates over 7,000 kg of waste daily during peak tourist season",
       "link": "https://english.onlinekhabar.com/everest-region-generates-over-7000-kg-of-waste-daily-during-peak-tourist-season.html",
@@ -4819,22 +4835,6 @@
         "https://nepalviews.cdnsolution.net/en/media/setting/banner_FHsSzcWYKk.jpg"
       ],
       "description": ""
-    },
-    {
-      "id": "6400102b5af43871",
-      "title": "National Council for Disaster Risk Reduction and Management meeting taking place",
-      "link": "https://english.khabarhub.com/2026/31/581665/",
-      "source": "Khabarhub",
-      "sourceUrl": "https://english.khabarhub.com/feed/",
-      "pubDate": "2026-12-31T06:19:56+00:00",
-      "categories": [
-        "politics",
-        "business",
-        "world"
-      ],
-      "image": "",
-      "images": [],
-      "description": "KATHMANDU: The 22nd meeting of the National Council for Disaster Risk Reduction and Management is being held today under the chairmanship of Prime Minister Balendra Shah. The meeting has been scheduled for today at the Office of the Prime Minister and Council of Ministers in Singha Durbar, according to Deepa Dahal, media management coordinator to […]"
     },
     {
       "id": "01fcca89eec43354",
